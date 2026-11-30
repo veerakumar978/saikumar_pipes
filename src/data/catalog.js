@@ -21,7 +21,8 @@ export const CATEGORY_LABELS = {
 export const BRANDS = [
   'Ashirvad',
   'Toy',
-  'Trubore',
+  'R & N',
+  'ZOLOTO',
   'Watertec',
   'Onida Ibibo',
   'LEO',
