@@ -1,5 +1,19 @@
 import { useMemo, useState } from 'react';
-import { ArrowRight, PackageSearch, RotateCcw, Search, X } from 'lucide-react';
+import {
+  ArrowRight,
+  MessageCircle,
+  PackageSearch,
+  Phone,
+  RotateCcw,
+  Search,
+  X,
+} from 'lucide-react';
+import {
+  businessInfo,
+  formatIndianPhone,
+  toTelHref,
+  toWhatsAppHref,
+} from '../config/business';
 import {
   BRANDS,
   CATEGORIES,
@@ -71,6 +85,14 @@ export default function ProductCatalogue({
     selectedCategory !== 'all' ||
     selectedBrand !== 'all' ||
     searchQuery.trim() !== '';
+
+  const isDistributorBrandOnly =
+    selectedBrand !== 'all' &&
+    (brandCounts[selectedBrand] || 0) === 0 &&
+    filteredProducts.length === 0;
+
+  const primaryPhone = businessInfo.phoneNumbers[0] || '8985836691';
+  const whatsappNumber = businessInfo.whatsappEnabledNumbers?.[0] || primaryPhone;
 
   const handleClearFilters = () => {
     onSelectCategory('all');
@@ -160,12 +182,15 @@ export default function ProductCatalogue({
                 onChange={(e) => setSelectedBrand(e.target.value)}
                 className="min-h-[44px] w-full rounded-xl border border-[#DCE5EF] bg-[#F8FBFF] px-3.5 py-2.5 text-sm font-medium text-[#123B68] focus:border-[#2785CE] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2785CE]/20 transition-colors cursor-pointer"
               >
-                <option value="all">All Brands ({PRODUCTS.length})</option>
-                {BRANDS.map((brand) => (
-                  <option key={brand} value={brand}>
-                    {brand} ({brandCounts[brand] || 0})
-                  </option>
-                ))}
+                <option value="all">All Brands ({BRANDS.length})</option>
+                {BRANDS.map((brand) => {
+                  const count = brandCounts[brand] || 0;
+                  return (
+                    <option key={brand} value={brand}>
+                      {count > 0 ? `${brand} (${count})` : brand}
+                    </option>
+                  );
+                })}
               </select>
             </div>
 
@@ -224,15 +249,15 @@ export default function ProductCatalogue({
             })}
           </div>
 
-          {/* Brand Quick Pills */}
-          <div className="mt-3 flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
-            <span className="text-[11px] font-semibold uppercase tracking-wider text-[#64748B] shrink-0 mr-1">
+          {/* Authorised Distributor & Catalogue Brands Bar (Names Only) */}
+          <div className="mt-3 pt-3 border-t border-[#EEF3F8] flex flex-wrap items-center gap-1.5">
+            <span className="text-[11px] font-semibold uppercase tracking-wider text-[#64748B] mr-1">
               Brands:
             </span>
             <button
               type="button"
               onClick={() => setSelectedBrand('all')}
-              className={`min-h-[32px] shrink-0 rounded-lg px-2.5 py-1 text-xs font-semibold transition-colors cursor-pointer ${
+              className={`min-h-[32px] rounded-lg px-2.5 py-1 text-xs font-semibold transition-colors cursor-pointer ${
                 selectedBrand === 'all'
                   ? 'bg-[#2785CE] text-white'
                   : 'bg-[#F0F7FF] text-[#123B68] hover:bg-[#DCEEFF]'
@@ -247,7 +272,7 @@ export default function ProductCatalogue({
                   key={brand}
                   type="button"
                   onClick={() => setSelectedBrand(active ? 'all' : brand)}
-                  className={`min-h-[32px] shrink-0 rounded-lg px-2.5 py-1 text-xs font-semibold transition-colors cursor-pointer ${
+                  className={`min-h-[32px] rounded-lg px-2.5 py-1 text-xs font-semibold transition-colors cursor-pointer ${
                     active
                       ? 'bg-[#2785CE] text-white'
                       : 'bg-[#F0F7FF] text-[#123B68] hover:bg-[#DCEEFF]'
@@ -350,7 +375,7 @@ export default function ProductCatalogue({
                     {product.description}
                   </p>
 
-                  {/* Spec Chips (desktop/tablet + compact mobile) */}
+                  {/* Non-size Spec Chips */}
                   {product.specs && product.specs.length > 0 && (
                     <div className="mt-2.5 flex flex-wrap gap-1.5">
                       {product.specs.slice(0, 2).map((spec) => (
@@ -378,6 +403,49 @@ export default function ProductCatalogue({
                 </div>
               </article>
             ))}
+          </div>
+        ) : isDistributorBrandOnly ? (
+          <div className="mt-8 rounded-2xl border border-[#DCE5EF] bg-white px-6 py-12 text-center shadow-xs">
+            <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#DCEEFF] text-[#2785CE]">
+              <MessageCircle className="h-6 w-6" aria-hidden="true" />
+            </div>
+            <h3 className="mt-4 text-lg sm:text-xl font-bold text-[#123B68]">
+              Authorised Distributor for {selectedBrand}
+            </h3>
+            <p className="mx-auto mt-2 max-w-lg text-sm text-[#64748B]">
+              {selectedBrand} products are available at our store. Contact our
+              trade desk on WhatsApp or call us directly for current stock and
+              wholesale pricing.
+            </p>
+            <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <a
+                href={toWhatsAppHref(
+                  whatsappNumber,
+                  `Hello ${businessInfo.name}, I would like to enquire about ${selectedBrand} products and wholesale pricing.`
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-700 transition-colors"
+              >
+                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                <span>Enquire {selectedBrand} on WhatsApp</span>
+              </a>
+              <a
+                href={toTelHref(primaryPhone)}
+                className="inline-flex min-h-[44px] w-full sm:w-auto items-center justify-center gap-2 rounded-xl border border-[#CBDCEB] bg-white px-5 py-2.5 text-sm font-semibold text-[#123B68] hover:border-[#2785CE] hover:bg-[#F0F7FF] transition-colors"
+              >
+                <Phone className="h-4 w-4 text-[#2785CE]" aria-hidden="true" />
+                <span>Call {formatIndianPhone(primaryPhone)}</span>
+              </a>
+              <button
+                type="button"
+                onClick={handleClearFilters}
+                className="inline-flex min-h-[44px] w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-[#2785CE] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1E6EAD] transition-colors cursor-pointer"
+              >
+                <RotateCcw className="h-4 w-4" aria-hidden="true" />
+                <span>Show All Products</span>
+              </button>
+            </div>
           </div>
         ) : (
           <div className="mt-8 rounded-2xl border border-[#DCE5EF] bg-white px-6 py-14 text-center shadow-xs">

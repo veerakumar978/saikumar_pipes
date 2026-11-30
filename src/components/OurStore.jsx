@@ -3,6 +3,7 @@ import { ArrowRight, Clock, ExternalLink, MapPin, Navigation, Phone } from 'luci
 import {
   businessInfo,
   formatIndianPhone,
+  scrollToSection,
   toTelHref,
 } from '../config/business';
 
@@ -31,10 +32,7 @@ const fadeUpVariants = {
 export default function OurStore() {
   const handleContactScroll = (event) => {
     event.preventDefault();
-    const target = document.querySelector('#contact');
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    scrollToSection('#contact');
   };
 
   return (
@@ -60,7 +58,7 @@ export default function OurStore() {
             <div className="relative z-10 overflow-hidden rounded-2xl sm:rounded-3xl border border-[#E5EDF5] bg-white shadow-[0_20px_50px_-24px_rgba(18,59,104,0.18)]">
               <img
                 src="/store.png"
-                alt="Front view of SAAIKUMAR Valves & Cocks store"
+                alt="Front view of SAIKUMAR Valves & Cocks store"
                 width={512}
                 height={286}
                 loading="lazy"
@@ -98,8 +96,9 @@ export default function OurStore() {
               className="mt-5 space-y-3.5 text-[0.9625rem] sm:text-base leading-[1.75] text-[#64748B]"
             >
               <p>
-                Visit SAAIKUMAR Valves &amp; Cocks to enquire about our range of
-                pipes, valves, fittings and sanitary product categories.
+                Visit SAIKUMAR Valves &amp; Cocks to enquire about our range of
+                pipes, valves, fittings, bathware, pumps and electrical
+                product categories.
               </p>
               <p>
                 Our store is a place to discuss your requirements and explore

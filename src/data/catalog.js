@@ -17,12 +17,21 @@ export const CATEGORY_LABELS = {
   electricals: 'Electricals',
 };
 
+// All authorised distributor & catalogue brands (text names, proper spellings)
 export const BRANDS = [
   'Ashirvad',
+  'Toy',
+  'Trubore',
+  'Watertec',
+  'Onida Ibibo',
   'LEO',
-  'Plumber',
-  'TOYO',
+  'L&K Supremo',
+  'Ideal',
+  'HP Adhesives',
+  'Jindal Vignec',
   'Sonata',
+  'Anchor',
+  'Plumber',
   'AGL',
   'Goldmedal',
 ];
@@ -46,6 +55,7 @@ const SEARCH_EQUIVALENTS = {
   pumps: ['pump', 'pumps', 'booster', 'submersible'],
   light: ['light', 'lighting', 'led', 'downlight', 'batten'],
   lighting: ['light', 'lighting', 'led', 'downlight', 'batten'],
+  toyo: ['toy'],
 };
 
 export function normalizeSearch(value) {
@@ -92,8 +102,8 @@ export function productMatches(product, { category = 'all', brand = 'all', searc
 }
 
 /**
- * Extracts only verified, explicitly present technical attributes from the
- * product's own extracted data without fabricating missing fields.
+ * Extracts verified, non-size technical attributes from the product's own
+ * extracted record without fabricating fields or showing Size / Dimensions.
  */
 export function getStructuredProductDetails(product) {
   const specs = Array.isArray(product.specs) ? product.specs : [];
@@ -108,29 +118,20 @@ export function getStructuredProductDetails(product) {
     details.push({ label: 'Model / Code', value: modelSpec });
   }
 
-  const sizeSpec = specs.find((s) =>
-    /(\d+\s*[×x]\s*\d+|mm\b|\bin\b|borehole|sweep|cord\b|10\s*L\b|3\s*\/\s*6\s*L|24–40)/i.test(s)
-  );
-  if (sizeSpec) {
-    details.push({ label: 'Size / Dimensions', value: sizeSpec });
-  }
-
-  const materialSpec = specs.find((s) =>
-    /(CPVC|uPVC|ceramic|brass|SS\s*304|PVC|HDHMR|Chrome finish)/i.test(s)
+  const materialSpec = specs.find(
+    (s) =>
+      s !== modelSpec &&
+      /(CPVC|uPVC|ceramic|brass|SS\s*304|PVC|HDHMR|Chrome finish|White)/i.test(s)
   );
   if (materialSpec) {
     details.push({ label: 'Material / Finish', value: materialSpec });
   }
 
-  const technicalSpec = specs.find(
-    (s) =>
-      s !== modelSpec &&
-      s !== sizeSpec &&
-      s !== materialSpec &&
-      !/^Ask for /i.test(s)
+  const remainingSpecs = specs.filter(
+    (s) => s !== modelSpec && s !== materialSpec && !/^Ask for /i.test(s)
   );
-  if (technicalSpec) {
-    details.push({ label: 'Specification', value: technicalSpec });
+  if (remainingSpecs.length > 0) {
+    details.push({ label: 'Specification', value: remainingSpecs.join(' · ') });
   }
 
   return details;

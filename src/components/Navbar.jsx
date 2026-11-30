@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
+import { scrollToSection } from '../config/business';
 
 const NAV_LINKS = [
   { label: 'Home', href: '#home' },
@@ -20,12 +21,23 @@ export default function Navbar() {
 
       const sectionIds = ['#home', '#store', '#products', '#contact'];
       const scrollPosition = window.scrollY + 140;
-      let current = '#home';
+      const atBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 24;
 
+      if (atBottom) {
+        setActiveHref('#contact');
+        return;
+      }
+
+      let current = '#home';
       for (const id of sectionIds) {
         const el = document.querySelector(id);
-        if (el && el.offsetTop <= scrollPosition) {
-          current = id;
+        if (el) {
+          const top = el.getBoundingClientRect().top + window.scrollY;
+          if (top <= scrollPosition) {
+            current = id;
+          }
         }
       }
       setActiveHref(current);
@@ -60,16 +72,7 @@ export default function Navbar() {
     event.preventDefault();
     setActiveHref(href);
     setMobileOpen(false);
-
-    if (href === '#home') {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      return;
-    }
-
-    const target = document.querySelector(href);
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    scrollToSection(href);
   };
 
   return (
@@ -85,14 +88,12 @@ export default function Navbar() {
             href="#home"
             onClick={(e) => handleNavClick(e, '#home')}
             className="flex items-center shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2785CE] rounded-md"
-            aria-label="SAAIKUMAR Valves & Cocks — Home"
+            aria-label="SAIKUMAR Valves & Cocks — Home"
           >
             <img
               src="/logo.png"
-              alt="SAAIKUMAR Valves & Cocks"
-              width={1498}
-              height={436}
-              className="h-8 min-[360px]:h-9 sm:h-10 lg:h-11 w-auto max-w-[160px] min-[360px]:max-w-[175px] sm:max-w-[205px] object-contain select-none"
+              alt="SAIKUMAR Valves & Cocks"
+              className="h-8 min-[360px]:h-9 sm:h-10 lg:h-11 w-auto max-w-[165px] min-[360px]:max-w-[180px] sm:max-w-[210px] object-contain select-none"
             />
           </a>
 
@@ -156,17 +157,17 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Dropdown Navigation */}
+      {/* Mobile Dropdown Navigation (overlay positioned so layout height never shifts during scroll) */}
       <AnimatePresence initial={false}>
         {mobileOpen && (
           <motion.nav
             id="mobile-navigation"
             aria-label="Mobile navigation"
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-            className="md:hidden overflow-hidden border-t border-[#E5EDF5] bg-white shadow-[0_12px_28px_-12px_rgba(18,59,104,0.14)]"
+            initial={{ opacity: 0, y: -6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -6 }}
+            transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
+            className="md:hidden absolute inset-x-0 top-full z-50 border-t border-b border-[#E5EDF5] bg-white shadow-[0_16px_32px_-12px_rgba(18,59,104,0.18)]"
           >
             <div className="mx-auto max-w-7xl px-4 pt-3 pb-5 space-y-1">
               {NAV_LINKS.map((link) => {

@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { ArrowRight, Phone } from 'lucide-react';
+import { scrollToSection } from '../config/business';
 import { PRODUCTS, BRANDS } from '../data/catalog';
 
 const containerVariants = {
@@ -28,10 +29,7 @@ const fadeUpVariants = {
 export default function Hero() {
   const handleSmoothScroll = (event, href) => {
     event.preventDefault();
-    const target = document.querySelector(href);
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    scrollToSection(href);
   };
 
   return (
@@ -93,8 +91,8 @@ export default function Hero() {
             className="mt-4 sm:mt-5 text-[0.975rem] sm:text-[1.1rem] leading-[1.7] text-[#263746]/85 max-w-[590px]"
           >
             Explore our wholesale catalogue of CPVC &amp; uPVC pipes, bathware,
-            pumps, and modular electricals from trusted brands—all under one roof
-            in Rajamahendravaram.
+            pumps, and modular electricals from trusted authorised brands—all
+            under one roof in Rajamahendravaram.
           </motion.p>
 
           {/* Primary & Secondary CTAs */}
@@ -138,7 +136,7 @@ export default function Hero() {
             </span>
             <span className="inline-flex items-center gap-2">
               <span className="h-2 w-2 rounded-full bg-[#2785CE]" aria-hidden="true" />
-              {BRANDS.length} Trusted Brands
+              {BRANDS.length} Authorised Brands
             </span>
             <span className="inline-flex items-center gap-2">
               <span className="h-2 w-2 rounded-full bg-[#2785CE]" aria-hidden="true" />

@@ -2,6 +2,7 @@ import { ArrowUp, ExternalLink, MapPin, MessageCircle, Navigation, Phone } from 
 import {
   businessInfo,
   formatIndianPhone,
+  scrollToSection,
   toTelHref,
   toWhatsAppHref,
 } from '../config/business';
@@ -21,14 +22,7 @@ export default function Footer({ onSelectCategory }) {
 
   const handleSmoothScroll = (event, href) => {
     event.preventDefault();
-    if (href === '#home') {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      return;
-    }
-    const target = document.querySelector(href);
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    scrollToSection(href);
   };
 
   const handleCategoryClick = (event, categoryId) => {
@@ -36,10 +30,7 @@ export default function Footer({ onSelectCategory }) {
     if (onSelectCategory) {
       onSelectCategory(categoryId);
     }
-    const target = document.querySelector('#products');
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    scrollToSection('#products');
   };
 
   const handleBackToTop = () => {
@@ -47,10 +38,7 @@ export default function Footer({ onSelectCategory }) {
   };
 
   return (
-    <footer
-      id="contact"
-      className="scroll-mt-20 bg-[#123B68] text-white border-t border-[#1D4E83]"
-    >
+    <footer className="bg-[#123B68] text-white border-t border-[#1D4E83]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-12 pb-8 sm:pt-16 sm:pb-10">
         {/* Main 4-Column Responsive Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-8">
@@ -59,14 +47,12 @@ export default function Footer({ onSelectCategory }) {
             <a
               href="#home"
               onClick={(e) => handleSmoothScroll(e, '#home')}
-              aria-label="SAAIKUMAR Valves & Cocks — Back to top"
+              aria-label="SAIKUMAR Valves & Cocks — Back to top"
               className="inline-flex items-center rounded-xl bg-white px-3.5 py-2 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#7CC4FA]"
             >
               <img
                 src="/logo.png"
-                alt="SAAIKUMAR Valves & Cocks"
-                width={1498}
-                height={436}
+                alt="SAIKUMAR Valves & Cocks"
                 loading="lazy"
                 decoding="async"
                 className="h-9 sm:h-10 w-auto max-w-[180px] object-contain select-none"
@@ -124,8 +110,8 @@ export default function Footer({ onSelectCategory }) {
             </ul>
           </div>
 
-          {/* Column 4: Contact & Store Location */}
-          <div className="sm:col-span-2 lg:col-span-4">
+          {/* Column 4: Contact & Store Location (exact #contact scroll target) */}
+          <div id="contact" className="scroll-mt-24 sm:col-span-2 lg:col-span-4">
             <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-[#8EC5F3]">
               Contact &amp; Store Address
             </h2>
