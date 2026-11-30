@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { ArrowRight, Phone } from 'lucide-react';
 import { scrollToSection } from '../config/business';
-import { PRODUCTS, BRANDS } from '../data/catalog';
+import { BRANDS, PRODUCTS } from '../data/catalog';
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -27,6 +27,11 @@ const fadeUpVariants = {
 };
 
 export default function Hero() {
+  const totalSubcategories = BRANDS.reduce(
+    (sum, b) => sum + b.subcategories.length,
+    0
+  );
+
   const handleSmoothScroll = (event, href) => {
     event.preventDefault();
     scrollToSection(href);
@@ -88,11 +93,11 @@ export default function Hero() {
           {/* Supporting Subtitle */}
           <motion.p
             variants={fadeUpVariants}
-            className="mt-4 sm:mt-5 text-[0.975rem] sm:text-[1.1rem] leading-[1.7] text-[#263746]/85 max-w-[590px]"
+            className="mt-4 sm:mt-5 text-[0.975rem] sm:text-[1.1rem] leading-[1.7] text-[#263746]/85 max-w-[600px]"
           >
-            Explore our wholesale catalogue of CPVC &amp; uPVC pipes, bathware,
-            pumps, and modular electricals from trusted authorised brands—all
-            under one roof in Rajamahendravaram.
+            Browse our complete brand-wise wholesale catalogue across pipes,
+            copper &amp; brass valves, bath fittings, sanitaryware, adhesives,
+            and electrical essentials—all under one roof in Rajamahendravaram.
           </motion.p>
 
           {/* Primary & Secondary CTAs */}
@@ -101,14 +106,14 @@ export default function Hero() {
             className="mt-7 sm:mt-8 flex flex-col sm:flex-row sm:items-center gap-3.5"
           >
             <motion.a
-              href="#products"
-              onClick={(e) => handleSmoothScroll(e, '#products')}
+              href="#brands"
+              onClick={(e) => handleSmoothScroll(e, '#brands')}
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.985 }}
               transition={{ duration: 0.16 }}
               className="inline-flex min-h-[48px] w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-[#2785CE] px-7 py-3.5 text-[0.95rem] font-semibold text-white shadow-[0_10px_24px_-6px_rgba(39,133,206,0.5)] hover:bg-[#1E6EAD] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2785CE] transition-colors duration-150"
             >
-              <span>Explore Products</span>
+              <span>Explore All Brands</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
             </motion.a>
 
@@ -132,15 +137,15 @@ export default function Hero() {
           >
             <span className="inline-flex items-center gap-2">
               <span className="h-2 w-2 rounded-full bg-[#2785CE]" aria-hidden="true" />
-              {PRODUCTS.length} Wholesale Products
-            </span>
-            <span className="inline-flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-[#2785CE]" aria-hidden="true" />
               {BRANDS.length} Authorised Brands
             </span>
             <span className="inline-flex items-center gap-2">
               <span className="h-2 w-2 rounded-full bg-[#2785CE]" aria-hidden="true" />
-              Pipes · Bathware · Pumps · Electricals
+              {totalSubcategories} Product Subcategories
+            </span>
+            <span className="inline-flex items-center gap-2">
+              <span className="h-2 w-2 rounded-full bg-[#2785CE]" aria-hidden="true" />
+              {PRODUCTS.length}+ Wholesale Products
             </span>
           </motion.div>
         </motion.div>

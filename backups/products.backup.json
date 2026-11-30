@@ -1,0 +1,693 @@
+[
+  {
+    "id": "ashirvad-flowguard-sch40",
+    "name": "FlowGuard Plus CPVC Pipe",
+    "brand": "Ashirvad",
+    "category": "piping",
+    "subcategory": "Hot & cold water",
+    "description": "CPVC pressure pipe for residential and commercial hot and cold water lines.",
+    "specs": [
+      "SCH 40",
+      "ASTM F441"
+    ],
+    "badge": "Project staple",
+    "image": "/images/products/ashirvad-flowguard-sch40.png",
+    "source": "https://www.ashirvad.com/product/sch-40-pipe/",
+    "sourceLabel": "Ashirvad specs"
+  },
+  {
+    "id": "ashirvad-aqualife-upvc",
+    "name": "Aqualife uPVC Piping System",
+    "brand": "Ashirvad",
+    "category": "piping",
+    "subcategory": "Cold water plumbing",
+    "description": "Lead-free uPVC pipe range for potable cold-water distribution.",
+    "specs": [
+      "SCH 40 / 80",
+      "ASTM D1785"
+    ],
+    "badge": "Cold water",
+    "image": "/images/products/ashirvad-aqualife-upvc.png",
+    "source": "https://www.ashirvad.com/product/ashirvad-upvc-aqualife/",
+    "sourceLabel": "Ashirvad specs"
+  },
+  {
+    "id": "ashirvad-silent-plus-swr",
+    "name": "Silent Plus SWR Pipes",
+    "brand": "Ashirvad",
+    "category": "piping",
+    "subcategory": "Drainage system",
+    "description": "Three-layer mineral-filled uPVC soil, waste and rainwater drainage pipes.",
+    "specs": [
+      "Pushfit / Solfit",
+      "Under 10 dB*"
+    ],
+    "badge": "Low-noise drainage",
+    "image": "/images/products/ashirvad-silent-plus-swr.png",
+    "source": "https://www.ashirvad.com/product/silent-plus-pipes/",
+    "sourceLabel": "Ashirvad specs"
+  },
+  {
+    "id": "ashirvad-elbow-90",
+    "name": "CPVC Elbow 90°",
+    "brand": "Ashirvad",
+    "category": "piping",
+    "subcategory": "Pipe fittings",
+    "description": "Right-angle CPVC fitting for changing direction in a pressure piping run.",
+    "specs": [
+      "SCH 40 / 80",
+      "CPVC"
+    ],
+    "badge": "Fitting",
+    "image": "/images/products/ashirvad-elbow-90.png",
+    "source": "https://www.ashirvad.com/product/elbow-90/",
+    "sourceLabel": "Ashirvad specs"
+  },
+  {
+    "id": "plumber-cpvc-range",
+    "name": "CPVC Hot & Cold Water Pipes",
+    "brand": "Plumber",
+    "category": "piping",
+    "subcategory": "Hot & cold water",
+    "description": "A project-ready range of pressure pipes and fittings for home plumbing.",
+    "specs": [
+      "CPVC range",
+      "Pipes + fittings"
+    ],
+    "badge": "Dealer range",
+    "image": "/images/products/plumber-cpvc-range.webp",
+    "source": "https://plumberpipes.com/",
+    "sourceLabel": "Plumber range"
+  },
+  {
+    "id": "plumber-upvc-range",
+    "name": "uPVC Pressure Pipe Range",
+    "brand": "Plumber",
+    "category": "piping",
+    "subcategory": "Water supply",
+    "description": "uPVC pipes and fittings for water distribution and building services.",
+    "specs": [
+      "uPVC range",
+      "Pipes + fittings"
+    ],
+    "badge": "Dealer range",
+    "image": "/images/products/plumber-upvc-range.webp",
+    "source": "https://plumberpipes.com/",
+    "sourceLabel": "Plumber range"
+  },
+  {
+    "id": "toyo-em-51201-bib-cock",
+    "name": "EM 51201 Bib Cock",
+    "brand": "Toy",
+    "category": "bathware",
+    "subcategory": "CP bath fittings",
+    "description": "Chrome-finish bib cock in Toy’s Emerald series with a brass body.",
+    "specs": [
+      "Chrome finish",
+      "SKU EM-51201"
+    ],
+    "badge": "Popular fitting",
+    "image": "/images/products/toyo-em-51201-bib-cock.png",
+    "source": "https://www.toyoindia.in/cp-fittings/toyo-em-51201-bib-cock/",
+    "sourceLabel": "Toy product"
+  },
+  {
+    "id": "agl-myth-basin",
+    "name": "Myth Table Top Wash Basin",
+    "brand": "AGL",
+    "category": "bathware",
+    "subcategory": "Sanitaryware",
+    "description": "Gloss-white ceramic countertop basin with a single tap hole.",
+    "specs": [
+      "Single tap hole",
+      "Catalog S125039142"
+    ],
+    "badge": "Bathware",
+    "image": "/images/products/agl-myth-basin.webp",
+    "source": "https://navyaceramics.com/products/agl-myth-table-top-wash-basin",
+    "sourceLabel": "Product details"
+  },
+  {
+    "id": "sonata-wall-hung-closet",
+    "name": "Wall Hung Water Closet",
+    "brand": "Sonata",
+    "category": "bathware",
+    "subcategory": "Sanitaryware",
+    "description": "Gloss-white ceramic wall-hung closet for residential and project bathrooms.",
+    "specs": [
+      "Wall mounted",
+      "White ceramic",
+      "Bulk supply"
+    ],
+    "badge": "Project range",
+    "image": "/images/products/sonata-wall-hung-closet.jpg",
+    "source": "https://www.tradeindia.com/products/bathroom-wall-hung-closet-c9930072.html",
+    "sourceLabel": "Product details"
+  },
+  {
+    "id": "leo-borehole-pump",
+    "name": "3″ Borehole Submersible Pump",
+    "brand": "LEO",
+    "category": "pumps",
+    "subcategory": "Water pumps",
+    "description": "Stainless-steel borehole pump form factor for deep-well water applications.",
+    "specs": [
+      "Deep-well use",
+      "Ask for model"
+    ],
+    "badge": "Pump range",
+    "image": "/images/products/leo-borehole-pump.png",
+    "source": "https://leopump.com/en/domestic-and-commercial-water-pump-solutions.html",
+    "sourceLabel": "LEO range"
+  },
+  {
+    "id": "goldmedal-gclick-20a",
+    "name": "G-Click 20A 1-Way Switch",
+    "brand": "Goldmedal",
+    "category": "electricals",
+    "subcategory": "Modular switches",
+    "description": "Single-module 20A switch from the Goldmedal G-Click wiring devices range.",
+    "specs": [
+      "20A",
+      "1-way",
+      "Code 101770"
+    ],
+    "badge": "Electricals",
+    "image": "/images/products/goldmedal-gclick-20a.webp",
+    "source": "https://www.goldmedalindia.com/img/technical-leaflets-v1/pdf/brochures2/Common-pricelist-Wiring-Devices-image-2025.pdf",
+    "sourceLabel": "Goldmedal list"
+  },
+  {
+    "id": "goldmedal-air-aero-switch",
+    "name": "Air Aero 2-Way Switch",
+    "brand": "Goldmedal",
+    "category": "electricals",
+    "subcategory": "Modular switches",
+    "description": "Compact modular rocker switch from Goldmedal’s Air Aero series.",
+    "specs": [
+      "2-way",
+      "Modular",
+      "Air Aero series"
+    ],
+    "badge": "Electricals",
+    "image": "/images/products/goldmedal-air-aero-switch.jpg",
+    "source": "https://www.goldmedalindia.com/",
+    "sourceLabel": "Goldmedal range"
+  },
+  {
+    "id": "ashirvad-weather-guard-tank",
+    "name": "WeatherGuard Water Storage Tank",
+    "brand": "Ashirvad",
+    "category": "piping",
+    "subcategory": "Water storage",
+    "description": "Insulated household water storage tank range for overhead and building water storage.",
+    "specs": [
+      "WeatherGuard range"
+    ],
+    "badge": "Home essential",
+    "image": "/images/products/ashirvad-weather-guard-tank.png",
+    "source": "https://www.ashirvad.com/solution/ashirvad-water-tanks/",
+    "sourceLabel": "Ashirvad tanks"
+  },
+  {
+    "id": "ashirvad-rainbank",
+    "name": "RainBank Rainwater System",
+    "brand": "Ashirvad",
+    "category": "piping",
+    "subcategory": "Water management",
+    "description": "Rainwater management solution for homes and buildings; ask the trade desk about system components.",
+    "specs": [
+      "Rainwater management",
+      "Building solution",
+      "Ask for configuration"
+    ],
+    "badge": "Water saving",
+    "image": "/images/products/ashirvad-rainbank.png",
+    "source": "https://www.ashirvad.com/solution/ashirvad-rainbank/",
+    "sourceLabel": "Ashirvad solution"
+  },
+  {
+    "id": "ashirvad-flushing-solutions",
+    "name": "SLIMPRO Concealed Cistern",
+    "brand": "Ashirvad",
+    "category": "bathware",
+    "subcategory": "Bathroom installation",
+    "description": "Slim concealed cistern system with a supporting frame and dual-flush options for modern bathroom installations.",
+    "specs": [
+      "Dual flush",
+      "Full / half-frame options",
+      "Ask for flush plate"
+    ],
+    "badge": "Bathroom range",
+    "image": "/images/products/ashirvad-flushing-solutions.webp",
+    "source": "https://www.ashirvad.com/solution/ashirvad-slimpro-concealed-cistern/",
+    "sourceLabel": "Ashirvad product"
+  },
+  {
+    "id": "toyo-al-51519-sink-mixer",
+    "name": "AL-51519 Kitchen Sink Mixer",
+    "brand": "Toy",
+    "category": "bathware",
+    "subcategory": "Kitchen fittings",
+    "description": "Regular swan-neck sink mixer from Toy’s Alex series for household kitchen sinks.",
+    "specs": [
+      "Model AL-51519",
+      "Regular swan neck",
+      "Chrome finish"
+    ],
+    "badge": "Kitchen",
+    "image": "/images/products/toyo-al-51519-sink-mixer.png",
+    "source": "https://www.toyoindia.in/cp-fittings/alex-series/toyo-al-51519-sink-mixer-regular-swan-neck/",
+    "sourceLabel": "Toy product"
+  },
+  {
+    "id": "toyo-health-faucet",
+    "name": "Full Brass Health Faucet",
+    "brand": "Toy",
+    "category": "bathware",
+    "subcategory": "Bathroom fittings",
+    "description": "Handheld health faucet from Toy’s bathroom fittings range; finish and hose options vary by model.",
+    "specs": [
+      "Model 8571 range",
+      "Brass fitting",
+      "Ask for finish"
+    ],
+    "badge": "Bathroom",
+    "image": "/images/products/toyo-health-faucet.jpg",
+    "source": "https://www.toyoindia.in/faucets/",
+    "sourceLabel": "Toy faucet range"
+  },
+  {
+    "id": "toyo-towel-rack",
+    "name": "Full Brass Towel Rack",
+    "brand": "Toy",
+    "category": "bathware",
+    "subcategory": "Bathroom accessories",
+    "description": "Wall-mounted towel storage from Toy’s bathroom accessories range.",
+    "specs": [
+      "Model 16010",
+      "Full brass",
+      "Ask for finish"
+    ],
+    "badge": "Bathroom",
+    "image": "/images/products/toyo-towel-rack.jpg",
+    "source": "https://www.toyoindia.in/bathroom-accessories/",
+    "sourceLabel": "Toy accessories"
+  },
+  {
+    "id": "toyo-basin-mixer",
+    "name": "Single Lever Basin Mixer",
+    "brand": "Toy",
+    "category": "bathware",
+    "subcategory": "Basin fittings",
+    "description": "Single-lever mixer for wash basins from Toy’s brass CP fittings range.",
+    "specs": [
+      "Model 1071 range",
+      "Single lever",
+      "Ask for series"
+    ],
+    "badge": "Bathroom",
+    "image": "/images/products/toyo-basin-mixer.jpg",
+    "source": "https://www.toyoindia.in/faucets/",
+    "sourceLabel": "Toy faucet range"
+  },
+  {
+    "id": "toyo-rain-shower",
+    "name": "Rain Shower & Shower Arm",
+    "brand": "Toy",
+    "category": "bathware",
+    "subcategory": "Showers",
+    "description": "Overhead rain shower options for home bathrooms, with compatible shower arms available in the range.",
+    "specs": [
+      "Rain shower range",
+      "Ask for finish"
+    ],
+    "badge": "Bathroom",
+    "image": "/images/products/toyo-rain-shower.jpg",
+    "source": "https://www.toyoindia.in/showers/",
+    "sourceLabel": "Toy showers"
+  },
+  {
+    "id": "toyo-concealed-cistern-31011",
+    "name": "31011 Concealed Cistern",
+    "brand": "Toy",
+    "category": "bathware",
+    "subcategory": "Cisterns & flushing",
+    "description": "Slim concealed cistern option for wall-hung and modern bathroom installations; confirm flush plate compatibility.",
+    "specs": [
+      "Model 31011",
+      "Dual-flush range",
+      "Ask for installation kit"
+    ],
+    "badge": "Bathroom",
+    "image": "/images/products/toyo-concealed-cistern-31011.png",
+    "source": "https://www.toyoindia.in/sanitaryware/cisterns/concealed/",
+    "sourceLabel": "Toy cisterns"
+  },
+  {
+    "id": "toyo-bottle-trap",
+    "name": "Bottle Trap for Wash Basin",
+    "brand": "Toy",
+    "category": "bathware",
+    "subcategory": "Basin fittings",
+    "description": "Bottle trap and waste fittings for wash basin installations; available finishes and connections vary by model.",
+    "specs": [
+      "Bottle trap range",
+      "For wash basins",
+      "Ask for finish"
+    ],
+    "badge": "Bathroom",
+    "image": "/images/products/toyo-bottle-trap.jpg",
+    "source": "https://www.toyoindia.in/faucets/",
+    "sourceLabel": "Toy faucet range"
+  },
+  {
+    "id": "toyo-waste-coupling",
+    "name": "Pop-Up Waste Coupling",
+    "brand": "Toy",
+    "category": "bathware",
+    "subcategory": "Basin fittings",
+    "description": "Pop-up waste coupling for wash basin drainage; confirm basin and finish compatibility when ordering.",
+    "specs": [
+      "Model 2371 range",
+      "Pop-up type",
+      "Ask for finish"
+    ],
+    "badge": "Bathroom",
+    "image": "/images/products/toyo-waste-coupling.jpg",
+    "source": "https://www.toyoindia.in/faucets/",
+    "sourceLabel": "Toy faucet range"
+  },
+  {
+    "id": "toyo-bathroom-vanity",
+    "name": "Bathroom Vanity Cabinet Range",
+    "brand": "Toy",
+    "category": "bathware",
+    "subcategory": "Bathroom furniture",
+    "description": "Bathroom vanity cabinets in multiple sizes and material options for household bathrooms.",
+    "specs": [
+      "PVC / HDHMR options",
+      "Ask for basin set"
+    ],
+    "badge": "Bathroom",
+    "image": "/images/products/toyo-bathroom-vanity.jpg",
+    "source": "https://www.toyoindia.in/bathroom-vanities/",
+    "sourceLabel": "Toy vanities"
+  },
+  {
+    "id": "toyo-kitchen-sink-mixer-range",
+    "name": "Kitchen Sink Mixer Range",
+    "brand": "Toy",
+    "category": "bathware",
+    "subcategory": "Kitchen fittings",
+    "description": "Household kitchen sink mixer collection with swan-neck and pull-out options across the range.",
+    "specs": [
+      "Brass / SS 304 options",
+      "Pull-out models",
+      "Ask for model"
+    ],
+    "badge": "Kitchen",
+    "image": "/images/products/toyo-kitchen-sink-mixer-range.jpg",
+    "source": "https://www.toyoindia.in/faucets/kitchen-sink-mixers/",
+    "sourceLabel": "Toy kitchen mixers"
+  },
+  {
+    "id": "agl-echo-one-piece-wc",
+    "name": "Echo One-Piece Water Closet",
+    "brand": "AGL",
+    "category": "bathware",
+    "subcategory": "Sanitaryware",
+    "description": "White one-piece water closet with syphonic flush and quick-release PP soft-close seat cover.",
+    "specs": [
+      "Code S126736760"
+    ],
+    "badge": "Bathware",
+    "image": "/images/products/agl-echo-one-piece-wc.webp",
+    "source": "https://aglasiangranito.com/echo-one-piece-water-close-6",
+    "sourceLabel": "AGL product"
+  },
+  {
+    "id": "agl-essence-basin",
+    "name": "Essence Table Top Basin",
+    "brand": "AGL",
+    "category": "bathware",
+    "subcategory": "Sanitaryware",
+    "description": "White ceramic countertop wash basin for a household vanity or counter installation.",
+    "specs": [
+      "White",
+      "Code S125039139"
+    ],
+    "badge": "Bathware",
+    "image": "/images/products/agl-essence-basin.webp",
+    "source": "https://aglasiangranito.com/essence-table-top-basin",
+    "sourceLabel": "AGL product"
+  },
+  {
+    "id": "agl-wall-hung-wc-range",
+    "name": "Wall Hung Water Closet Range",
+    "brand": "AGL",
+    "category": "bathware",
+    "subcategory": "Sanitaryware",
+    "description": "Wall-hung water closet options from AGL’s sanitaryware range; confirm trap and installation-frame requirements.",
+    "specs": [
+      "Wall-hung range",
+      "Multiple designs",
+      "Ask for model"
+    ],
+    "badge": "Bathware",
+    "image": "/images/products/agl-wall-hung-wc-range.webp",
+    "source": "https://aglasiangranito.com/catalogue/Bathware.pdf",
+    "sourceLabel": "AGL bathware catalogue"
+  },
+  {
+    "id": "agl-concealed-cistern-range",
+    "name": "Concealed Cistern & Actuator Range",
+    "brand": "AGL",
+    "category": "bathware",
+    "subcategory": "Cisterns & flushing",
+    "description": "Concealed and ceramic cistern options with actuator plates listed in the AGL bathware range.",
+    "specs": [
+      "Concealed / ceramic options",
+      "Actuator plates",
+      "Ask for compatibility"
+    ],
+    "badge": "Bathware",
+    "image": "/images/products/agl-concealed-cistern-range.webp",
+    "source": "https://aglasiangranito.com/catalogue/Bathware.pdf",
+    "sourceLabel": "AGL bathware catalogue"
+  },
+  {
+    "id": "agl-health-faucet-range",
+    "name": "Health Faucet Range",
+    "brand": "AGL",
+    "category": "bathware",
+    "subcategory": "Bathroom fittings",
+    "description": "Handheld health faucet options for household bathroom use from the AGL bathware range.",
+    "specs": [
+      "Multiple series",
+      "Finish options",
+      "Ask for model"
+    ],
+    "badge": "Bathroom",
+    "image": "/images/products/agl-health-faucet-range.webp",
+    "source": "https://aglasiangranito.com/catalogue/Bathware.pdf",
+    "sourceLabel": "AGL bathware catalogue"
+  },
+  {
+    "id": "agl-kitchen-sink-range",
+    "name": "Kitchen Sink Range",
+    "brand": "AGL",
+    "category": "bathware",
+    "subcategory": "Kitchen",
+    "description": "Kitchen sink options listed in AGL’s bathware catalogue; ask for bowl style and size availability.",
+    "specs": [
+      "Kitchen sink range",
+      "Style options"
+    ],
+    "badge": "Kitchen",
+    "image": "/images/products/agl-kitchen-sink-range.webp",
+    "source": "https://aglasiangranito.com/catalogue/Bathware.pdf",
+    "sourceLabel": "AGL bathware catalogue"
+  },
+  {
+    "id": "sonata-corner-urinal",
+    "name": "Corner Urinal",
+    "brand": "Sonata",
+    "category": "bathware",
+    "subcategory": "Sanitaryware",
+    "description": "Space-saving ceramic corner urinal from Sonata’s sanitaryware assortment.",
+    "specs": [
+      "Corner mounted",
+      "White ceramic",
+      "Bulk supply"
+    ],
+    "badge": "Project range",
+    "image": "/images/products/sonata-corner-urinal.jpg",
+    "source": "https://www.sonataceramicind.com/",
+    "sourceLabel": "Sonata range"
+  },
+  {
+    "id": "leo-mac-domestic-booster",
+    "name": "MAC Domestic Booster Pump",
+    "brand": "LEO",
+    "category": "pumps",
+    "subcategory": "Home water pressure",
+    "description": "Permanent-magnet intelligent booster for domestic water supply and pressure boosting.",
+    "specs": [
+      "Domestic application",
+      "Pressure boosting",
+      "Ask for model selection"
+    ],
+    "badge": "Home essential",
+    "image": "/images/products/leo-mac-domestic-booster.png",
+    "source": "https://leopump.com/en/products/permanent-magnet-intelligent-booster-mac.html",
+    "sourceLabel": "LEO product"
+  },
+  {
+    "id": "goldmedal-gati-ceiling-fan",
+    "name": "Gati 400 Neo Ceiling Fan",
+    "brand": "Goldmedal",
+    "category": "electricals",
+    "subcategory": "Home fans",
+    "description": "Three-blade household ceiling fan with 1200 mm sweep from the Goldmedal Gati range.",
+    "specs": [
+      "3 blades",
+      "Ask for colour"
+    ],
+    "badge": "Home electricals",
+    "image": "/images/products/goldmedal-gati-ceiling-fan.jpg",
+    "source": "https://lntsufin.com/product/goldmedal-gati-400-neo-1200-mm-3-blades-50-w-blue-ceiling-fans/17064-1048",
+    "sourceLabel": "Product details"
+  },
+  {
+    "id": "goldmedal-logica-spike-guard",
+    "name": "Logica 4×1 Spike Guard",
+    "brand": "Goldmedal",
+    "category": "electricals",
+    "subcategory": "Home power accessories",
+    "description": "Four-socket household spike guard with master switch, reset switch and heavy-duty cord.",
+    "specs": [
+      "4 international sockets",
+      "Surge protection"
+    ],
+    "badge": "Home electricals",
+    "image": "/images/products/goldmedal-logica-spike-guard.webp",
+    "source": "https://portal.goldmedalindia.com/experience-centre",
+    "sourceLabel": "Goldmedal product range"
+  },
+  {
+    "id": "goldmedal-i-strip-spike-guard",
+    "name": "i-Strip 6×1 LED Spike Guard",
+    "brand": "Goldmedal",
+    "category": "electricals",
+    "subcategory": "Home power accessories",
+    "description": "Six-socket extension and surge-protection strip for household electronics and appliances.",
+    "specs": [
+      "6 international sockets",
+      "LED indicator"
+    ],
+    "badge": "Home electricals",
+    "image": "/images/products/goldmedal-i-strip-spike-guard.webp",
+    "source": "https://www.goldmedalindia.com/accessories",
+    "sourceLabel": "Goldmedal accessories"
+  },
+  {
+    "id": "goldmedal-atom-downlight",
+    "name": "Atom Neo LED Downlight",
+    "brand": "Goldmedal",
+    "category": "electricals",
+    "subcategory": "Home lighting",
+    "description": "Recessed LED downlight for general household interior lighting; confirm wattage and cut-out size.",
+    "specs": [
+      "Atom Neo range",
+      "Recessed lighting",
+      "Ask for wattage"
+    ],
+    "badge": "Home electricals",
+    "image": "/images/products/goldmedal-atom-downlight.webp",
+    "source": "https://www.goldmedalindia.com/experience-centre",
+    "sourceLabel": "Goldmedal lighting"
+  },
+  {
+    "id": "goldmedal-aura-led-batten",
+    "name": "Aura LED Batten",
+    "brand": "Goldmedal",
+    "category": "electricals",
+    "subcategory": "Home lighting",
+    "description": "Ambient LED batten from Goldmedal’s lighting range for household rooms and corridors.",
+    "specs": [
+      "Aura range",
+      "General lighting"
+    ],
+    "badge": "Home electricals",
+    "image": "/images/products/goldmedal-aura-led-batten.webp",
+    "source": "https://portal.goldmedalindia.com/experience-centre",
+    "sourceLabel": "Goldmedal lighting"
+  },
+  {
+    "id": "goldmedal-zyro-doorbell",
+    "name": "Zyro MP3 Doorbell",
+    "brand": "Goldmedal",
+    "category": "electricals",
+    "subcategory": "Home accessories",
+    "description": "Household doorbell with built-in storage, selectable melodies and volume control.",
+    "specs": [
+      "128 MB built-in storage",
+      "Selectable melody",
+      "Volume control"
+    ],
+    "badge": "Home electricals",
+    "image": "/images/products/goldmedal-zyro-doorbell.jpg",
+    "source": "https://www.goldmedalindia.com/video",
+    "sourceLabel": "Goldmedal product"
+  },
+  {
+    "id": "goldmedal-intense-immersion-rod",
+    "name": "Intense Immersion Rod",
+    "brand": "Goldmedal",
+    "category": "electricals",
+    "subcategory": "Water heating",
+    "description": "Portable bucket water heater with moulded plug, power indicator and protective bucket guard.",
+    "specs": [
+      "ISI-certified plug",
+      "Power indicator",
+      "Ask for wattage"
+    ],
+    "badge": "Home electricals",
+    "image": "/images/products/goldmedal-intense-immersion-rod.avif",
+    "source": "https://portal.goldmedalindia.com/experience-centre",
+    "sourceLabel": "Goldmedal product"
+  },
+  {
+    "id": "goldmedal-iconiq-water-heater",
+    "name": "Iconiq Storage Water Heater",
+    "brand": "Goldmedal",
+    "category": "electricals",
+    "subcategory": "Water heating",
+    "description": "Goldmedal storage water heater for home bathrooms, with a vitreous enamel-coated tank and temperature control.",
+    "specs": [
+      "5-star model range"
+    ],
+    "badge": "Home electricals",
+    "image": "/images/products/goldmedal-iconiq-water-heater.jpg",
+    "source": "https://lntsufin.com/product/goldmedal-iconiq-10-l-5-star-storage-geysers/17493-1302",
+    "sourceLabel": "Product details"
+  },
+  {
+    "id": "goldmedal-curve-universal-socket",
+    "name": "Curve 6A Universal Socket",
+    "brand": "Goldmedal",
+    "category": "electricals",
+    "subcategory": "Modular switches & sockets",
+    "description": "Modular universal socket for household charging and appliance connections in a compatible switch plate.",
+    "specs": [
+      "6A",
+      "Curve series",
+      "Ask for plate / colour"
+    ],
+    "badge": "Home electricals",
+    "image": "/images/products/goldmedal-curve-universal-socket.jpg",
+    "source": "https://mykit.in/public/goldmedal-curve-6a-universal-socket-2m-metallic-grey",
+    "sourceLabel": "Product details"
+  }
+]

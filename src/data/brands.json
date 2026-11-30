@@ -1,0 +1,560 @@
+[
+  {
+    "id": "ashirvad",
+    "name": "Ashirvad",
+    "slug": "ashirvad",
+    "logo": "/images/brands/ashirvad.png",
+    "categoryTag": "Pipes, Fittings & Water Storage",
+    "description": "Complete plumbing piping systems across PVC, UPVC, CPVC, borewell casing pipes, rainwater management, and multi-layer insulated water storage tanks.",
+    "productCount": 24,
+    "subcategories": [
+      {
+        "id": "ashirvad-pvc-pipes",
+        "name": "PVC Pipes",
+        "count": 4
+      },
+      {
+        "id": "ashirvad-upvc-pipes",
+        "name": "UPVC Pipes",
+        "count": 4
+      },
+      {
+        "id": "ashirvad-cpvc-pipes",
+        "name": "CPVC Pipes",
+        "count": 4
+      },
+      {
+        "id": "ashirvad-casing-pipes",
+        "name": "Casing Pipes",
+        "count": 4
+      },
+      {
+        "id": "ashirvad-water-storage-tanks",
+        "name": "Water Storage Tanks",
+        "count": 5
+      },
+      {
+        "id": "ashirvad-water-management-and-concealed-systems",
+        "name": "Water Management & Concealed Systems",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "ideal",
+    "name": "Ideal",
+    "slug": "ideal",
+    "logo": "/images/brands/ideal.svg",
+    "categoryTag": "Copper & Bronze Valves",
+    "description": "Heavy-duty copper-alloy, bronze, and brass valves including gate valves, ball valves, vertical & horizontal check valves, and suction foot valves.",
+    "productCount": 20,
+    "subcategories": [
+      {
+        "id": "ideal-copper-gate-valves",
+        "name": "Copper Gate Valves",
+        "count": 4
+      },
+      {
+        "id": "ideal-copper-ball-valves",
+        "name": "Copper Ball Valves",
+        "count": 4
+      },
+      {
+        "id": "ideal-copper-vertical-valves",
+        "name": "Copper Vertical Valves",
+        "count": 4
+      },
+      {
+        "id": "ideal-copper-horizontal-valves",
+        "name": "Copper Horizontal Valves",
+        "count": 4
+      },
+      {
+        "id": "ideal-copper-foot-valves",
+        "name": "Copper Foot Valves",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "zoloto",
+    "name": "ZOLOTO",
+    "slug": "zoloto",
+    "logo": null,
+    "categoryTag": "Industrial & Plumbing Ball Valves",
+    "description": "Trusted engineering valves for water, utility, and plumbing pipelines including forged brass and bronze full-bore ball valves.",
+    "productCount": 4,
+    "subcategories": [
+      {
+        "id": "zoloto-zoloto-ball-valves",
+        "name": "Zoloto Ball Valves",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "life-valves",
+    "name": "Life Valves",
+    "slug": "life-valves",
+    "logo": null,
+    "categoryTag": "Gold & Forged Ball Valves, Foot Cocks",
+    "description": "Hot-forged brass quarter-turn ball valves, gold-finish heavy-duty valves, and durable pump suction foot cocks.",
+    "productCount": 12,
+    "subcategories": [
+      {
+        "id": "life-valves-life-gold-ball-valves",
+        "name": "Life Gold Ball Valves",
+        "count": 4
+      },
+      {
+        "id": "life-valves-life-forged-ball-valves",
+        "name": "Life Forged Ball Valves",
+        "count": 4
+      },
+      {
+        "id": "life-valves-foot-cocks",
+        "name": "Foot Cocks",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "anchor",
+    "name": "Anchor",
+    "slug": "anchor",
+    "logo": "/images/brands/anchor.svg",
+    "categoryTag": "100% Brass Bathroom Fittings",
+    "description": "Chrome-plated solid brass bathroom and kitchen fittings including pipe bends, swan neck taps, sink cocks, angle valves, washing machine taps, and pillar cocks.",
+    "productCount": 21,
+    "subcategories": [
+      {
+        "id": "anchor-pipe-long-bends",
+        "name": "Pipe Long Bends",
+        "count": 3
+      },
+      {
+        "id": "anchor-pipe-short-bends",
+        "name": "Pipe Short Bends",
+        "count": 3
+      },
+      {
+        "id": "anchor-swan-neck-taps",
+        "name": "Swan Neck Taps",
+        "count": 3
+      },
+      {
+        "id": "anchor-sink-cocks",
+        "name": "Sink Cocks",
+        "count": 3
+      },
+      {
+        "id": "anchor-angle-valves",
+        "name": "Angle Valves",
+        "count": 3
+      },
+      {
+        "id": "anchor-washing-machine-taps",
+        "name": "Washing Machine Taps",
+        "count": 3
+      },
+      {
+        "id": "anchor-pillar-cocks",
+        "name": "Pillar Cocks",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "lk",
+    "name": "L&K",
+    "slug": "lk",
+    "logo": "/images/brands/lk-supremo.png",
+    "categoryTag": "CP Brass Bath & Kitchen Fittings",
+    "description": "Durable chrome-plated brass plumbing fittings covering pipe bends, swan neck faucets, sink cocks, angle valves, washing machine taps, and pillar cocks.",
+    "productCount": 21,
+    "subcategories": [
+      {
+        "id": "lk-pipe-long-bends",
+        "name": "Pipe Long Bends",
+        "count": 3
+      },
+      {
+        "id": "lk-pipe-short-bends",
+        "name": "Pipe Short Bends",
+        "count": 3
+      },
+      {
+        "id": "lk-swan-neck-taps",
+        "name": "Swan Neck Taps",
+        "count": 3
+      },
+      {
+        "id": "lk-sink-cocks",
+        "name": "Sink Cocks",
+        "count": 3
+      },
+      {
+        "id": "lk-angle-valves",
+        "name": "Angle Valves",
+        "count": 3
+      },
+      {
+        "id": "lk-washing-machine-taps",
+        "name": "Washing Machine Taps",
+        "count": 3
+      },
+      {
+        "id": "lk-pillar-cocks",
+        "name": "Pillar Cocks",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "jindal-vignec",
+    "name": "Jindal Vignec",
+    "slug": "jindal-vignec",
+    "logo": "/images/brands/jindal-vignec.svg",
+    "categoryTag": "CP Collection Bath Fittings",
+    "description": "Chrome-plated bath and kitchen fittings including pipe long & short bends, swan neck taps, sink cocks, angle valves, washing machine taps, and pillar cocks.",
+    "productCount": 21,
+    "subcategories": [
+      {
+        "id": "jindal-vignec-pipe-long-bends",
+        "name": "Pipe Long Bends",
+        "count": 3
+      },
+      {
+        "id": "jindal-vignec-pipe-short-bends",
+        "name": "Pipe Short Bends",
+        "count": 3
+      },
+      {
+        "id": "jindal-vignec-swan-neck-taps",
+        "name": "Swan Neck Taps",
+        "count": 3
+      },
+      {
+        "id": "jindal-vignec-sink-cocks",
+        "name": "Sink Cocks",
+        "count": 3
+      },
+      {
+        "id": "jindal-vignec-angle-valves",
+        "name": "Angle Valves",
+        "count": 3
+      },
+      {
+        "id": "jindal-vignec-washing-machine-taps",
+        "name": "Washing Machine Taps",
+        "count": 3
+      },
+      {
+        "id": "jindal-vignec-pillar-cocks",
+        "name": "Pillar Cocks",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "sonata",
+    "name": "Sonata",
+    "slug": "sonata",
+    "logo": null,
+    "categoryTag": "Bath Fittings, Wall Mixers & Sanitaryware",
+    "description": "Residential and project bath fittings, 2-in-1 and 3-in-1 wall mixers, and ceramic sanitaryware.",
+    "productCount": 11,
+    "subcategories": [
+      {
+        "id": "sonata-bath-fittings",
+        "name": "Bath Fittings",
+        "count": 4
+      },
+      {
+        "id": "sonata-wall-mixers",
+        "name": "Wall Mixers",
+        "count": 4
+      },
+      {
+        "id": "sonata-sanitaryware",
+        "name": "Sanitaryware",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "leo",
+    "name": "LEO",
+    "slug": "leo",
+    "logo": "/images/brands/leo.png",
+    "categoryTag": "Plastic Taps & Water Pumps",
+    "description": "Rust-free polymer/PTMT taps and fittings alongside borehole submersible and domestic booster water pumps.",
+    "productCount": 7,
+    "subcategories": [
+      {
+        "id": "leo-plastic-taps",
+        "name": "Plastic Taps",
+        "count": 4
+      },
+      {
+        "id": "leo-water-pumps",
+        "name": "Water Pumps",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "watertec",
+    "name": "Watertec",
+    "slug": "watertec",
+    "logo": "/images/brands/watertec.svg",
+    "categoryTag": "Engineering Polymer Plastic Taps",
+    "description": "Hard-water-resistant engineering polymer bib cocks, long-body taps, 2-way taps, and deck-mounted pillar cocks.",
+    "productCount": 4,
+    "subcategories": [
+      {
+        "id": "watertec-plastic-taps",
+        "name": "Plastic Taps",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "agl",
+    "name": "AGL",
+    "slug": "agl",
+    "logo": null,
+    "categoryTag": "Sanitaryware & Bathware",
+    "description": "Modern ceramic sanitaryware including one-piece closets, tabletop basins, wall-hung toilets, concealed cisterns, and kitchen sinks.",
+    "productCount": 7,
+    "subcategories": [
+      {
+        "id": "agl-sanitary-items",
+        "name": "Sanitary Items",
+        "count": 7
+      }
+    ]
+  },
+  {
+    "id": "plumber",
+    "name": "Plumber",
+    "slug": "plumber",
+    "logo": null,
+    "categoryTag": "Sanitary Items & Piping Systems",
+    "description": "Ceramic sanitaryware, wash basins, bath accessories, and CPVC/uPVC residential piping systems.",
+    "productCount": 7,
+    "subcategories": [
+      {
+        "id": "plumber-sanitary-items",
+        "name": "Sanitary Items",
+        "count": 4
+      },
+      {
+        "id": "plumber-pipes-and-fittings",
+        "name": "Pipes & Fittings",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "onida-ibibo",
+    "name": "Onida Ibibo",
+    "slug": "onida-ibibo",
+    "logo": "/images/brands/onida-ibibo.png",
+    "categoryTag": "CP Faucets & Wall Mixers",
+    "description": "Chrome-plated brass long body taps, short body taps, washing machine taps, and multi-utility bathroom wall mixers.",
+    "productCount": 12,
+    "subcategories": [
+      {
+        "id": "onida-ibibo-long-body-taps",
+        "name": "Long Body Taps",
+        "count": 3
+      },
+      {
+        "id": "onida-ibibo-short-body-taps",
+        "name": "Short Body Taps",
+        "count": 3
+      },
+      {
+        "id": "onida-ibibo-washing-machine-taps",
+        "name": "Washing Machine Taps",
+        "count": 3
+      },
+      {
+        "id": "onida-ibibo-wall-mixers",
+        "name": "Wall Mixers",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "toy",
+    "name": "Toy",
+    "slug": "toy",
+    "logo": null,
+    "categoryTag": "Showers, Health Faucets & Bath Hardware",
+    "description": "Complete bath solutions covering showers, health faucets, towel racks, floor drain jalis, CP flanges, brass spindles, waste couplings, and CP fittings.",
+    "productCount": 32,
+    "subcategories": [
+      {
+        "id": "toy-showers",
+        "name": "Showers",
+        "count": 4
+      },
+      {
+        "id": "toy-health-faucets",
+        "name": "Health Faucets",
+        "count": 4
+      },
+      {
+        "id": "toy-towel-racks",
+        "name": "Towel Racks",
+        "count": 4
+      },
+      {
+        "id": "toy-jali-drain-gratings",
+        "name": "Jali / Drain Gratings",
+        "count": 3
+      },
+      {
+        "id": "toy-cp-flanges",
+        "name": "CP Flanges",
+        "count": 3
+      },
+      {
+        "id": "toy-spindles",
+        "name": "Spindles",
+        "count": 3
+      },
+      {
+        "id": "toy-waste-couplings",
+        "name": "Waste Couplings",
+        "count": 4
+      },
+      {
+        "id": "toy-cp-bath-and-kitchen-fittings",
+        "name": "CP Bath & Kitchen Fittings",
+        "count": 7
+      }
+    ]
+  },
+  {
+    "id": "rn",
+    "name": "R & N",
+    "slug": "rn",
+    "logo": null,
+    "categoryTag": "Faucets, Valves, Showers & Sanitary",
+    "description": "Chrome-plated faucets, brass & uPVC valves, shower diverters, and sanitary hygiene accessories.",
+    "productCount": 14,
+    "subcategories": [
+      {
+        "id": "rn-faucets-and-taps",
+        "name": "Faucets & Taps",
+        "count": 4
+      },
+      {
+        "id": "rn-valves",
+        "name": "Valves",
+        "count": 4
+      },
+      {
+        "id": "rn-showers-and-diverters",
+        "name": "Showers & Diverters",
+        "count": 3
+      },
+      {
+        "id": "rn-sanitary-items",
+        "name": "Sanitary Items",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "lk-supremo",
+    "name": "L&K Supremo",
+    "slug": "lk-supremo",
+    "logo": "/images/brands/lk-supremo.png",
+    "categoryTag": "Premium Mixers, Diverters & Flush Systems",
+    "description": "Coordinated chrome-plated brass fixtures including diverters, sink mixers, wall mixers, flush valves, centre hole basin mixers, and flush cocks.",
+    "productCount": 18,
+    "subcategories": [
+      {
+        "id": "lk-supremo-diverter-and-shower-valves",
+        "name": "Diverter & Shower Valves",
+        "count": 3
+      },
+      {
+        "id": "lk-supremo-sink-mixers",
+        "name": "Sink Mixers",
+        "count": 3
+      },
+      {
+        "id": "lk-supremo-wall-mixers",
+        "name": "Wall Mixers",
+        "count": 3
+      },
+      {
+        "id": "lk-supremo-flush-valves",
+        "name": "Flush Valves",
+        "count": 3
+      },
+      {
+        "id": "lk-supremo-centre-hole-basin-mixers",
+        "name": "Centre Hole Basin Mixers",
+        "count": 3
+      },
+      {
+        "id": "lk-supremo-flush-cocks",
+        "name": "Flush Cocks",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "goldmedal",
+    "name": "Goldmedal",
+    "slug": "goldmedal",
+    "logo": null,
+    "categoryTag": "Electrical Wires, Switches & Accessories",
+    "description": "Flame-retardant house wiring cables, modular switches, cover plates, sockets, MCBs, lighting, and home electrical appliances.",
+    "productCount": 19,
+    "subcategories": [
+      {
+        "id": "goldmedal-electrical-wires",
+        "name": "Electrical Wires",
+        "count": 4
+      },
+      {
+        "id": "goldmedal-electrical-switches",
+        "name": "Electrical Switches",
+        "count": 4
+      },
+      {
+        "id": "goldmedal-other-electrical-items",
+        "name": "Other Electrical Items",
+        "count": 11
+      }
+    ]
+  },
+  {
+    "id": "hp-adhesives",
+    "name": "HP Adhesives",
+    "slug": "hp-adhesives",
+    "logo": "/images/brands/hp-adhesives.png",
+    "categoryTag": "CPVC & UPVC Solvent Cements",
+    "description": "High-strength plumbing solvent cements and pipe primers engineered for leak-proof CPVC and UPVC pipe joints.",
+    "productCount": 6,
+    "subcategories": [
+      {
+        "id": "hp-adhesives-cpvc-gums",
+        "name": "CPVC Gums",
+        "count": 3
+      },
+      {
+        "id": "hp-adhesives-upvc-gums",
+        "name": "UPVC Gums",
+        "count": 3
+      }
+    ]
+  }
+]

@@ -6,11 +6,11 @@ import { scrollToSection } from '../config/business';
 const NAV_LINKS = [
   { label: 'Home', href: '#home' },
   { label: 'Our Store', href: '#store' },
-  { label: 'Products', href: '#products' },
+  { label: 'Brands', href: '#brands' },
   { label: 'Contact', href: '#contact' },
 ];
 
-export default function Navbar() {
+export default function Navbar({ onResetToAllBrands }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeHref, setActiveHref] = useState('#home');
@@ -19,8 +19,8 @@ export default function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 12);
 
-      const sectionIds = ['#home', '#store', '#products', '#contact'];
-      const scrollPosition = window.scrollY + 140;
+      const sectionIds = ['#home', '#store', '#brands', '#contact'];
+      const scrollPosition = window.scrollY + 150;
       const atBottom =
         window.innerHeight + window.scrollY >=
         document.documentElement.scrollHeight - 24;
@@ -72,6 +72,9 @@ export default function Navbar() {
     event.preventDefault();
     setActiveHref(href);
     setMobileOpen(false);
+    if (href === '#brands' && onResetToAllBrands) {
+      onResetToAllBrands();
+    }
     scrollToSection(href);
   };
 
@@ -82,8 +85,8 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-[68px] lg:h-[74px] items-center justify-between gap-4">
-          {/* Brand Logo */}
+        <div className="flex h-[76px] sm:h-[82px] lg:h-[88px] items-center justify-between gap-4">
+          {/* Enlarged Brand Logo */}
           <a
             href="#home"
             onClick={(e) => handleNavClick(e, '#home')}
@@ -93,7 +96,7 @@ export default function Navbar() {
             <img
               src="/logo.png"
               alt="SAIKUMAR Valves & Cocks"
-              className="h-8 min-[360px]:h-9 sm:h-10 lg:h-11 w-auto max-w-[165px] min-[360px]:max-w-[180px] sm:max-w-[210px] object-contain select-none"
+              className="h-12 min-[360px]:h-[52px] sm:h-14 lg:h-[64px] w-auto max-w-[225px] min-[360px]:max-w-[250px] sm:max-w-[295px] lg:max-w-[335px] object-contain select-none"
             />
           </a>
 
@@ -132,14 +135,14 @@ export default function Navbar() {
           {/* Desktop CTA Button */}
           <div className="hidden md:flex items-center shrink-0">
             <motion.a
-              href="#products"
-              onClick={(e) => handleNavClick(e, '#products')}
+              href="#brands"
+              onClick={(e) => handleNavClick(e, '#brands')}
               whileHover={{ y: -1 }}
               whileTap={{ scale: 0.985 }}
               transition={{ duration: 0.15 }}
               className="inline-flex items-center justify-center rounded-lg bg-[#2785CE] px-5 py-2.5 text-sm font-semibold text-white shadow-[0_2px_10px_rgba(39,133,206,0.28)] hover:bg-[#1E6EAD] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2785CE] transition-colors duration-150"
             >
-              Explore Products
+              Explore Brands
             </motion.a>
           </div>
 
@@ -157,7 +160,7 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Dropdown Navigation (overlay positioned so layout height never shifts during scroll) */}
+      {/* Mobile Dropdown Navigation */}
       <AnimatePresence initial={false}>
         {mobileOpen && (
           <motion.nav
@@ -194,11 +197,11 @@ export default function Navbar() {
 
               <div className="pt-3 border-t border-[#E5EDF5]">
                 <a
-                  href="#products"
-                  onClick={(e) => handleNavClick(e, '#products')}
+                  href="#brands"
+                  onClick={(e) => handleNavClick(e, '#brands')}
                   className="flex min-h-[44px] w-full items-center justify-center rounded-lg bg-[#2785CE] px-5 py-3 text-sm font-semibold text-white shadow-[0_2px_10px_rgba(39,133,206,0.25)] hover:bg-[#1E6EAD] transition-colors"
                 >
-                  Explore Products
+                  Explore Brands
                 </a>
               </div>
             </div>

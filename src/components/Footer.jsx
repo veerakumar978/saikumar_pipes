@@ -6,31 +6,31 @@ import {
   toTelHref,
   toWhatsAppHref,
 } from '../config/business';
-import { CATEGORIES } from '../data/catalog';
+import { BRANDS } from '../data/catalog';
 
 const QUICK_LINKS = [
   { label: 'Home', href: '#home' },
   { label: 'Our Store', href: '#store' },
-  { label: 'Product Catalogue', href: '#products' },
+  { label: 'All Brands', href: '#brands' },
   { label: 'Contact Details', href: '#contact' },
 ];
 
-export default function Footer({ onSelectCategory }) {
+export default function Footer({ onSelectBrand }) {
   const currentYear = new Date().getFullYear();
   const whatsappNumbers = businessInfo.whatsappEnabledNumbers ?? [];
-  const categoryLinks = CATEGORIES.filter((c) => c.id !== 'all');
+  const featuredBrands = BRANDS.slice(0, 6);
 
   const handleSmoothScroll = (event, href) => {
     event.preventDefault();
     scrollToSection(href);
   };
 
-  const handleCategoryClick = (event, categoryId) => {
+  const handleBrandClick = (event, brandId) => {
     event.preventDefault();
-    if (onSelectCategory) {
-      onSelectCategory(categoryId);
+    if (onSelectBrand) {
+      onSelectBrand(brandId);
     }
-    scrollToSection('#products');
+    scrollToSection('#brands');
   };
 
   const handleBackToTop = () => {
@@ -55,7 +55,7 @@ export default function Footer({ onSelectCategory }) {
                 alt="SAIKUMAR Valves & Cocks"
                 loading="lazy"
                 decoding="async"
-                className="h-9 sm:h-10 w-auto max-w-[180px] object-contain select-none"
+                className="h-10 sm:h-11 w-auto max-w-[195px] object-contain select-none"
               />
             </a>
 
@@ -64,9 +64,9 @@ export default function Footer({ onSelectCategory }) {
             </h2>
 
             <p className="mt-2.5 max-w-sm text-sm leading-[1.7] text-[#C5D8EB]">
-              Wholesale plumbing and electrical store supplying pipes &amp;
-              fittings, bathware, pumps and modular electricals in
-              Rajamahendravaram.
+              Wholesale plumbing and electrical store supplying pipes, copper
+              &amp; brass valves, bath fittings, sanitaryware, adhesives and
+              modular electricals in Rajamahendravaram.
             </p>
           </div>
 
@@ -90,20 +90,20 @@ export default function Footer({ onSelectCategory }) {
             </ul>
           </div>
 
-          {/* Column 3: Product Categories */}
+          {/* Column 3: Top Brands */}
           <div className="lg:col-span-2">
             <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-[#8EC5F3]">
-              Categories
+              Top Brands
             </h2>
             <ul className="mt-4 space-y-1.5">
-              {categoryLinks.map((category) => (
-                <li key={category.id}>
+              {featuredBrands.map((brand) => (
+                <li key={brand.id}>
                   <a
-                    href="#products"
-                    onClick={(e) => handleCategoryClick(e, category.id)}
+                    href={`#brand-${brand.id}`}
+                    onClick={(e) => handleBrandClick(e, brand.id)}
                     className="inline-flex min-h-[36px] items-center text-sm text-[#D7E6F5] hover:text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7CC4FA] rounded"
                   >
-                    {category.label}
+                    {brand.name}
                   </a>
                 </li>
               ))}
