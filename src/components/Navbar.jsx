@@ -4,9 +4,8 @@ import { Menu, X } from 'lucide-react';
 
 const NAV_LINKS = [
   { label: 'Home', href: '#home' },
-  { label: 'About', href: '#about' },
+  { label: 'Our Store', href: '#store' },
   { label: 'Products', href: '#products' },
-  { label: 'Brands', href: '#brands' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -19,8 +18,7 @@ export default function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 12);
 
-      // Update active nav item based on current scroll position
-      const sectionIds = ['#home', '#about', '#products', '#brands', '#contact'];
+      const sectionIds = ['#home', '#store', '#products', '#contact'];
       const scrollPosition = window.scrollY + 140;
       let current = '#home';
 
@@ -76,12 +74,12 @@ export default function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-[#E5EDF5] transition-shadow duration-200 ${
+      className={`sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-[#E5EDF5] transition-shadow duration-200 ${
         scrolled ? 'shadow-[0_6px_24px_-8px_rgba(18,59,104,0.12)]' : 'shadow-none'
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-[70px] lg:h-[76px] items-center justify-between gap-4">
+        <div className="flex h-[68px] lg:h-[74px] items-center justify-between gap-4">
           {/* Brand Logo */}
           <a
             href="#home"
@@ -94,7 +92,7 @@ export default function Navbar() {
               alt="SAAIKUMAR Valves & Cocks"
               width={1498}
               height={436}
-              className="h-8 min-[360px]:h-9 sm:h-10 lg:h-11 w-auto max-w-[160px] min-[360px]:max-w-[175px] sm:max-w-[200px] object-contain select-none"
+              className="h-8 min-[360px]:h-9 sm:h-10 lg:h-11 w-auto max-w-[160px] min-[360px]:max-w-[175px] sm:max-w-[205px] object-contain select-none"
             />
           </a>
 
@@ -111,7 +109,7 @@ export default function Navbar() {
                   href={link.href}
                   onClick={(e) => handleNavClick(e, link.href)}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`relative md:px-2.5 lg:px-3.5 py-2 text-[0.9375rem] font-medium rounded-lg transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2785CE] ${
+                  className={`relative md:px-3 lg:px-4 py-2 text-[0.9375rem] font-medium rounded-lg transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2785CE] ${
                     isActive
                       ? 'text-[#123B68]'
                       : 'text-[#263746] hover:text-[#2785CE] hover:bg-[#F0F7FF]/70'
@@ -122,7 +120,7 @@ export default function Navbar() {
                     <motion.span
                       layoutId="activeNavUnderline"
                       transition={{ type: 'spring', stiffness: 420, damping: 34 }}
-                      className="absolute inset-x-2.5 lg:inset-x-3.5 -bottom-[1px] h-[2px] rounded-full bg-[#2785CE]"
+                      className="absolute inset-x-3 lg:inset-x-4 -bottom-[1px] h-[2px] rounded-full bg-[#2785CE]"
                     />
                   )}
                 </a>
@@ -133,14 +131,14 @@ export default function Navbar() {
           {/* Desktop CTA Button */}
           <div className="hidden md:flex items-center shrink-0">
             <motion.a
-              href="#contact"
-              onClick={(e) => handleNavClick(e, '#contact')}
+              href="#products"
+              onClick={(e) => handleNavClick(e, '#products')}
               whileHover={{ y: -1 }}
               whileTap={{ scale: 0.985 }}
               transition={{ duration: 0.15 }}
               className="inline-flex items-center justify-center rounded-lg bg-[#2785CE] px-5 py-2.5 text-sm font-semibold text-white shadow-[0_2px_10px_rgba(39,133,206,0.28)] hover:bg-[#1E6EAD] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2785CE] transition-colors duration-150"
             >
-              Contact Us
+              Explore Products
             </motion.a>
           </div>
 
@@ -151,7 +149,7 @@ export default function Navbar() {
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={mobileOpen}
             aria-controls="mobile-navigation"
-            className="md:hidden inline-flex items-center justify-center h-11 w-11 rounded-lg border border-[#E5EDF5] text-[#123B68] hover:bg-[#F0F7FF] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2785CE] transition-colors"
+            className="md:hidden inline-flex items-center justify-center h-11 w-11 rounded-lg border border-[#E5EDF5] text-[#123B68] hover:bg-[#F0F7FF] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2785CE] transition-colors cursor-pointer"
           >
             {mobileOpen ? <X className="h-5 w-5" aria-hidden="true" /> : <Menu className="h-5 w-5" aria-hidden="true" />}
           </button>
@@ -179,7 +177,7 @@ export default function Navbar() {
                     href={link.href}
                     onClick={(e) => handleNavClick(e, link.href)}
                     aria-current={isActive ? 'page' : undefined}
-                    className={`flex items-center justify-between rounded-lg px-3.5 py-3 text-[0.95rem] font-medium transition-colors ${
+                    className={`flex min-h-[44px] items-center justify-between rounded-lg px-3.5 py-2.5 text-[0.95rem] font-medium transition-colors ${
                       isActive
                         ? 'bg-[#F0F7FF] text-[#123B68] font-semibold'
                         : 'text-[#263746] hover:bg-[#F0F7FF]/70 hover:text-[#2785CE]'
@@ -195,11 +193,11 @@ export default function Navbar() {
 
               <div className="pt-3 border-t border-[#E5EDF5]">
                 <a
-                  href="#contact"
-                  onClick={(e) => handleNavClick(e, '#contact')}
-                  className="flex w-full items-center justify-center rounded-lg bg-[#2785CE] px-5 py-3 text-sm font-semibold text-white shadow-[0_2px_10px_rgba(39,133,206,0.25)] hover:bg-[#1E6EAD] transition-colors"
+                  href="#products"
+                  onClick={(e) => handleNavClick(e, '#products')}
+                  className="flex min-h-[44px] w-full items-center justify-center rounded-lg bg-[#2785CE] px-5 py-3 text-sm font-semibold text-white shadow-[0_2px_10px_rgba(39,133,206,0.25)] hover:bg-[#1E6EAD] transition-colors"
                 >
-                  Contact Us
+                  Explore Products
                 </a>
               </div>
             </div>
