@@ -8,15 +8,16 @@
     "subcategoryName": "PVC Pipes",
     "name": "Silent Plus SWR Pipes",
     "description": "Three-layer mineral-filled uPVC soil, waste and rainwater drainage pipes.",
-    "image": "/images/products/ashirvad-silent-plus-swr.png",
+    "image": "/images/hd-catalog/ash-pvc-pushfit-pipe.png",
     "additionalImages": [],
-    "material": "Three-layer mineral-filled uPVC / PVC",
+    "material": "Grey Three-Layer Rigid PVC / SWR",
     "features": [
       "Pushfit & Solfit jointing options",
       "Low-noise acoustic drainage under 10 dB*",
-      "UV-stabilized outer layer"
+      "UV-stabilized grey outer layer"
     ],
     "specifications": {
+      "Color": "Grey",
       "Standard": "SWR Drainage System",
       "Jointing": "Pushfit / Solfit"
     },
@@ -33,32 +34,32 @@
     "applications": [
       "Soil, waste & rainwater drainage lines"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.ashirvad.com/product/silent-plus-pipes/",
     "sourceLabel": "Ashirvad specs",
     "isExisting": true
   },
   {
-    "id": "ashirvad-pvc-swr-ringfit",
-    "slug": "ashirvad-pvc-swr-ringfit",
+    "id": "ashirvad-pvc-solfit-grey-pipe",
+    "slug": "ashirvad-pvc-solfit-grey-pipe",
     "brandId": "ashirvad",
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-pvc-pipes",
     "subcategoryName": "PVC Pipes",
-    "name": "Ashirvad SWR Ringfit Drainage Pipe",
-    "description": "Rubber-ring sealed PVC SWR pipe designed for leak-proof soil, waste, and rainwater drainage stacks.",
-    "image": "/images/category-pvc.png",
+    "name": "Ashirvad Grey PVC Solfit Drainage Pipe",
+    "description": "Grey rigid PVC SWR Solfit pipe designed for leak-proof soil, waste, and rainwater drainage stacks.",
+    "image": "/images/hd-catalog/ash-pvc-solfit-pipe.png",
     "additionalImages": [],
-    "material": "Rigid uPVC / PVC",
+    "material": "Grey Rigid PVC",
     "features": [
-      "Factory-fitted rubber seal ring",
-      "Thermal expansion compensation",
-      "Smooth inner bore resists scaling"
+      "Solvent-cement Solfit socket",
+      "Smooth inner bore resists scaling",
+      "Standard grey colour"
     ],
     "specifications": {
-      "Type": "SWR Ringfit",
-      "Verification Note": "Confirm exact class (Type A/B) with store"
+      "Color": "Grey",
+      "Type": "PVC SWR Solfit"
     },
     "availableSizes": [
       "75 mm",
@@ -73,8 +74,8 @@
       "Building drainage stacks",
       "Rainwater downpipes"
     ],
-    "imageSource": "existing-site",
-    "verificationStatus": "requires-confirmation",
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
     "source": null,
     "sourceLabel": null,
     "isExisting": false
@@ -86,17 +87,18 @@
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-pvc-pipes",
     "subcategoryName": "PVC Pipes",
-    "name": "Ashirvad Rigid PVC Agri & Utility Pipe",
-    "description": "Rigid PVC pressure pipes for agricultural water supply, bore delivery, and general utility piping.",
-    "image": "/images/category-pvc.png",
+    "name": "Ashirvad Grey PVC Agri & Utility Pipe",
+    "description": "Grey rigid PVC pressure pipes for agricultural water supply, bore delivery, and general utility piping.",
+    "image": "/images/hd-catalog/ash-pvc-agri-pipe.png",
     "additionalImages": [],
-    "material": "Rigid PVC",
+    "material": "Grey Rigid PVC",
     "features": [
       "Corrosion & chemical resistant",
-      "Lightweight easy solvent-cement installation",
-      "Smooth interior flow"
+      "Lightweight solvent-cement installation",
+      "Standard grey finish"
     ],
     "specifications": {
+      "Color": "Grey",
       "Pressure Class": "Multiple pressure classes available (confirm with store)"
     },
     "availableSizes": [
@@ -111,46 +113,229 @@
       "Agricultural irrigation",
       "Utility cold water lines"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-pvc-elbow",
+    "slug": "ashirvad-pvc-elbow",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-pvc-pipes",
+    "subcategoryName": "PVC Pipes",
+    "name": "Ashirvad Grey PVC Elbow",
+    "description": "Precision-moulded grey rigid PVC 90° elbow for directional changes in PVC & SWR drainage pipelines.",
+    "image": "/images/hd-catalog/ash-pvc-elbow.png",
+    "additionalImages": [],
+    "material": "Grey Rigid PVC",
+    "features": [
+      "Uniform grey colour match",
+      "Precision socket tolerance",
+      "Corrosion & leak resistant"
+    ],
+    "specifications": {
+      "Color": "Grey",
+      "Series": "Ashirvad PVC / SWR Fittings"
+    },
+    "availableSizes": [
+      "20 mm to 110 mm (confirm stock)"
+    ],
+    "availableVariants": [
+      "Plain Solfit",
+      "Pushfit / Threaded"
+    ],
+    "applications": [
+      "Drainage, agri & utility PVC lines"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-pvc-tee",
+    "slug": "ashirvad-pvc-tee",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-pvc-pipes",
+    "subcategoryName": "PVC Pipes",
+    "name": "Ashirvad Grey PVC Tee",
+    "description": "Moulded grey PVC equal tee fitting for clean 90° branch connections in rigid PVC and SWR drainage runs.",
+    "image": "/images/hd-catalog/ash-pvc-tee.png",
+    "additionalImages": [],
+    "material": "Grey Rigid PVC",
+    "features": [
+      "Uniform grey colour match",
+      "Precision socket tolerance",
+      "Corrosion & leak resistant"
+    ],
+    "specifications": {
+      "Color": "Grey",
+      "Series": "Ashirvad PVC / SWR Fittings"
+    },
+    "availableSizes": [
+      "20 mm to 110 mm (confirm stock)"
+    ],
+    "availableVariants": [
+      "Plain Solfit",
+      "Pushfit / Threaded"
+    ],
+    "applications": [
+      "Drainage, agri & utility PVC lines"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-pvc-coupling",
+    "slug": "ashirvad-pvc-coupling",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-pvc-pipes",
+    "subcategoryName": "PVC Pipes",
+    "name": "Ashirvad Grey PVC Coupling",
+    "description": "Heavy-duty grey PVC straight coupler socket for extending straight rigid PVC and SWR pipe runs.",
+    "image": "/images/hd-catalog/ash-pvc-coupler.png",
+    "additionalImages": [],
+    "material": "Grey Rigid PVC",
+    "features": [
+      "Uniform grey colour match",
+      "Precision socket tolerance",
+      "Corrosion & leak resistant"
+    ],
+    "specifications": {
+      "Color": "Grey",
+      "Series": "Ashirvad PVC / SWR Fittings"
+    },
+    "availableSizes": [
+      "20 mm to 110 mm (confirm stock)"
+    ],
+    "availableVariants": [
+      "Plain Solfit",
+      "Pushfit / Threaded"
+    ],
+    "applications": [
+      "Drainage, agri & utility PVC lines"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-pvc-bend",
+    "slug": "ashirvad-pvc-bend",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-pvc-pipes",
+    "subcategoryName": "PVC Pipes",
+    "name": "Ashirvad Grey PVC Bend",
+    "description": "Smooth-radius grey PVC pipe bend minimizing flow resistance in domestic and commercial waste lines.",
+    "image": "/images/hd-catalog/ash-pvc-bend.png",
+    "additionalImages": [],
+    "material": "Grey Rigid PVC",
+    "features": [
+      "Uniform grey colour match",
+      "Precision socket tolerance",
+      "Corrosion & leak resistant"
+    ],
+    "specifications": {
+      "Color": "Grey",
+      "Series": "Ashirvad PVC / SWR Fittings"
+    },
+    "availableSizes": [
+      "20 mm to 110 mm (confirm stock)"
+    ],
+    "availableVariants": [
+      "Plain Solfit",
+      "Pushfit / Threaded"
+    ],
+    "applications": [
+      "Drainage, agri & utility PVC lines"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-pvc-end-cap",
+    "slug": "ashirvad-pvc-end-cap",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-pvc-pipes",
+    "subcategoryName": "PVC Pipes",
+    "name": "Ashirvad Grey PVC End Cap",
+    "description": "Rigid grey PVC plain socket end cap for sealing terminated pipe ends and pressure testing.",
+    "image": "/images/hd-catalog/ash-pvc-end-cap-hd.jpg",
+    "additionalImages": [],
+    "material": "Grey Rigid PVC",
+    "features": [
+      "Uniform grey colour match",
+      "Precision socket tolerance",
+      "Corrosion & leak resistant"
+    ],
+    "specifications": {
+      "Color": "Grey",
+      "Series": "Ashirvad PVC / SWR Fittings"
+    },
+    "availableSizes": [
+      "20 mm to 110 mm (confirm stock)"
+    ],
+    "availableVariants": [
+      "Plain Solfit",
+      "Pushfit / Threaded"
+    ],
+    "applications": [
+      "Drainage, agri & utility PVC lines"
+    ],
+    "imageSource": "representative",
     "verificationStatus": "requires-confirmation",
     "source": null,
     "sourceLabel": null,
     "isExisting": false
   },
   {
-    "id": "ashirvad-pvc-swr-fittings",
-    "slug": "ashirvad-pvc-swr-fittings",
+    "id": "ashirvad-pvc-adaptor",
+    "slug": "ashirvad-pvc-adaptor",
     "brandId": "ashirvad",
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-pvc-pipes",
     "subcategoryName": "PVC Pipes",
-    "name": "Ashirvad PVC SWR Bends, Tees & Couplers",
-    "description": "Complete range of PVC drainage fittings including 87.5° bends, door bends, single/double tees, and couplers.",
-    "image": "/images/category-pvc.png",
+    "name": "Ashirvad Grey PVC Adaptor",
+    "description": "Grey rigid PVC threaded male/female adaptor fitting for connecting PVC pipe lines to threaded valves and pumps.",
+    "image": "/images/hd-catalog/ash-pvc-adaptor-hd.jpg",
     "additionalImages": [],
-    "material": "Rigid PVC",
+    "material": "Grey Rigid PVC",
     "features": [
-      "Precision-moulded leak-free sockets",
-      "Available with inspection door access",
-      "Compatible with Ashirvad SWR pipes"
+      "Uniform grey colour match",
+      "Precision socket tolerance",
+      "Corrosion & leak resistant"
     ],
     "specifications": {
-      "Compatibility": "SWR Pushfit & Solfit Systems"
+      "Color": "Grey",
+      "Series": "Ashirvad PVC / SWR Fittings"
     },
     "availableSizes": [
-      "75 mm",
-      "110 mm"
+      "20 mm to 110 mm (confirm stock)"
     ],
     "availableVariants": [
-      "87.5° Bend",
-      "Door Tee",
-      "45° Shoe Bend",
-      "Nahani Trap"
+      "Plain Solfit",
+      "Pushfit / Threaded"
     ],
     "applications": [
-      "Bathroom & kitchen drainage routing"
+      "Drainage, agri & utility PVC lines"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "representative",
     "verificationStatus": "requires-confirmation",
     "source": null,
     "sourceLabel": null,
@@ -165,15 +350,16 @@
     "subcategoryName": "UPVC Pipes",
     "name": "Aqualife uPVC Piping System",
     "description": "Lead-free uPVC pipe range for potable cold-water distribution.",
-    "image": "/images/products/ashirvad-aqualife-upvc.png",
+    "image": "/images/hd-catalog/ash-upvc-aqualife-pipe.png",
     "additionalImages": [],
-    "material": "Lead-free uPVC",
+    "material": "White Lead-free uPVC",
     "features": [
-      "Lead-free safe for potable water",
+      "Crisp white lead-free potable pipe",
       "UV-resistant formulation",
-      "ASTMD1785 standard compliance"
+      "ASTM D1785 standard compliance"
     ],
     "specifications": {
+      "Color": "White",
       "Schedule": "SCH 40 / SCH 80",
       "Standard": "ASTM D1785"
     },
@@ -187,7 +373,7 @@
     "applications": [
       "Potable cold-water distribution"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.ashirvad.com/product/ashirvad-upvc-aqualife/",
     "sourceLabel": "Ashirvad specs",
@@ -200,17 +386,18 @@
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-upvc-pipes",
     "subcategoryName": "UPVC Pipes",
-    "name": "Ashirvad uPVC Schedule 40 Pressure Pipe",
-    "description": "Standard-pressure lead-free uPVC pipe ideal for domestic cold-water plumbing lines and overhead tank connections.",
-    "image": "/images/category-upvc.png",
+    "name": "Ashirvad White uPVC Schedule 40 Pressure Pipe",
+    "description": "Standard-pressure white lead-free uPVC pipe ideal for domestic cold-water plumbing lines and overhead tank connections.",
+    "image": "/images/hd-catalog/ash-upvc-sch40-pipe.png",
     "additionalImages": [],
-    "material": "Lead-free uPVC",
+    "material": "White Lead-free uPVC",
     "features": [
       "High tensile & impact strength",
       "Zero rust or galvanic corrosion",
       "Fast solvent-weld assembly"
     ],
     "specifications": {
+      "Color": "White",
       "Schedule": "SCH 40",
       "Standard": "ASTM D1785"
     },
@@ -230,7 +417,7 @@
       "Home cold water lines",
       "Terrace distribution"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": null,
     "sourceLabel": null,
@@ -243,17 +430,18 @@
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-upvc-pipes",
     "subcategoryName": "UPVC Pipes",
-    "name": "Ashirvad uPVC Schedule 80 Heavy-Duty Pipe",
-    "description": "Thick-walled Schedule 80 uPVC pipe engineered for high-pressure risers, pump delivery lines, and commercial buildings.",
-    "image": "/images/category-upvc.png",
+    "name": "Ashirvad White uPVC Schedule 80 Heavy-Duty Pipe",
+    "description": "Thick-walled white Schedule 80 uPVC pipe engineered for high-pressure risers, pump delivery lines, and commercial buildings.",
+    "image": "/images/hd-catalog/ash-upvc-aqualife-pipe.png",
     "additionalImages": [],
-    "material": "Heavy-duty uPVC",
+    "material": "White Heavy-duty uPVC",
     "features": [
       "Higher wall thickness for elevated pressure",
       "Weather & UV resistant",
-      "Hygienic potable water grade"
+      "Hygienic potable white grade"
     ],
     "specifications": {
+      "Color": "White",
       "Schedule": "SCH 80",
       "Standard": "ASTM D1785"
     },
@@ -268,51 +456,260 @@
       "High-rise plumbing risers",
       "Pump discharge lines"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": null,
     "sourceLabel": null,
     "isExisting": false
   },
   {
-    "id": "ashirvad-upvc-fittings-set",
-    "slug": "ashirvad-upvc-fittings-set",
+    "id": "ashirvad-upvc-elbow",
+    "slug": "ashirvad-upvc-elbow",
     "brandId": "ashirvad",
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-upvc-pipes",
     "subcategoryName": "UPVC Pipes",
-    "name": "Ashirvad uPVC Elbows, Tees & Brass FTA/MTA",
-    "description": "Matching uPVC pressure fittings including 90° elbows, tees, unions, and brass-threaded adapters for tap points.",
-    "image": "/images/category-upvc.png",
+    "name": "Ashirvad White UPVC Elbow",
+    "description": "White Schedule 80 UPVC 90-degree elbow engineered for leak-proof cold water directional joints.",
+    "image": "/images/hd-catalog/ash-upvc-elbow-90.png",
     "additionalImages": [],
-    "material": "uPVC with Brass Insert options",
+    "material": "White Lead-free uPVC",
     "features": [
-      "Brass-threaded inserts for leak-proof tap points",
-      "SCH 80 pressure rated",
-      "Tight dimensional tolerances"
+      "Uniform white Aqualife finish",
+      "SCH 80 heavy-duty sockets",
+      "Potable water safe"
     ],
     "specifications": {
-      "Standard": "ASTM D2467 (Confirm exact variant)"
+      "Color": "White",
+      "Series": "Ashirvad Aqualife UPVC"
     },
     "availableSizes": [
       "1/2 in",
       "3/4 in",
       "1 in",
       "1¼ in",
+      "1½ in",
       "2 in"
     ],
     "availableVariants": [
-      "Elbow 90°",
-      "Equal Tee",
-      "Brass Elbow",
-      "Brass FTA / MTA",
-      "Union"
+      "SCH 40",
+      "SCH 80"
     ],
     "applications": [
-      "Cold-water plumbing joints & valve connections"
+      "Potable cold-water plumbing & pump headers"
     ],
-    "imageSource": "existing-site",
-    "verificationStatus": "requires-confirmation",
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-upvc-tee",
+    "slug": "ashirvad-upvc-tee",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-upvc-pipes",
+    "subcategoryName": "UPVC Pipes",
+    "name": "Ashirvad White UPVC Tee",
+    "description": "White heavy-duty UPVC equal tee fitting for cold water branch distribution lines.",
+    "image": "/images/hd-catalog/ash-upvc-tee.png",
+    "additionalImages": [],
+    "material": "White Lead-free uPVC",
+    "features": [
+      "Uniform white Aqualife finish",
+      "SCH 80 heavy-duty sockets",
+      "Potable water safe"
+    ],
+    "specifications": {
+      "Color": "White",
+      "Series": "Ashirvad Aqualife UPVC"
+    },
+    "availableSizes": [
+      "1/2 in",
+      "3/4 in",
+      "1 in",
+      "1¼ in",
+      "1½ in",
+      "2 in"
+    ],
+    "availableVariants": [
+      "SCH 40",
+      "SCH 80"
+    ],
+    "applications": [
+      "Potable cold-water plumbing & pump headers"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-upvc-coupling",
+    "slug": "ashirvad-upvc-coupling",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-upvc-pipes",
+    "subcategoryName": "UPVC Pipes",
+    "name": "Ashirvad White UPVC Coupling",
+    "description": "White Aqualife UPVC straight coupler for rigid cold-water pipe extensions.",
+    "image": "/images/hd-catalog/ash-upvc-coupler.png",
+    "additionalImages": [],
+    "material": "White Lead-free uPVC",
+    "features": [
+      "Uniform white Aqualife finish",
+      "SCH 80 heavy-duty sockets",
+      "Potable water safe"
+    ],
+    "specifications": {
+      "Color": "White",
+      "Series": "Ashirvad Aqualife UPVC"
+    },
+    "availableSizes": [
+      "1/2 in",
+      "3/4 in",
+      "1 in",
+      "1¼ in",
+      "1½ in",
+      "2 in"
+    ],
+    "availableVariants": [
+      "SCH 40",
+      "SCH 80"
+    ],
+    "applications": [
+      "Potable cold-water plumbing & pump headers"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-upvc-socket",
+    "slug": "ashirvad-upvc-socket",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-upvc-pipes",
+    "subcategoryName": "UPVC Pipes",
+    "name": "Ashirvad White UPVC Socket",
+    "description": "White UPVC threaded/plain female socket (FTA) with hexagonal grip for leak-free connections.",
+    "image": "/images/hd-catalog/ash-upvc-socket-fapt.png",
+    "additionalImages": [],
+    "material": "White Lead-free uPVC",
+    "features": [
+      "Uniform white Aqualife finish",
+      "SCH 80 heavy-duty sockets",
+      "Potable water safe"
+    ],
+    "specifications": {
+      "Color": "White",
+      "Series": "Ashirvad Aqualife UPVC"
+    },
+    "availableSizes": [
+      "1/2 in",
+      "3/4 in",
+      "1 in",
+      "1¼ in",
+      "1½ in",
+      "2 in"
+    ],
+    "availableVariants": [
+      "SCH 40",
+      "SCH 80"
+    ],
+    "applications": [
+      "Potable cold-water plumbing & pump headers"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-upvc-bend",
+    "slug": "ashirvad-upvc-bend",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-upvc-pipes",
+    "subcategoryName": "UPVC Pipes",
+    "name": "Ashirvad White UPVC Bend",
+    "description": "White long-radius UPVC sweep bend engineered for minimal friction loss in high-pressure risers.",
+    "image": "/images/hd-catalog/ash-upvc-bend.png",
+    "additionalImages": [],
+    "material": "White Lead-free uPVC",
+    "features": [
+      "Uniform white Aqualife finish",
+      "SCH 80 heavy-duty sockets",
+      "Potable water safe"
+    ],
+    "specifications": {
+      "Color": "White",
+      "Series": "Ashirvad Aqualife UPVC"
+    },
+    "availableSizes": [
+      "1/2 in",
+      "3/4 in",
+      "1 in",
+      "1¼ in",
+      "1½ in",
+      "2 in"
+    ],
+    "availableVariants": [
+      "SCH 40",
+      "SCH 80"
+    ],
+    "applications": [
+      "Potable cold-water plumbing & pump headers"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-upvc-adaptor",
+    "slug": "ashirvad-upvc-adaptor",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-upvc-pipes",
+    "subcategoryName": "UPVC Pipes",
+    "name": "Ashirvad White UPVC Adaptor",
+    "description": "White UPVC male threaded adaptor (MTA) for transitioning pipes directly to valves and appliances.",
+    "image": "/images/hd-catalog/ash-upvc-adaptor-mapt.png",
+    "additionalImages": [],
+    "material": "White Lead-free uPVC",
+    "features": [
+      "Uniform white Aqualife finish",
+      "SCH 80 heavy-duty sockets",
+      "Potable water safe"
+    ],
+    "specifications": {
+      "Color": "White",
+      "Series": "Ashirvad Aqualife UPVC"
+    },
+    "availableSizes": [
+      "1/2 in",
+      "3/4 in",
+      "1 in",
+      "1¼ in",
+      "1½ in",
+      "2 in"
+    ],
+    "availableVariants": [
+      "SCH 40",
+      "SCH 80"
+    ],
+    "applications": [
+      "Potable cold-water plumbing & pump headers"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
     "source": null,
     "sourceLabel": null,
     "isExisting": false
@@ -326,15 +723,16 @@
     "subcategoryName": "CPVC Pipes",
     "name": "FlowGuard Plus CPVC Pipe",
     "description": "CPVC pressure pipe for residential and commercial hot and cold water lines.",
-    "image": "/images/products/ashirvad-flowguard-sch40.png",
+    "image": "/images/hd-catalog/ash-cpvc-sch40-pipe.png",
     "additionalImages": [],
-    "material": "FlowGuard Plus CPVC",
+    "material": "Cream / Light Beige FlowGuard Plus CPVC",
     "features": [
       "Hot & cold potable water rated",
       "Heat resistant up to 93°C",
-      "Low thermal expansion & fire-retardant"
+      "Cream CPVC finish"
     ],
     "specifications": {
+      "Color": "Cream / Light Beige",
       "Schedule": "SCH 40",
       "Standard": "ASTM F441"
     },
@@ -347,7 +745,7 @@
     "applications": [
       "Commercial & residential hot/cold supply"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.ashirvad.com/product/sch-40-pipe/",
     "sourceLabel": "Ashirvad specs",
@@ -360,17 +758,18 @@
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-cpvc-pipes",
     "subcategoryName": "CPVC Pipes",
-    "name": "CPVC Elbow 90°",
+    "name": "Ashirvad Cream CPVC Elbow (90°)",
     "description": "Right-angle CPVC fitting for changing direction in a pressure piping run.",
-    "image": "/images/products/ashirvad-elbow-90.png",
+    "image": "/images/hd-catalog/ash-cpvc-elbow-90.png",
     "additionalImages": [],
-    "material": "FlowGuard Plus CPVC",
+    "material": "Cream / Light Beige FlowGuard Plus CPVC",
     "features": [
       "90-degree directional change",
       "Solvent-weld socket fit",
-      "Hot & cold pressure rated"
+      "Cream CPVC hot & cold pressure rated"
     ],
     "specifications": {
+      "Color": "Cream / Light Beige",
       "Schedule": "SCH 40 / 80",
       "Material": "CPVC"
     },
@@ -384,7 +783,7 @@
     "applications": [
       "Concealed & exposed hot/cold piping runs"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.ashirvad.com/product/elbow-90/",
     "sourceLabel": "Ashirvad specs",
@@ -397,17 +796,18 @@
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-cpvc-pipes",
     "subcategoryName": "CPVC Pipes",
-    "name": "Ashirvad FlowGuard Plus CPVC SDR 11 Pipe",
-    "description": "Heavy-duty CTS CPVC pipe rated for high-pressure hot and cold water plumbing inside homes and apartments.",
-    "image": "/images/category-cpvc.png",
+    "name": "Ashirvad Cream CPVC SDR 11 Pipe (FlowGuard Plus)",
+    "description": "Cream CTS CPVC pipe rated for high-pressure hot and cold water plumbing inside homes and apartments.",
+    "image": "/images/hd-catalog/ash-cpvc-sdr11-pipe.png",
     "additionalImages": [],
-    "material": "CPVC (Chlorinated PVC)",
+    "material": "Cream / Light Beige CPVC",
     "features": [
       "Rated for hot water & geyser lines",
       "25% higher pressure bearing vs SDR 13.5",
       "NSF potable water safe"
     ],
     "specifications": {
+      "Color": "Cream / Light Beige",
       "Class": "SDR 11 (CTS)",
       "Standard": "IS 15778 / ASTM D2846"
     },
@@ -426,7 +826,7 @@
     "applications": [
       "Concealed bathroom & kitchen hot/cold plumbing"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": null,
     "sourceLabel": null,
@@ -439,17 +839,18 @@
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-cpvc-pipes",
     "subcategoryName": "CPVC Pipes",
-    "name": "Ashirvad FlowGuard Plus CPVC SDR 13.5 Pipe",
-    "description": "Standard-wall CTS CPVC pipe for general residential cold and moderate-temperature water supply distribution.",
-    "image": "/images/category-cpvc.png",
+    "name": "Ashirvad Cream CPVC SDR 13.5 Pipe (FlowGuard Plus)",
+    "description": "Standard-wall cream CTS CPVC pipe for general residential cold and moderate-temperature water supply distribution.",
+    "image": "/images/hd-catalog/ash-cpvc-sdr135-pipe.png",
     "additionalImages": [],
-    "material": "CPVC (Chlorinated PVC)",
+    "material": "Cream / Light Beige CPVC",
     "features": [
       "Corrosion and scale resistant",
       "Low bacterial growth",
-      "Cost-effective residential supply"
+      "Cream CPVC residential supply"
     ],
     "specifications": {
+      "Color": "Cream / Light Beige",
       "Class": "SDR 13.5 (CTS)",
       "Standard": "IS 15778 / ASTM D2846"
     },
@@ -468,7 +869,217 @@
     "applications": [
       "Residential cold & warm water lines"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-cpvc-tee",
+    "slug": "ashirvad-cpvc-tee",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-cpvc-pipes",
+    "subcategoryName": "CPVC Pipes",
+    "name": "Ashirvad Cream CPVC Tee",
+    "description": "Cream / light beige CPVC 90° equal tee fitting for splitting hot and cold water branch supply lines.",
+    "image": "/images/hd-catalog/ash-cpvc-tee-cream.jpg",
+    "additionalImages": [],
+    "material": "Cream / Light Beige CPVC",
+    "features": [
+      "Hot & cold water safe up to 93°C",
+      "Uniform cream CPVC color",
+      "Precision solvent-weld sockets"
+    ],
+    "specifications": {
+      "Color": "Cream / Light Beige",
+      "Series": "Ashirvad FlowGuard Plus CPVC"
+    },
+    "availableSizes": [
+      "1/2 in",
+      "3/4 in",
+      "1 in",
+      "1¼ in",
+      "1½ in",
+      "2 in"
+    ],
+    "availableVariants": [
+      "SDR 11 CTS",
+      "Brass Threaded"
+    ],
+    "applications": [
+      "Hot & cold concealed bathroom and kitchen lines"
+    ],
+    "imageSource": "representative",
+    "verificationStatus": "requires-confirmation",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-cpvc-coupling",
+    "slug": "ashirvad-cpvc-coupling",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-cpvc-pipes",
+    "subcategoryName": "CPVC Pipes",
+    "name": "Ashirvad Cream CPVC Coupling",
+    "description": "Cream CPVC straight coupler socket engineered for permanent solvent-welded pipe joints.",
+    "image": "/images/hd-catalog/ash-cpvc-coupler.png",
+    "additionalImages": [],
+    "material": "Cream / Light Beige CPVC",
+    "features": [
+      "Hot & cold water safe up to 93°C",
+      "Uniform cream CPVC color",
+      "Precision solvent-weld sockets"
+    ],
+    "specifications": {
+      "Color": "Cream / Light Beige",
+      "Series": "Ashirvad FlowGuard Plus CPVC"
+    },
+    "availableSizes": [
+      "1/2 in",
+      "3/4 in",
+      "1 in",
+      "1¼ in",
+      "1½ in",
+      "2 in"
+    ],
+    "availableVariants": [
+      "SDR 11 CTS",
+      "Brass Threaded"
+    ],
+    "applications": [
+      "Hot & cold concealed bathroom and kitchen lines"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-cpvc-reducer",
+    "slug": "ashirvad-cpvc-reducer",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-cpvc-pipes",
+    "subcategoryName": "CPVC Pipes",
+    "name": "Ashirvad Cream CPVC Reducer",
+    "description": "Cream CPVC reducing coupler transitioning smoothly between two pipe diameters in hot & cold runs.",
+    "image": "/images/hd-catalog/ash-cpvc-reducer-coupler.png",
+    "additionalImages": [],
+    "material": "Cream / Light Beige CPVC",
+    "features": [
+      "Hot & cold water safe up to 93°C",
+      "Uniform cream CPVC color",
+      "Precision solvent-weld sockets"
+    ],
+    "specifications": {
+      "Color": "Cream / Light Beige",
+      "Series": "Ashirvad FlowGuard Plus CPVC"
+    },
+    "availableSizes": [
+      "1/2 in",
+      "3/4 in",
+      "1 in",
+      "1¼ in",
+      "1½ in",
+      "2 in"
+    ],
+    "availableVariants": [
+      "SDR 11 CTS",
+      "Brass Threaded"
+    ],
+    "applications": [
+      "Hot & cold concealed bathroom and kitchen lines"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-cpvc-union",
+    "slug": "ashirvad-cpvc-union",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-cpvc-pipes",
+    "subcategoryName": "CPVC Pipes",
+    "name": "Ashirvad Cream CPVC Union",
+    "description": "Three-piece Cream CPVC detachable union joint with EPDM O-ring seal for pump and heater servicing.",
+    "image": "/images/hd-catalog/ash-cpvc-union.png",
+    "additionalImages": [],
+    "material": "Cream / Light Beige CPVC",
+    "features": [
+      "Hot & cold water safe up to 93°C",
+      "Uniform cream CPVC color",
+      "Precision solvent-weld sockets"
+    ],
+    "specifications": {
+      "Color": "Cream / Light Beige",
+      "Series": "Ashirvad FlowGuard Plus CPVC"
+    },
+    "availableSizes": [
+      "1/2 in",
+      "3/4 in",
+      "1 in",
+      "1¼ in",
+      "1½ in",
+      "2 in"
+    ],
+    "availableVariants": [
+      "SDR 11 CTS",
+      "Brass Threaded"
+    ],
+    "applications": [
+      "Hot & cold concealed bathroom and kitchen lines"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "ashirvad-cpvc-adaptor",
+    "slug": "ashirvad-cpvc-adaptor",
+    "brandId": "ashirvad",
+    "brandName": "Ashirvad",
+    "subcategoryId": "ashirvad-cpvc-pipes",
+    "subcategoryName": "CPVC Pipes",
+    "name": "Ashirvad Cream CPVC Adaptor (MABT/FABT)",
+    "description": "Cream CPVC brass-threaded male/female adaptor fitting for leak-free tap, valve, and geyser connections.",
+    "image": "/images/hd-catalog/ash-cpvc-mabt-adaptor.png",
+    "additionalImages": [],
+    "material": "Cream / Light Beige CPVC",
+    "features": [
+      "Hot & cold water safe up to 93°C",
+      "Uniform cream CPVC color",
+      "Precision solvent-weld sockets"
+    ],
+    "specifications": {
+      "Color": "Cream / Light Beige",
+      "Series": "Ashirvad FlowGuard Plus CPVC"
+    },
+    "availableSizes": [
+      "1/2 in",
+      "3/4 in",
+      "1 in",
+      "1¼ in",
+      "1½ in",
+      "2 in"
+    ],
+    "availableVariants": [
+      "SDR 11 CTS",
+      "Brass Threaded"
+    ],
+    "applications": [
+      "Hot & cold concealed bathroom and kitchen lines"
+    ],
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": null,
     "sourceLabel": null,
@@ -482,8 +1093,8 @@
     "subcategoryId": "ashirvad-casing-pipes",
     "subcategoryName": "Casing Pipes",
     "name": "Ashirvad Borewell PVC Casing Pipe (CS)",
-    "description": "Thick-walled blue PVC casing pipe designed for shallow-to-medium depth borewells to protect against earth collapse.",
-    "image": "/images/category-casing-pipes.png",
+    "description": "Thick-walled borewell PVC casing pipe designed for shallow-to-medium depth borewells to protect against earth collapse.",
+    "image": "/images/hd-catalog/ash-upvc-casing-pipe.png",
     "additionalImages": [],
     "material": "Unplasticized PVC",
     "features": [
@@ -508,7 +1119,7 @@
     "applications": [
       "Domestic & agricultural borewells"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": null,
     "sourceLabel": null,
@@ -5084,149 +5695,440 @@
     "isExisting": false
   },
   {
-    "id": "leo-ptmt-long-body",
-    "slug": "leo-ptmt-long-body",
+    "id": "leo-short-body-bib-ivory",
+    "slug": "leo-short-body-bib-ivory",
     "brandId": "leo",
     "brandName": "LEO",
     "subcategoryId": "leo-plastic-taps",
     "subcategoryName": "Plastic Taps",
-    "name": "LEO PTMT Long Body Plastic Tap",
-    "description": "Rust-free engineering polymer long-body tap built for hard water and utility bucket-filling points.",
+    "name": "LEO Short Body Bib Tap (Ivory)",
+    "description": "Compact ivory PTMT polymer short-body bib tap engineered for rust-proof durability in hard water zones.",
+    "image": "/images/hd-catalog/wt-bib-cock-flange.png",
+    "additionalImages": [],
+    "material": "PTMT Engineering Polymer",
+    "features": [
+      "100% rust & scale proof",
+      "Hard-water friendly",
+      "Ivory glossy finish"
+    ],
+    "specifications": {
+      "Material": "PTMT Polymer",
+      "Finish": "Ivory"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "Wall Flange Included"
+    ],
+    "applications": [
+      "Hard-water bathrooms, kitchens & utility taps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "leo-long-body-bib-white",
+    "slug": "leo-long-body-bib-white",
+    "brandId": "leo",
+    "brandName": "LEO",
+    "subcategoryId": "leo-plastic-taps",
+    "subcategoryName": "Plastic Taps",
+    "name": "LEO Long Body Bib Tap (White)",
+    "description": "Tall white polymer wall-mounted long-body gooseneck bib tap offering high bucket and sink clearance.",
+    "image": "/images/hd-catalog/wt-long-spout-sink-tap.png",
+    "additionalImages": [],
+    "material": "PTMT Engineering Polymer",
+    "features": [
+      "100% rust & scale proof",
+      "Hard-water friendly",
+      "White glossy finish"
+    ],
+    "specifications": {
+      "Material": "PTMT Polymer",
+      "Finish": "White"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "White",
+      "Wall Flange Included"
+    ],
+    "applications": [
+      "Hard-water bathrooms, kitchens & utility taps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "leo-angular-cock-ivory",
+    "slug": "leo-angular-cock-ivory",
+    "brandId": "leo",
+    "brandName": "LEO",
+    "subcategoryId": "leo-plastic-taps",
+    "subcategoryName": "Plastic Taps",
+    "name": "LEO Angular Cock (Ivory)",
+    "description": "Ivory quarter-turn PTMT angle stop valve with matching flange for washbasins, geysers, and flush cisterns.",
+    "image": "/images/hd-catalog/wt-angle-cock-flange.png",
+    "additionalImages": [],
+    "material": "PTMT Engineering Polymer",
+    "features": [
+      "100% rust & scale proof",
+      "Hard-water friendly",
+      "Ivory glossy finish"
+    ],
+    "specifications": {
+      "Material": "PTMT Polymer",
+      "Finish": "Ivory"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "Wall Flange Included"
+    ],
+    "applications": [
+      "Hard-water bathrooms, kitchens & utility taps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "leo-swan-neck-pillar",
+    "slug": "leo-swan-neck-pillar",
+    "brandId": "leo",
+    "brandName": "LEO",
+    "subcategoryId": "leo-plastic-taps",
+    "subcategoryName": "Plastic Taps",
+    "name": "LEO Swan Neck Pillar Tap",
+    "description": "Deck-mounted white/ivory engineering polymer swan neck pillar tap for kitchen and washbasin counters.",
+    "image": "/images/hd-catalog/wt-swan-neck-pillar.png",
+    "additionalImages": [],
+    "material": "PTMT Engineering Polymer",
+    "features": [
+      "100% rust & scale proof",
+      "Hard-water friendly",
+      "Ivory / White glossy finish"
+    ],
+    "specifications": {
+      "Material": "PTMT Polymer",
+      "Finish": "Ivory / White"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory / White",
+      "Wall Flange Included"
+    ],
+    "applications": [
+      "Hard-water bathrooms, kitchens & utility taps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "leo-two-way-bib-ivory",
+    "slug": "leo-two-way-bib-ivory",
+    "brandId": "leo",
+    "brandName": "LEO",
+    "subcategoryId": "leo-plastic-taps",
+    "subcategoryName": "Plastic Taps",
+    "name": "LEO Two-Way Bib Tap (Ivory)",
+    "description": "Dual-outlet ivory polymer two-way bib cock allowing simultaneous bucket filling and health faucet or hose connection.",
+    "image": "/images/hd-catalog/wt-2way-bib-ivory.png",
+    "additionalImages": [],
+    "material": "PTMT Engineering Polymer",
+    "features": [
+      "100% rust & scale proof",
+      "Hard-water friendly",
+      "Ivory glossy finish"
+    ],
+    "specifications": {
+      "Material": "PTMT Polymer",
+      "Finish": "Ivory"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "Wall Flange Included"
+    ],
+    "applications": [
+      "Hard-water bathrooms, kitchens & utility taps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "leo-wall-mixer-telephonic-ivory",
+    "slug": "leo-wall-mixer-telephonic-ivory",
+    "brandId": "leo",
+    "brandName": "LEO",
+    "subcategoryId": "leo-plastic-taps",
+    "subcategoryName": "Plastic Taps",
+    "name": "LEO Wall Mixer Tap with Telephonic Shower Arrangement (Ivory)",
+    "description": "Complete ivory polymer wall mixer assembly with overhead / telephonic hand shower outlet and hot-cold knobs.",
+    "image": "/images/hd-catalog/wt-wall-mixer-telephonic.png",
+    "additionalImages": [],
+    "material": "PTMT Engineering Polymer",
+    "features": [
+      "100% rust & scale proof",
+      "Hard-water friendly",
+      "Ivory glossy finish"
+    ],
+    "specifications": {
+      "Material": "PTMT Polymer",
+      "Finish": "Ivory"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "Wall Flange Included"
+    ],
+    "applications": [
+      "Hard-water bathrooms, kitchens & utility taps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "leo-white-plastic-tap-ptmt",
+    "slug": "leo-white-plastic-tap-ptmt",
+    "brandId": "leo",
+    "brandName": "LEO",
+    "subcategoryId": "leo-plastic-taps",
+    "subcategoryName": "Plastic Taps",
+    "name": "LEO White Plastic Tap (PTMT)",
+    "description": "Pure white engineering polymer PTMT bib tap resistant to corrosion, scaling, and mineral deposits.",
     "image": "/images/catalog/watertec-polymer-tap.jpg",
     "additionalImages": [],
     "material": "PTMT Engineering Polymer",
     "features": [
       "100% rust & scale proof",
       "Hard-water friendly",
-      "Smooth quarter/full-turn spindle"
+      "White glossy finish"
     ],
     "specifications": {
       "Material": "PTMT Polymer",
-      "Verification Note": "Confirm color (White/Ivory) with store"
+      "Finish": "White"
     },
     "availableSizes": [
       "15 mm (1/2\" BSP)"
     ],
     "availableVariants": [
-      "Classic",
-      "Squaro / Cube Series"
+      "White",
+      "Wall Flange Included"
     ],
     "applications": [
-      "Hard-water bathrooms, gardens & utility taps"
+      "Hard-water bathrooms, kitchens & utility taps"
     ],
-    "imageSource": "representative",
-    "verificationStatus": "requires-confirmation",
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
     "source": null,
     "sourceLabel": null,
     "isExisting": false
   },
   {
-    "id": "leo-ptmt-short-body",
-    "slug": "leo-ptmt-short-body",
+    "id": "leo-plastic-ball-float-valve",
+    "slug": "leo-plastic-ball-float-valve",
     "brandId": "leo",
     "brandName": "LEO",
-    "subcategoryId": "leo-plastic-taps",
-    "subcategoryName": "Plastic Taps",
-    "name": "LEO PTMT Short Body Plastic Tap",
-    "description": "Compact polymer short-body bib cock ideal for wash areas, balconies, and tight bathroom corners.",
-    "image": "/images/catalog/watertec-bib-tap.webp",
+    "subcategoryId": "leo-polymer-bathware-and-accessories",
+    "subcategoryName": "Polymer Bathware & Accessories",
+    "name": "LEO Plastic Ball Float Valve (1/2\")",
+    "description": "Corrosion-proof 1/2\" engineering plastic ball float valve with rod and float sphere for automatic overhead tank shut-off.",
+    "image": "/images/hd-catalog/wt-float-valve.png",
     "additionalImages": [],
-    "material": "PTMT Engineering Polymer",
+    "material": "Virgin Polymer / Float Ball",
     "features": [
-      "100% rust & scale proof",
-      "Hard-water friendly",
-      "Smooth quarter/full-turn spindle"
+      "Corrosion & moisture proof",
+      "Lightweight easy installation",
+      "Long outdoor/wet-area life"
     ],
     "specifications": {
-      "Material": "PTMT Polymer",
-      "Verification Note": "Confirm color (White/Ivory) with store"
+      "Material": "Virgin Polymer / Float Ball",
+      "Category": "PTMT / PP Plumbing Utility"
     },
     "availableSizes": [
-      "15 mm (1/2\" BSP)"
+      "Standard residential sizes (1/2\" / 32mm / universal)"
     ],
     "availableVariants": [
-      "Classic",
-      "Squaro / Cube Series"
+      "White / Ivory PP"
     ],
     "applications": [
-      "Hard-water bathrooms, gardens & utility taps"
+      "Water tanks, washbasins, washing machines & floor drains"
     ],
-    "imageSource": "representative",
-    "verificationStatus": "requires-confirmation",
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
     "source": null,
     "sourceLabel": null,
     "isExisting": false
   },
   {
-    "id": "leo-ptmt-bib-cock",
-    "slug": "leo-ptmt-bib-cock",
+    "id": "leo-pipe-clamps-pp",
+    "slug": "leo-pipe-clamps-pp",
     "brandId": "leo",
     "brandName": "LEO",
-    "subcategoryId": "leo-plastic-taps",
-    "subcategoryName": "Plastic Taps",
-    "name": "LEO PTMT Bib Cock with Hose Nozzle",
-    "description": "Durable plastic bib cock tap with front nozzle adapter for garden hoses and washing utility.",
-    "image": "/images/catalog/watertec-bib-tap.webp",
+    "subcategoryId": "leo-polymer-bathware-and-accessories",
+    "subcategoryName": "Polymer Bathware & Accessories",
+    "name": "LEO Pipe Clamps (Polypropylene)",
+    "description": "Heavy-duty UV-stabilized polypropylene wall pipe clamps for securing 1/2\" to 2\" CPVC, uPVC, and plumbing pipes cleanly.",
+    "image": "/images/hd-catalog/wt-pipe-clamp.png",
     "additionalImages": [],
-    "material": "PTMT Engineering Polymer",
+    "material": "Polypropylene (PP)",
     "features": [
-      "100% rust & scale proof",
-      "Hard-water friendly",
-      "Smooth quarter/full-turn spindle"
+      "Corrosion & moisture proof",
+      "Lightweight easy installation",
+      "Long outdoor/wet-area life"
     ],
     "specifications": {
-      "Material": "PTMT Polymer",
-      "Verification Note": "Confirm color (White/Ivory) with store"
+      "Material": "Polypropylene (PP)",
+      "Category": "PTMT / PP Plumbing Utility"
     },
     "availableSizes": [
-      "15 mm (1/2\" BSP)"
+      "Standard residential sizes (1/2\" / 32mm / universal)"
     ],
     "availableVariants": [
-      "Classic",
-      "Squaro / Cube Series"
+      "White / Ivory PP"
     ],
     "applications": [
-      "Hard-water bathrooms, gardens & utility taps"
+      "Water tanks, washbasins, washing machines & floor drains"
     ],
-    "imageSource": "representative",
-    "verificationStatus": "requires-confirmation",
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
     "source": null,
     "sourceLabel": null,
     "isExisting": false
   },
   {
-    "id": "leo-ptmt-pillar-cock",
-    "slug": "leo-ptmt-pillar-cock",
+    "id": "leo-sink-waste-coupling-ptmt",
+    "slug": "leo-sink-waste-coupling-ptmt",
     "brandId": "leo",
     "brandName": "LEO",
-    "subcategoryId": "leo-plastic-taps",
-    "subcategoryName": "Plastic Taps",
-    "name": "LEO PTMT Pillar Cock Basin Tap",
-    "description": "Deck-mounted engineering plastic pillar tap resistant to salt water, mineral scaling, and corrosion.",
-    "image": "/images/catalog/watertec-pillar-cock.webp",
+    "subcategoryId": "leo-polymer-bathware-and-accessories",
+    "subcategoryName": "Polymer Bathware & Accessories",
+    "name": "LEO Sink Waste Coupling (PTMT)",
+    "description": "White PTMT polymer washbasin and sink waste coupling with silicone sealing washer and strainer basket.",
+    "image": "/images/hd-catalog/wt-waste-coupling.png",
     "additionalImages": [],
-    "material": "PTMT Engineering Polymer",
+    "material": "PTMT Polymer & Rubber Washer",
     "features": [
-      "100% rust & scale proof",
-      "Hard-water friendly",
-      "Smooth quarter/full-turn spindle"
+      "Corrosion & moisture proof",
+      "Lightweight easy installation",
+      "Long outdoor/wet-area life"
     ],
     "specifications": {
-      "Material": "PTMT Polymer",
-      "Verification Note": "Confirm color (White/Ivory) with store"
+      "Material": "PTMT Polymer & Rubber Washer",
+      "Category": "PTMT / PP Plumbing Utility"
     },
     "availableSizes": [
-      "15 mm (1/2\" BSP)"
+      "Standard residential sizes (1/2\" / 32mm / universal)"
     ],
     "availableVariants": [
-      "Classic",
-      "Squaro / Cube Series"
+      "White / Ivory PP"
     ],
     "applications": [
-      "Hard-water bathrooms, gardens & utility taps"
+      "Water tanks, washbasins, washing machines & floor drains"
     ],
-    "imageSource": "representative",
-    "verificationStatus": "requires-confirmation",
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "leo-washing-machine-drain-pipe",
+    "slug": "leo-washing-machine-drain-pipe",
+    "brandId": "leo",
+    "brandName": "LEO",
+    "subcategoryId": "leo-polymer-bathware-and-accessories",
+    "subcategoryName": "Polymer Bathware & Accessories",
+    "name": "LEO Washing Machine Drain Pipe",
+    "description": "Flexible corrugated universal washing machine outlet drain hose with stepped multi-size adapter cuff.",
+    "image": "/images/hd-catalog/wt-washing-drain-pipe.png",
+    "additionalImages": [],
+    "material": "Flexible Corrugated PP",
+    "features": [
+      "Corrosion & moisture proof",
+      "Lightweight easy installation",
+      "Long outdoor/wet-area life"
+    ],
+    "specifications": {
+      "Material": "Flexible Corrugated PP",
+      "Category": "PTMT / PP Plumbing Utility"
+    },
+    "availableSizes": [
+      "Standard residential sizes (1/2\" / 32mm / universal)"
+    ],
+    "availableVariants": [
+      "White / Ivory PP"
+    ],
+    "applications": [
+      "Water tanks, washbasins, washing machines & floor drains"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": null,
+    "sourceLabel": null,
+    "isExisting": false
+  },
+  {
+    "id": "leo-square-floor-drain-pp",
+    "slug": "leo-square-floor-drain-pp",
+    "brandId": "leo",
+    "brandName": "LEO",
+    "subcategoryId": "leo-polymer-bathware-and-accessories",
+    "subcategoryName": "Polymer Bathware & Accessories",
+    "name": "LEO Square Floor Drain Lid / Trap (PP)",
+    "description": "Polypropylene square slotted floor drain cover and trap body engineered for smooth drainage and pest blocking.",
+    "image": "/images/hd-catalog/wt-floor-trap-jali.png",
+    "additionalImages": [],
+    "material": "Polypropylene (PP)",
+    "features": [
+      "Corrosion & moisture proof",
+      "Lightweight easy installation",
+      "Long outdoor/wet-area life"
+    ],
+    "specifications": {
+      "Material": "Polypropylene (PP)",
+      "Category": "PTMT / PP Plumbing Utility"
+    },
+    "availableSizes": [
+      "Standard residential sizes (1/2\" / 32mm / universal)"
+    ],
+    "availableVariants": [
+      "White / Ivory PP"
+    ],
+    "applications": [
+      "Water tanks, washbasins, washing machines & floor drains"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
     "source": null,
     "sourceLabel": null,
     "isExisting": false
@@ -5336,148 +6238,1170 @@
     "isExisting": false
   },
   {
-    "id": "watertec-long-body-tap",
-    "slug": "watertec-long-body-tap",
+    "id": "watertec-bib-tap-std",
+    "slug": "watertec-bib-tap-std",
     "brandId": "watertec",
     "brandName": "Watertec",
-    "subcategoryId": "watertec-plastic-taps",
-    "subcategoryName": "Plastic Taps",
-    "name": "Watertec Polymer Long Body Bib Cock",
-    "description": "Engineering polymer long-body bib tap engineered for drip-free, rust-proof performance in hard water.",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Bib Tap (Standard)",
+    "description": "Virgin polymer Plus-series standard bib tap in ivory/white with Superseal leak-proof cartridge.",
+    "image": "/images/hd-catalog/wt-bib-cock-flange.png",
+    "additionalImages": [],
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
+    "features": [
+      "Zero rust or mineral scaling",
+      "Superseal drip-free technology",
+      "Built for hard water areas"
+    ],
+    "specifications": {
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "White"
+    ],
+    "applications": [
+      "Residential & commercial bathrooms, kitchens & utility points"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-bib-tap-2way",
+    "slug": "watertec-bib-tap-2way",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Bib Tap (2-Way)",
+    "description": "Dual-outlet polymer 2-way bib cock with twin control knobs for simultaneous bucket spout and jet spray use.",
+    "image": "/images/hd-catalog/wt-2way-bib-ivory.png",
+    "additionalImages": [],
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
+    "features": [
+      "Zero rust or mineral scaling",
+      "Superseal drip-free technology",
+      "Built for hard water areas"
+    ],
+    "specifications": {
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "White"
+    ],
+    "applications": [
+      "Residential & commercial bathrooms, kitchens & utility points"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-long-body-bib",
+    "slug": "watertec-long-body-bib",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Long Body Bib Tap",
+    "description": "Long-reach engineering polymer bib tap built for effortless bucket filling and kitchen utility sinks.",
+    "image": "/images/hd-catalog/wt-plus-long-body.png",
+    "additionalImages": [],
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
+    "features": [
+      "Zero rust or mineral scaling",
+      "Superseal drip-free technology",
+      "Built for hard water areas"
+    ],
+    "specifications": {
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "White"
+    ],
+    "applications": [
+      "Residential & commercial bathrooms, kitchens & utility points"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-pillar-tap-std",
+    "slug": "watertec-pillar-tap-std",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Pillar Tap (Standard)",
+    "description": "Deck-mounted washbasin polymer pillar tap engineered for hard water resistance and drip-free operation.",
+    "image": "/images/hd-catalog/wt-pillar-tap-std.png",
+    "additionalImages": [],
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
+    "features": [
+      "Zero rust or mineral scaling",
+      "Superseal drip-free technology",
+      "Built for hard water areas"
+    ],
+    "specifications": {
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "White"
+    ],
+    "applications": [
+      "Residential & commercial bathrooms, kitchens & utility points"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-pillar-tap-swan",
+    "slug": "watertec-pillar-tap-swan",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Pillar Tap (Swan Neck)",
+    "description": "Tall curved polymer swan neck pillar tap providing generous height over countertop and kitchen basins.",
+    "image": "/images/hd-catalog/wt-swan-neck-pillar.png",
+    "additionalImages": [],
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
+    "features": [
+      "Zero rust or mineral scaling",
+      "Superseal drip-free technology",
+      "Built for hard water areas"
+    ],
+    "specifications": {
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "White"
+    ],
+    "applications": [
+      "Residential & commercial bathrooms, kitchens & utility points"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-washing-machine-tap",
+    "slug": "watertec-washing-machine-tap",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Washing Machine Tap",
+    "description": "Dedicated quarter-turn polymer washing machine tap with hose-lock adapter for laundry inlets.",
+    "image": "/images/hd-catalog/wt-washing-machine-tap.png",
+    "additionalImages": [],
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
+    "features": [
+      "Zero rust or mineral scaling",
+      "Superseal drip-free technology",
+      "Built for hard water areas"
+    ],
+    "specifications": {
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "White"
+    ],
+    "applications": [
+      "Residential & commercial bathrooms, kitchens & utility points"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-wall-mixer-3in1",
+    "slug": "watertec-wall-mixer-3in1",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Wall Mixer (3-in-1)",
+    "description": "Polymer 3-in-1 telephonic wall mixer blending hot & cold water with diverter selector and shower outlet.",
+    "image": "/images/hd-catalog/wt-wall-mixer-telephonic.png",
+    "additionalImages": [],
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
+    "features": [
+      "Zero rust or mineral scaling",
+      "Superseal drip-free technology",
+      "Built for hard water areas"
+    ],
+    "specifications": {
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "White"
+    ],
+    "applications": [
+      "Residential & commercial bathrooms, kitchens & utility points"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-angle-valve-1way",
+    "slug": "watertec-angle-valve-1way",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Angle Valve (1-Way)",
+    "description": "Compact engineering polymer angle stop cock with wall flange for basins, geysers, and cistern inlets.",
+    "image": "/images/hd-catalog/wt-angle-cock-flange.png",
+    "additionalImages": [],
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
+    "features": [
+      "Zero rust or mineral scaling",
+      "Superseal drip-free technology",
+      "Built for hard water areas"
+    ],
+    "specifications": {
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "White"
+    ],
+    "applications": [
+      "Residential & commercial bathrooms, kitchens & utility points"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-health-faucet-set",
+    "slug": "watertec-health-faucet-set",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Health Faucet Set",
+    "description": "Sleek polymer health faucet handheld spray gun with 1-metre flexible tube and matching wall holder.",
+    "image": "/images/hd-catalog/wt-health-faucet.png",
+    "additionalImages": [],
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
+    "features": [
+      "Zero rust or mineral scaling",
+      "Superseal drip-free technology",
+      "Built for hard water areas"
+    ],
+    "specifications": {
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "White"
+    ],
+    "applications": [
+      "Residential & commercial bathrooms, kitchens & utility points"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-white-plastic-tap",
+    "slug": "watertec-white-plastic-tap",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec White Plastic Tap (PTMT)",
+    "description": "Classic glossy white polymer tap engineered for zero corrosion in borewell and hard-water households.",
     "image": "/images/catalog/watertec-polymer-tap.jpg",
     "additionalImages": [],
-    "material": "POM / Engineering Polymer",
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
     "features": [
       "Zero rust or mineral scaling",
-      "Super Seal drip-free spindle",
-      "Tested for thousands of cycles"
+      "Superseal drip-free technology",
+      "Built for hard water areas"
     ],
     "specifications": {
-      "Material": "Engineering Polymer (POM)",
-      "Series": "Plus / SQ / M Series"
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
     },
     "availableSizes": [
       "15 mm (1/2\" BSP)"
     ],
     "availableVariants": [
-      "White",
-      "Ivory / Chrome-Look"
+      "Ivory",
+      "White"
     ],
     "applications": [
-      "Bathrooms, washbasins & outdoor utility taps"
+      "Residential & commercial bathrooms, kitchens & utility points"
     ],
-    "imageSource": "distributor-catalogue",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.watertecindia.com/",
     "sourceLabel": "Watertec India",
     "isExisting": false
   },
   {
-    "id": "watertec-short-body-tap",
-    "slug": "watertec-short-body-tap",
+    "id": "watertec-float-valve",
+    "slug": "watertec-float-valve",
     "brandId": "watertec",
     "brandName": "Watertec",
-    "subcategoryId": "watertec-plastic-taps",
-    "subcategoryName": "Plastic Taps",
-    "name": "Watertec Polymer Short Body Bib Cock",
-    "description": "Compact engineering-grade polymer short-body tap with ceramic disc technology for everyday wash points.",
-    "image": "/images/catalog/watertec-bib-tap.webp",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Plastic Ball Float Valve (1/2\")",
+    "description": "Float valve assembly with rod and sphere controlling overhead water tank fill shut-off automatically.",
+    "image": "/images/hd-catalog/wt-float-valve.png",
     "additionalImages": [],
-    "material": "POM / Engineering Polymer",
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
     "features": [
       "Zero rust or mineral scaling",
-      "Super Seal drip-free spindle",
-      "Tested for thousands of cycles"
+      "Superseal drip-free technology",
+      "Built for hard water areas"
     ],
     "specifications": {
-      "Material": "Engineering Polymer (POM)",
-      "Series": "Plus / SQ / M Series"
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
     },
     "availableSizes": [
       "15 mm (1/2\" BSP)"
     ],
     "availableVariants": [
-      "White",
-      "Ivory / Chrome-Look"
+      "Ivory",
+      "White"
     ],
     "applications": [
-      "Bathrooms, washbasins & outdoor utility taps"
+      "Residential & commercial bathrooms, kitchens & utility points"
     ],
-    "imageSource": "distributor-catalogue",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.watertecindia.com/",
     "sourceLabel": "Watertec India",
     "isExisting": false
   },
   {
-    "id": "watertec-2way-bib-cock",
-    "slug": "watertec-2way-bib-cock",
+    "id": "watertec-pipe-clamps",
+    "slug": "watertec-pipe-clamps",
     "brandId": "watertec",
     "brandName": "Watertec",
-    "subcategoryId": "watertec-plastic-taps",
-    "subcategoryName": "Plastic Taps",
-    "name": "Watertec 2-Way Plastic Bib Cock",
-    "description": "Dual-outlet polymer bib cock enabling simultaneous connection of a bucket spout and health faucet/washer hose.",
-    "image": "/images/catalog/watertec-bib-tap.webp",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Pipe Clamps (Polypropylene)",
+    "description": "Durable polymer pipe mounting clamps keeping interior and exterior plumbing runs securely aligned.",
+    "image": "/images/hd-catalog/wt-pipe-clamp.png",
     "additionalImages": [],
-    "material": "POM / Engineering Polymer",
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
     "features": [
       "Zero rust or mineral scaling",
-      "Super Seal drip-free spindle",
-      "Tested for thousands of cycles"
+      "Superseal drip-free technology",
+      "Built for hard water areas"
     ],
     "specifications": {
-      "Material": "Engineering Polymer (POM)",
-      "Series": "Plus / SQ / M Series"
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
     },
     "availableSizes": [
       "15 mm (1/2\" BSP)"
     ],
     "availableVariants": [
-      "White",
-      "Ivory / Chrome-Look"
+      "Ivory",
+      "White"
     ],
     "applications": [
-      "Bathrooms, washbasins & outdoor utility taps"
+      "Residential & commercial bathrooms, kitchens & utility points"
     ],
-    "imageSource": "distributor-catalogue",
-    "verificationStatus": "requires-confirmation",
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
     "source": "https://www.watertecindia.com/",
     "sourceLabel": "Watertec India",
     "isExisting": false
   },
   {
-    "id": "watertec-pillar-cock-tap",
-    "slug": "watertec-pillar-cock-tap",
+    "id": "watertec-sink-waste-coupling",
+    "slug": "watertec-sink-waste-coupling",
     "brandId": "watertec",
     "brandName": "Watertec",
-    "subcategoryId": "watertec-plastic-taps",
-    "subcategoryName": "Plastic Taps",
-    "name": "Watertec Deck-Mounted Plastic Pillar Cock",
-    "description": "Washbasin deck-mounted polymer pillar tap featuring Super Seal leak-proof technology.",
-    "image": "/images/catalog/watertec-premium-pillar.webp",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Sink Waste Coupling (PTMT)",
+    "description": "Full/half-thread polymer sink & washbasin waste coupling with strainer and watertight rubber washers.",
+    "image": "/images/hd-catalog/wt-waste-coupling.png",
     "additionalImages": [],
-    "material": "POM / Engineering Polymer",
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
     "features": [
       "Zero rust or mineral scaling",
-      "Super Seal drip-free spindle",
-      "Tested for thousands of cycles"
+      "Superseal drip-free technology",
+      "Built for hard water areas"
     ],
     "specifications": {
-      "Material": "Engineering Polymer (POM)",
-      "Series": "Plus / SQ / M Series"
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
     },
     "availableSizes": [
       "15 mm (1/2\" BSP)"
     ],
     "availableVariants": [
-      "White",
-      "Ivory / Chrome-Look"
+      "Ivory",
+      "White"
     ],
     "applications": [
-      "Bathrooms, washbasins & outdoor utility taps"
+      "Residential & commercial bathrooms, kitchens & utility points"
     ],
-    "imageSource": "distributor-catalogue",
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-washing-drain-pipe",
+    "slug": "watertec-washing-drain-pipe",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Washing Machine Drain Pipe",
+    "description": "Flexible corrugated outlet drain hose engineered for domestic semi and fully automatic washing machines.",
+    "image": "/images/hd-catalog/wt-washing-drain-pipe.png",
+    "additionalImages": [],
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
+    "features": [
+      "Zero rust or mineral scaling",
+      "Superseal drip-free technology",
+      "Built for hard water areas"
+    ],
+    "specifications": {
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "White"
+    ],
+    "applications": [
+      "Residential & commercial bathrooms, kitchens & utility points"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-floor-drain-pp",
+    "slug": "watertec-floor-drain-pp",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-polymer-bathware",
+    "subcategoryName": "Polymer Bathware",
+    "name": "Watertec Square Floor Drain Lid / Trap (PP)",
+    "description": "Virgin polymer multi-floor trap and slotted square drain jali for rapid water clearance.",
+    "image": "/images/hd-catalog/wt-floor-trap-jali.png",
+    "additionalImages": [],
+    "material": "High-Grade Virgin Polymer (Superseal Technology)",
+    "features": [
+      "Zero rust or mineral scaling",
+      "Superseal drip-free technology",
+      "Built for hard water areas"
+    ],
+    "specifications": {
+      "Series": "Polymer Bathware",
+      "Material": "Virgin Engineering Polymer"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Ivory",
+      "White"
+    ],
+    "applications": [
+      "Residential & commercial bathrooms, kitchens & utility points"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-cp-single-lever-basin",
+    "slug": "watertec-cp-single-lever-basin",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-cp-brass-fittings",
+    "subcategoryName": "CP Brass Fittings",
+    "name": "Watertec Single Lever Basin Mixer (CP)",
+    "description": "Premium brass single-lever basin mixer with multi-layer chrome finish and ceramic disc cartridge.",
+    "image": "/images/hd-catalog/wt-cp-basin-mixer.png",
+    "additionalImages": [],
+    "material": "Premium Brass with Multi-Layer Chrome Plating",
+    "features": [
+      "Mirror multi-layer chrome finish",
+      "Smooth ceramic disc cartridge",
+      "Hard-wearing brass body"
+    ],
+    "specifications": {
+      "Series": "Chrome-Plated (CP) Brass Fittings",
+      "Finish": "Mirror Chrome"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Cromo / Aqceto Series"
+    ],
+    "applications": [
+      "Modern master bathrooms & hotels"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-cp-tall-boy-mixer",
+    "slug": "watertec-cp-tall-boy-mixer",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-cp-brass-fittings",
+    "subcategoryName": "CP Brass Fittings",
+    "name": "Watertec Tall Boy Basin Mixer (CP)",
+    "description": "Elevated tall-body CP brass basin mixer crafted specifically for vessel tabletop washbasins.",
+    "image": "/images/hd-catalog/wt-cp-tall-boy.png",
+    "additionalImages": [],
+    "material": "Premium Brass with Multi-Layer Chrome Plating",
+    "features": [
+      "Mirror multi-layer chrome finish",
+      "Smooth ceramic disc cartridge",
+      "Hard-wearing brass body"
+    ],
+    "specifications": {
+      "Series": "Chrome-Plated (CP) Brass Fittings",
+      "Finish": "Mirror Chrome"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Cromo / Aqceto Series"
+    ],
+    "applications": [
+      "Modern master bathrooms & hotels"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-cp-pillar-cock",
+    "slug": "watertec-cp-pillar-cock",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-cp-brass-fittings",
+    "subcategoryName": "CP Brass Fittings",
+    "name": "Watertec Pillar Cock (CP Brass)",
+    "description": "Chrome-plated solid brass deck-mounted pillar cock with smooth quarter-turn/push control.",
+    "image": "/images/hd-catalog/wt-cp-pillar-cock.png",
+    "additionalImages": [],
+    "material": "Premium Brass with Multi-Layer Chrome Plating",
+    "features": [
+      "Mirror multi-layer chrome finish",
+      "Smooth ceramic disc cartridge",
+      "Hard-wearing brass body"
+    ],
+    "specifications": {
+      "Series": "Chrome-Plated (CP) Brass Fittings",
+      "Finish": "Mirror Chrome"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Cromo / Aqceto Series"
+    ],
+    "applications": [
+      "Modern master bathrooms & hotels"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-cp-concealed-divertor",
+    "slug": "watertec-cp-concealed-divertor",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-cp-brass-fittings",
+    "subcategoryName": "CP Brass Fittings",
+    "name": "Watertec Concealed Divertor (CP Brass)",
+    "description": "High-flow concealed brass shower diverter routing hot/cold flow smoothly between spout and overhead shower.",
+    "image": "/images/hd-catalog/wt-cp-concealed-divertor.png",
+    "additionalImages": [],
+    "material": "Premium Brass with Multi-Layer Chrome Plating",
+    "features": [
+      "Mirror multi-layer chrome finish",
+      "Smooth ceramic disc cartridge",
+      "Hard-wearing brass body"
+    ],
+    "specifications": {
+      "Series": "Chrome-Plated (CP) Brass Fittings",
+      "Finish": "Mirror Chrome"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Cromo / Aqceto Series"
+    ],
+    "applications": [
+      "Modern master bathrooms & hotels"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-cp-wall-mixer-2in1",
+    "slug": "watertec-cp-wall-mixer-2in1",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-cp-brass-fittings",
+    "subcategoryName": "CP Brass Fittings",
+    "name": "Watertec Wall Mixer (2-in-1 / 3-in-1 CP)",
+    "description": "Heavy-duty CP brass wall mixer with overhead bend outlet and precision hot/cold spindle controls.",
+    "image": "/images/hd-catalog/wt-cp-wall-mixer-3in1.png",
+    "additionalImages": [],
+    "material": "Premium Brass with Multi-Layer Chrome Plating",
+    "features": [
+      "Mirror multi-layer chrome finish",
+      "Smooth ceramic disc cartridge",
+      "Hard-wearing brass body"
+    ],
+    "specifications": {
+      "Series": "Chrome-Plated (CP) Brass Fittings",
+      "Finish": "Mirror Chrome"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Cromo / Aqceto Series"
+    ],
+    "applications": [
+      "Modern master bathrooms & hotels"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-cp-bath-spout",
+    "slug": "watertec-cp-bath-spout",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-cp-brass-fittings",
+    "subcategoryName": "CP Brass Fittings",
+    "name": "Watertec Bath Spout (CP Brass)",
+    "description": "Sleek wall-mounted chrome brass bath spout with soft foam aerator for concealed diverter setups.",
+    "image": "/images/hd-catalog/wt-cp-bath-spout.png",
+    "additionalImages": [],
+    "material": "Premium Brass with Multi-Layer Chrome Plating",
+    "features": [
+      "Mirror multi-layer chrome finish",
+      "Smooth ceramic disc cartridge",
+      "Hard-wearing brass body"
+    ],
+    "specifications": {
+      "Series": "Chrome-Plated (CP) Brass Fittings",
+      "Finish": "Mirror Chrome"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Cromo / Aqceto Series"
+    ],
+    "applications": [
+      "Modern master bathrooms & hotels"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-cp-rain-showerhead",
+    "slug": "watertec-cp-rain-showerhead",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-cp-brass-fittings",
+    "subcategoryName": "CP Brass Fittings",
+    "name": "Watertec Rain Showerhead (CP)",
+    "description": "Wide-spray chrome rain showerhead with rub-clean silicone nozzles for uniform full-body coverage.",
+    "image": "/images/hd-catalog/wt-rain-shower-d21011.png",
+    "additionalImages": [],
+    "material": "Premium Brass with Multi-Layer Chrome Plating",
+    "features": [
+      "Mirror multi-layer chrome finish",
+      "Smooth ceramic disc cartridge",
+      "Hard-wearing brass body"
+    ],
+    "specifications": {
+      "Series": "Chrome-Plated (CP) Brass Fittings",
+      "Finish": "Mirror Chrome"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Cromo / Aqceto Series"
+    ],
+    "applications": [
+      "Modern master bathrooms & hotels"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-one-piece-closet",
+    "slug": "watertec-one-piece-closet",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-sanitaryware-and-cisterns",
+    "subcategoryName": "Sanitaryware & Cisterns",
+    "name": "Watertec One-Piece Closet",
+    "description": "Suprawhite glazed seamless one-piece ceramic closet with rimless bowl flushing and seat cover.",
+    "image": "/images/hd-catalog/wt-one-piece-closet-bela.png",
+    "additionalImages": [],
+    "material": "Suprawhite Glazed Ceramic / Virgin HDPE",
+    "features": [
+      "Suprawhite stain-resistant glaze",
+      "Rimless hygienic bowl design",
+      "Water-saving dual-flush"
+    ],
+    "specifications": {
+      "Series": "Sanitaryware & Cisterns",
+      "Finish": "Suprawhite Glaze"
+    },
+    "availableSizes": [
+      "Standard bathroom dimensions"
+    ],
+    "availableVariants": [
+      "Rimless / Dual-Flush"
+    ],
+    "applications": [
+      "Residential & commercial washrooms"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-wall-hung-closet",
+    "slug": "watertec-wall-hung-closet",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-sanitaryware-and-cisterns",
+    "subcategoryName": "Sanitaryware & Cisterns",
+    "name": "Watertec Wall-Hung Closet (Truedge)",
+    "description": "Floating wall-hung rimless ceramic closet leaving open bathroom floor space for effortless cleaning.",
+    "image": "/images/hd-catalog/wt-wall-hung-closet.png",
+    "additionalImages": [],
+    "material": "Suprawhite Glazed Ceramic / Virgin HDPE",
+    "features": [
+      "Suprawhite stain-resistant glaze",
+      "Rimless hygienic bowl design",
+      "Water-saving dual-flush"
+    ],
+    "specifications": {
+      "Series": "Sanitaryware & Cisterns",
+      "Finish": "Suprawhite Glaze"
+    },
+    "availableSizes": [
+      "Standard bathroom dimensions"
+    ],
+    "availableVariants": [
+      "Rimless / Dual-Flush"
+    ],
+    "applications": [
+      "Residential & commercial washrooms"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-tabletop-art-basin",
+    "slug": "watertec-tabletop-art-basin",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-sanitaryware-and-cisterns",
+    "subcategoryName": "Sanitaryware & Cisterns",
+    "name": "Watertec Tabletop Art Basin (Motif / Designer)",
+    "description": "Designer Suprawhite ceramic washbasin crafted for modern vanity slabs and compact corners.",
+    "image": "/images/hd-catalog/wt-art-basin-motif.png",
+    "additionalImages": [],
+    "material": "Suprawhite Glazed Ceramic / Virgin HDPE",
+    "features": [
+      "Suprawhite stain-resistant glaze",
+      "Rimless hygienic bowl design",
+      "Water-saving dual-flush"
+    ],
+    "specifications": {
+      "Series": "Sanitaryware & Cisterns",
+      "Finish": "Suprawhite Glaze"
+    },
+    "availableSizes": [
+      "Standard bathroom dimensions"
+    ],
+    "availableVariants": [
+      "Rimless / Dual-Flush"
+    ],
+    "applications": [
+      "Residential & commercial washrooms"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-wall-hung-basin",
+    "slug": "watertec-wall-hung-basin",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-sanitaryware-and-cisterns",
+    "subcategoryName": "Sanitaryware & Cisterns",
+    "name": "Watertec Wall-Hung Basin",
+    "description": "Compact glazed ceramic wall-hung washbasin with central tap hole and overflow protection.",
+    "image": "/images/hd-catalog/wt-wall-hung-basin.png",
+    "additionalImages": [],
+    "material": "Suprawhite Glazed Ceramic / Virgin HDPE",
+    "features": [
+      "Suprawhite stain-resistant glaze",
+      "Rimless hygienic bowl design",
+      "Water-saving dual-flush"
+    ],
+    "specifications": {
+      "Series": "Sanitaryware & Cisterns",
+      "Finish": "Suprawhite Glaze"
+    },
+    "availableSizes": [
+      "Standard bathroom dimensions"
+    ],
+    "availableVariants": [
+      "Rimless / Dual-Flush"
+    ],
+    "applications": [
+      "Residential & commercial washrooms"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-exposed-cistern",
+    "slug": "watertec-exposed-cistern",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-sanitaryware-and-cisterns",
+    "subcategoryName": "Sanitaryware & Cisterns",
+    "name": "Watertec Exposed Cistern (Waterline)",
+    "description": "Wall-mounted high-gloss polymer dual-flush exposed cistern engineered for silent rapid refill.",
+    "image": "/images/hd-catalog/wt-exposed-cistern.png",
+    "additionalImages": [],
+    "material": "Suprawhite Glazed Ceramic / Virgin HDPE",
+    "features": [
+      "Suprawhite stain-resistant glaze",
+      "Rimless hygienic bowl design",
+      "Water-saving dual-flush"
+    ],
+    "specifications": {
+      "Series": "Sanitaryware & Cisterns",
+      "Finish": "Suprawhite Glaze"
+    },
+    "availableSizes": [
+      "Standard bathroom dimensions"
+    ],
+    "availableVariants": [
+      "Rimless / Dual-Flush"
+    ],
+    "applications": [
+      "Residential & commercial washrooms"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-concealed-cistern",
+    "slug": "watertec-concealed-cistern",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-sanitaryware-and-cisterns",
+    "subcategoryName": "Sanitaryware & Cisterns",
+    "name": "Watertec Concealed Cistern",
+    "description": "Slim concealed in-wall cistern frame and HDPE tank for architectural wall-hung toilets.",
+    "image": "/images/hd-catalog/wt-concealed-cistern.png",
+    "additionalImages": [],
+    "material": "Suprawhite Glazed Ceramic / Virgin HDPE",
+    "features": [
+      "Suprawhite stain-resistant glaze",
+      "Rimless hygienic bowl design",
+      "Water-saving dual-flush"
+    ],
+    "specifications": {
+      "Series": "Sanitaryware & Cisterns",
+      "Finish": "Suprawhite Glaze"
+    },
+    "availableSizes": [
+      "Standard bathroom dimensions"
+    ],
+    "availableVariants": [
+      "Rimless / Dual-Flush"
+    ],
+    "applications": [
+      "Residential & commercial washrooms"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-soft-close-seat-cover",
+    "slug": "watertec-soft-close-seat-cover",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-sanitaryware-and-cisterns",
+    "subcategoryName": "Sanitaryware & Cisterns",
+    "name": "Watertec Soft-Close Seat Cover",
+    "description": "Heavy-duty Suprawhite polymer toilet seat cover with silent hydraulic soft-close hinges.",
+    "image": "/images/hd-catalog/wt-seat-cover.png",
+    "additionalImages": [],
+    "material": "Suprawhite Glazed Ceramic / Virgin HDPE",
+    "features": [
+      "Suprawhite stain-resistant glaze",
+      "Rimless hygienic bowl design",
+      "Water-saving dual-flush"
+    ],
+    "specifications": {
+      "Series": "Sanitaryware & Cisterns",
+      "Finish": "Suprawhite Glaze"
+    },
+    "availableSizes": [
+      "Standard bathroom dimensions"
+    ],
+    "availableVariants": [
+      "Rimless / Dual-Flush"
+    ],
+    "applications": [
+      "Residential & commercial washrooms"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-cpvc-system",
+    "slug": "watertec-cpvc-system",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-pipes-and-plumbing-fittings",
+    "subcategoryName": "Pipes & Plumbing Fittings",
+    "name": "Watertec CPVC Hot & Cold Pipes & Fittings",
+    "description": "Hot & cold potable CPVC plumbing pipes, brass tank nipples, and solvent-weld fittings rated up to 93°C.",
+    "image": "/images/hd-catalog/wt-tank-nipple-cpvc.png",
+    "additionalImages": [],
+    "material": "CPVC / uPVC / SWR Polymer",
+    "features": [
+      "Leak-free precision joints",
+      "UV & corrosion resistant",
+      "Potable water & drainage systems"
+    ],
+    "specifications": {
+      "Systems": "CPVC, UPVC, SWR Systems"
+    },
+    "availableSizes": [
+      "1/2 in to 4 in (confirm stock)"
+    ],
+    "availableVariants": [
+      "CPVC",
+      "UPVC",
+      "SWR"
+    ],
+    "applications": [
+      "Complete building plumbing & drainage stacks"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-upvc-system",
+    "slug": "watertec-upvc-system",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-pipes-and-plumbing-fittings",
+    "subcategoryName": "Pipes & Plumbing Fittings",
+    "name": "Watertec UPVC Aqua Plumbing Pipes & Ball Valves",
+    "description": "Lead-free cold-water UPVC pipes and quarter-turn UPVC ball valves built for high-pressure supply risers.",
+    "image": "/images/hd-catalog/wt-ball-valve-upvc.png",
+    "additionalImages": [],
+    "material": "CPVC / uPVC / SWR Polymer",
+    "features": [
+      "Leak-free precision joints",
+      "UV & corrosion resistant",
+      "Potable water & drainage systems"
+    ],
+    "specifications": {
+      "Systems": "CPVC, UPVC, SWR Systems"
+    },
+    "availableSizes": [
+      "1/2 in to 4 in (confirm stock)"
+    ],
+    "availableVariants": [
+      "CPVC",
+      "UPVC",
+      "SWR"
+    ],
+    "applications": [
+      "Complete building plumbing & drainage stacks"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.watertecindia.com/",
+    "sourceLabel": "Watertec India",
+    "isExisting": false
+  },
+  {
+    "id": "watertec-swr-system",
+    "slug": "watertec-swr-system",
+    "brandId": "watertec",
+    "brandName": "Watertec",
+    "subcategoryId": "watertec-pipes-and-plumbing-fittings",
+    "subcategoryName": "Pipes & Plumbing Fittings",
+    "name": "Watertec SWR Drainage Pipes & Multi-Floor Traps",
+    "description": "Soil, waste & rainwater drainage pipes paired with heavy-duty SWR traps and square floor gratings.",
+    "image": "/images/hd-catalog/wt-floor-trap-jali.png",
+    "additionalImages": [],
+    "material": "CPVC / uPVC / SWR Polymer",
+    "features": [
+      "Leak-free precision joints",
+      "UV & corrosion resistant",
+      "Potable water & drainage systems"
+    ],
+    "specifications": {
+      "Systems": "CPVC, UPVC, SWR Systems"
+    },
+    "availableSizes": [
+      "1/2 in to 4 in (confirm stock)"
+    ],
+    "availableVariants": [
+      "CPVC",
+      "UPVC",
+      "SWR"
+    ],
+    "applications": [
+      "Complete building plumbing & drainage stacks"
+    ],
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.watertecindia.com/",
     "sourceLabel": "Watertec India",
@@ -5729,254 +7653,1185 @@
     "isExisting": true
   },
   {
-    "id": "plumber-sanitary-one-piece-wc",
-    "slug": "plumber-sanitary-one-piece-wc",
+    "id": "pb-faucet-single-lever-basin",
+    "slug": "pb-faucet-single-lever-basin",
     "brandId": "plumber",
-    "brandName": "Plumber",
-    "subcategoryId": "plumber-sanitary-items",
-    "subcategoryName": "Sanitary Items",
-    "name": "Plumber One-Piece Ceramic Water Closet",
-    "description": "Modern one-piece ceramic water closet with concealed trapway and dual-flush mechanism.",
-    "image": "/images/category-sanitary.png",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-faucets-and-mixers",
+    "subcategoryName": "Faucets & Mixers",
+    "name": "Plumber Bathware Single-Lever Basin Mixer (Aura, Chrome)",
+    "description": "Mirror-chrome solid brass single-lever basin mixer from the Aura collection with ceramic disc cartridge.",
+    "image": "/images/hd-catalog/pb-basin-mixer-aura.jpg",
     "additionalImages": [],
-    "material": "Vitreous Ceramic / CP Hardware",
+    "material": "Solid Cast Brass (Chrome / Designer Finishes)",
     "features": [
-      "Durable high-gloss ceramic glaze",
-      "Water-saving flush options",
-      "Backed by Plumber Bathware standards"
+      "Aura, Prive, Zeus & Archer series",
+      "Precision ceramic disc cartridge",
+      "Multi-layer electroplated finish"
     ],
     "specifications": {
       "Brand": "Plumber Bathware",
-      "Verification Note": "Part of Plumber Bathware range; confirm SKU at store"
+      "Category": "Faucets & Mixers"
     },
     "availableSizes": [
-      "Standard bathroom dimensions"
+      "15 mm (1/2\" BSP)"
     ],
     "availableVariants": [
-      "White Ceramic",
-      "Chrome Accessories"
+      "Chrome",
+      "Black",
+      "Champagne / Rose Gold (on order)"
     ],
     "applications": [
-      "Residential & commercial bathrooms"
+      "Master bathrooms, guest washrooms & kitchens"
     ],
-    "imageSource": "representative",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.plumberbathware.com/",
     "sourceLabel": "Plumber Bathware",
     "isExisting": false
   },
   {
-    "id": "plumber-sanitary-two-piece-wc",
-    "slug": "plumber-sanitary-two-piece-wc",
+    "id": "pb-faucet-standard-pillar",
+    "slug": "pb-faucet-standard-pillar",
     "brandId": "plumber",
-    "brandName": "Plumber",
-    "subcategoryId": "plumber-sanitary-items",
-    "subcategoryName": "Sanitary Items",
-    "name": "Plumber Two-Piece Syphonic Water Closet",
-    "description": "Two-piece ceramic toilet suite with cistern tank and syphonic flushing for residential bathrooms.",
-    "image": "/images/products/agl-echo-one-piece-wc.webp",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-faucets-and-mixers",
+    "subcategoryName": "Faucets & Mixers",
+    "name": "Plumber Bathware Standard Pillar Cock (Zeus)",
+    "description": "Deck-mounted Zeus series solid brass pillar cock with smooth aerator flow and quarter-turn control.",
+    "image": "/images/hd-catalog/pb-pillar-cock-zeus.jpg",
     "additionalImages": [],
-    "material": "Vitreous Ceramic / CP Hardware",
+    "material": "Solid Cast Brass (Chrome / Designer Finishes)",
     "features": [
-      "Durable high-gloss ceramic glaze",
-      "Water-saving flush options",
-      "Backed by Plumber Bathware standards"
+      "Aura, Prive, Zeus & Archer series",
+      "Precision ceramic disc cartridge",
+      "Multi-layer electroplated finish"
     ],
     "specifications": {
       "Brand": "Plumber Bathware",
-      "Verification Note": "Part of Plumber Bathware range; confirm SKU at store"
+      "Category": "Faucets & Mixers"
     },
     "availableSizes": [
-      "Standard bathroom dimensions"
+      "15 mm (1/2\" BSP)"
     ],
     "availableVariants": [
-      "White Ceramic",
-      "Chrome Accessories"
+      "Chrome",
+      "Black",
+      "Champagne / Rose Gold (on order)"
     ],
     "applications": [
-      "Residential & commercial bathrooms"
+      "Master bathrooms, guest washrooms & kitchens"
     ],
-    "imageSource": "representative",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.plumberbathware.com/",
     "sourceLabel": "Plumber Bathware",
     "isExisting": false
   },
   {
-    "id": "plumber-sanitary-wash-basin",
-    "slug": "plumber-sanitary-wash-basin",
+    "id": "pb-faucet-high-neck-pillar",
+    "slug": "pb-faucet-high-neck-pillar",
     "brandId": "plumber",
-    "brandName": "Plumber",
-    "subcategoryId": "plumber-sanitary-items",
-    "subcategoryName": "Sanitary Items",
-    "name": "Plumber Countertop Ceramic Wash Basin",
-    "description": "Sleek white ceramic tabletop wash basin engineered for modern vanity counters.",
-    "image": "/images/products/agl-essence-basin.webp",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-faucets-and-mixers",
+    "subcategoryName": "Faucets & Mixers",
+    "name": "Plumber Bathware High-Neck Pillar Cock (Aura)",
+    "description": "Elevated high-neck brass pillar cock tailored for countertop vessel basins and modern vanities.",
+    "image": "/images/hd-catalog/pb-high-neck-pillar-aura.jpg",
     "additionalImages": [],
-    "material": "Vitreous Ceramic / CP Hardware",
+    "material": "Solid Cast Brass (Chrome / Designer Finishes)",
     "features": [
-      "Durable high-gloss ceramic glaze",
-      "Water-saving flush options",
-      "Backed by Plumber Bathware standards"
+      "Aura, Prive, Zeus & Archer series",
+      "Precision ceramic disc cartridge",
+      "Multi-layer electroplated finish"
     ],
     "specifications": {
       "Brand": "Plumber Bathware",
-      "Verification Note": "Part of Plumber Bathware range; confirm SKU at store"
+      "Category": "Faucets & Mixers"
     },
     "availableSizes": [
-      "Standard bathroom dimensions"
+      "15 mm (1/2\" BSP)"
     ],
     "availableVariants": [
-      "White Ceramic",
-      "Chrome Accessories"
+      "Chrome",
+      "Black",
+      "Champagne / Rose Gold (on order)"
     ],
     "applications": [
-      "Residential & commercial bathrooms"
+      "Master bathrooms, guest washrooms & kitchens"
     ],
-    "imageSource": "representative",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.plumberbathware.com/",
     "sourceLabel": "Plumber Bathware",
     "isExisting": false
   },
   {
-    "id": "plumber-sanitary-health-faucet",
-    "slug": "plumber-sanitary-health-faucet",
+    "id": "pb-faucet-concealed-basin",
+    "slug": "pb-faucet-concealed-basin",
     "brandId": "plumber",
-    "brandName": "Plumber",
-    "subcategoryId": "plumber-sanitary-items",
-    "subcategoryName": "Sanitary Items",
-    "name": "Plumber Bath Accessories & Health Faucet Set",
-    "description": "Chrome bathroom accessories, health faucets, and soap/towel utilities complementing Plumber sanitaryware.",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-faucets-and-mixers",
+    "subcategoryName": "Faucets & Mixers",
+    "name": "Plumber Bathware Concealed Basin Mixer (Prive)",
+    "description": "Architectural wall-mounted Prive concealed basin mixer saving counter space around art basins.",
+    "image": "/images/hd-catalog/pb-concealed-basin-prive.jpg",
+    "additionalImages": [],
+    "material": "Solid Cast Brass (Chrome / Designer Finishes)",
+    "features": [
+      "Aura, Prive, Zeus & Archer series",
+      "Precision ceramic disc cartridge",
+      "Multi-layer electroplated finish"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Faucets & Mixers"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Chrome",
+      "Black",
+      "Champagne / Rose Gold (on order)"
+    ],
+    "applications": [
+      "Master bathrooms, guest washrooms & kitchens"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-faucet-wall-mixer-lbend",
+    "slug": "pb-faucet-wall-mixer-lbend",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-faucets-and-mixers",
+    "subcategoryName": "Faucets & Mixers",
+    "name": "Plumber Bathware Single-Lever Wall Mixer with L-Bend (Archer)",
+    "description": "Archer series single-lever hot/cold wall mixer with rigid L-bend overhead shower outlet pipe.",
+    "image": "/images/hd-catalog/pb-wall-mixer-archer.jpg",
+    "additionalImages": [],
+    "material": "Solid Cast Brass (Chrome / Designer Finishes)",
+    "features": [
+      "Aura, Prive, Zeus & Archer series",
+      "Precision ceramic disc cartridge",
+      "Multi-layer electroplated finish"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Faucets & Mixers"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Chrome",
+      "Black",
+      "Champagne / Rose Gold (on order)"
+    ],
+    "applications": [
+      "Master bathrooms, guest washrooms & kitchens"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-faucet-concealed-divertor",
+    "slug": "pb-faucet-concealed-divertor",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-faucets-and-mixers",
+    "subcategoryName": "Faucets & Mixers",
+    "name": "Plumber Bathware Concealed Divertor (3-Inlet)",
+    "description": "3-inlet Prive series concealed wall divertor trim directing flow between bath spout and overhead shower.",
+    "image": "/images/hd-catalog/pb-concealed-divertor-prive.jpg",
+    "additionalImages": [],
+    "material": "Solid Cast Brass (Chrome / Designer Finishes)",
+    "features": [
+      "Aura, Prive, Zeus & Archer series",
+      "Precision ceramic disc cartridge",
+      "Multi-layer electroplated finish"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Faucets & Mixers"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Chrome",
+      "Black",
+      "Champagne / Rose Gold (on order)"
+    ],
+    "applications": [
+      "Master bathrooms, guest washrooms & kitchens"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-faucet-bib-cock-2way",
+    "slug": "pb-faucet-bib-cock-2way",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-faucets-and-mixers",
+    "subcategoryName": "Faucets & Mixers",
+    "name": "Plumber Bathware Bib Cock Two-Way (Chrome)",
+    "description": "Dual-outlet chrome brass bib cock with independent control handles for WC bucket & jet spray use.",
+    "image": "/images/hd-catalog/pb-bib-cock-2way-aura.jpg",
+    "additionalImages": [],
+    "material": "Solid Cast Brass (Chrome / Designer Finishes)",
+    "features": [
+      "Aura, Prive, Zeus & Archer series",
+      "Precision ceramic disc cartridge",
+      "Multi-layer electroplated finish"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Faucets & Mixers"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Chrome",
+      "Black",
+      "Champagne / Rose Gold (on order)"
+    ],
+    "applications": [
+      "Master bathrooms, guest washrooms & kitchens"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-faucet-angle-cock",
+    "slug": "pb-faucet-angle-cock",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-faucets-and-mixers",
+    "subcategoryName": "Faucets & Mixers",
+    "name": "Plumber Bathware Angle Cock (Prive Chrome)",
+    "description": "Quarter-turn brass angle cock with wall flange for washbasin, geyser, and cistern isolation.",
+    "image": "/images/hd-catalog/pb-angle-cock-prive.jpg",
+    "additionalImages": [],
+    "material": "Solid Cast Brass (Chrome / Designer Finishes)",
+    "features": [
+      "Aura, Prive, Zeus & Archer series",
+      "Precision ceramic disc cartridge",
+      "Multi-layer electroplated finish"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Faucets & Mixers"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Chrome",
+      "Black",
+      "Champagne / Rose Gold (on order)"
+    ],
+    "applications": [
+      "Master bathrooms, guest washrooms & kitchens"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-faucet-sink-mixer",
+    "slug": "pb-faucet-sink-mixer",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-faucets-and-mixers",
+    "subcategoryName": "Faucets & Mixers",
+    "name": "Plumber Bathware Sink Mixer (Swivel Spout)",
+    "description": "Archer series wall-mounted kitchen sink mixer with 360-degree swivel spout and ceramic mixing cartridge.",
+    "image": "/images/hd-catalog/pb-sink-mixer-archer.jpg",
+    "additionalImages": [],
+    "material": "Solid Cast Brass (Chrome / Designer Finishes)",
+    "features": [
+      "Aura, Prive, Zeus & Archer series",
+      "Precision ceramic disc cartridge",
+      "Multi-layer electroplated finish"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Faucets & Mixers"
+    },
+    "availableSizes": [
+      "15 mm (1/2\" BSP)"
+    ],
+    "availableVariants": [
+      "Chrome",
+      "Black",
+      "Champagne / Rose Gold (on order)"
+    ],
+    "applications": [
+      "Master bathrooms, guest washrooms & kitchens"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-sanitary-wall-hung-wc",
+    "slug": "pb-sanitary-wall-hung-wc",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-sanitaryware",
+    "subcategoryName": "Sanitaryware",
+    "name": "Plumber Bathware Tankless Wall-Hung WC",
+    "description": "Super-Swirl rimless floating ceramic wall-hung water closet for clean floor clearance and modern bathrooms.",
+    "image": "/images/hd-catalog/pb-wall-hung-wc.jpg",
+    "additionalImages": [],
+    "material": "Anti-Bacterial Glazed Vitreous Ceramic",
+    "features": [
+      "Anti-bacterial high-gloss glaze",
+      "Water-saving dual-flush systems",
+      "Full suite of residential & commercial shapes"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Sanitaryware"
+    },
+    "availableSizes": [
+      "Standard residential & project dimensions"
+    ],
+    "availableVariants": [
+      "Star White Gloss"
+    ],
+    "applications": [
+      "Homes, hotels, offices & commercial complexes"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/sanitaryware.php",
+    "sourceLabel": "Plumber Sanitaryware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-sanitary-concealed-cistern",
+    "slug": "pb-sanitary-concealed-cistern",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-sanitaryware",
+    "subcategoryName": "Sanitaryware",
+    "name": "Plumber Bathware Dual-Flush Concealed Cistern",
+    "description": "Insulated HDPE concealed wall cistern (3/6 L dual flush) for brick-wall and drywall WC frames.",
+    "image": "/images/hd-catalog/pb-concealed-cistern.jpg",
+    "additionalImages": [],
+    "material": "Anti-Bacterial Glazed Vitreous Ceramic",
+    "features": [
+      "Anti-bacterial high-gloss glaze",
+      "Water-saving dual-flush systems",
+      "Full suite of residential & commercial shapes"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Sanitaryware"
+    },
+    "availableSizes": [
+      "Standard residential & project dimensions"
+    ],
+    "availableVariants": [
+      "Star White Gloss"
+    ],
+    "applications": [
+      "Homes, hotels, offices & commercial complexes"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/sanitaryware.php",
+    "sourceLabel": "Plumber Sanitaryware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-sanitary-intelligent-wc",
+    "slug": "pb-sanitary-intelligent-wc",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-sanitaryware",
+    "subcategoryName": "Sanitaryware",
+    "name": "Plumber Bathware Intelligent Smart Sensor Toilet",
+    "description": "Smart-Connect sensor-activated rimless toilet with integrated bidet wash and warm-air comfort features.",
+    "image": "/images/hd-catalog/pb-intelligent-wc.jpg",
+    "additionalImages": [],
+    "material": "Anti-Bacterial Glazed Vitreous Ceramic",
+    "features": [
+      "Anti-bacterial high-gloss glaze",
+      "Water-saving dual-flush systems",
+      "Full suite of residential & commercial shapes"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Sanitaryware"
+    },
+    "availableSizes": [
+      "Standard residential & project dimensions"
+    ],
+    "availableVariants": [
+      "Star White Gloss"
+    ],
+    "applications": [
+      "Homes, hotels, offices & commercial complexes"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/sanitaryware.php",
+    "sourceLabel": "Plumber Sanitaryware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-sanitary-one-piece-wc",
+    "slug": "pb-sanitary-one-piece-wc",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-sanitaryware",
+    "subcategoryName": "Sanitaryware",
+    "name": "Plumber Bathware One-Piece WC (S-Trap)",
+    "description": "Seamless 4D-flush one-piece vitreous ceramic toilet suite with sleek thin soft-close seat cover.",
+    "image": "/images/hd-catalog/pb-one-piece-wc.jpg",
+    "additionalImages": [],
+    "material": "Anti-Bacterial Glazed Vitreous Ceramic",
+    "features": [
+      "Anti-bacterial high-gloss glaze",
+      "Water-saving dual-flush systems",
+      "Full suite of residential & commercial shapes"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Sanitaryware"
+    },
+    "availableSizes": [
+      "Standard residential & project dimensions"
+    ],
+    "availableVariants": [
+      "Star White Gloss"
+    ],
+    "applications": [
+      "Homes, hotels, offices & commercial complexes"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/sanitaryware.php",
+    "sourceLabel": "Plumber Sanitaryware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-sanitary-two-piece-wc",
+    "slug": "pb-sanitary-two-piece-wc",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-sanitaryware",
+    "subcategoryName": "Sanitaryware",
+    "name": "Plumber Bathware Two-Piece WC (Dual-Flush)",
+    "description": "Classic two-piece vitreous ceramic water closet with top-push dual-flush cistern tank.",
+    "image": "/images/hd-catalog/pb-two-piece-wc.jpg",
+    "additionalImages": [],
+    "material": "Anti-Bacterial Glazed Vitreous Ceramic",
+    "features": [
+      "Anti-bacterial high-gloss glaze",
+      "Water-saving dual-flush systems",
+      "Full suite of residential & commercial shapes"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Sanitaryware"
+    },
+    "availableSizes": [
+      "Standard residential & project dimensions"
+    ],
+    "availableVariants": [
+      "Star White Gloss"
+    ],
+    "applications": [
+      "Homes, hotels, offices & commercial complexes"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/sanitaryware.php",
+    "sourceLabel": "Plumber Sanitaryware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-sanitary-art-basin-square",
+    "slug": "pb-sanitary-art-basin-square",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-sanitaryware",
+    "subcategoryName": "Sanitaryware",
+    "name": "Plumber Bathware Countertop Art Basin (Square)",
+    "description": "Soft-square ceramic tabletop art basin with antibacterial thin-rim glossy glaze.",
+    "image": "/images/hd-catalog/pb-art-basin-square.jpg",
+    "additionalImages": [],
+    "material": "Anti-Bacterial Glazed Vitreous Ceramic",
+    "features": [
+      "Anti-bacterial high-gloss glaze",
+      "Water-saving dual-flush systems",
+      "Full suite of residential & commercial shapes"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Sanitaryware"
+    },
+    "availableSizes": [
+      "Standard residential & project dimensions"
+    ],
+    "availableVariants": [
+      "Star White Gloss"
+    ],
+    "applications": [
+      "Homes, hotels, offices & commercial complexes"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/sanitaryware.php",
+    "sourceLabel": "Plumber Sanitaryware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-sanitary-wall-hung-basin",
+    "slug": "pb-sanitary-wall-hung-basin",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-sanitaryware",
+    "subcategoryName": "Sanitaryware",
+    "name": "Plumber Bathware Wall-Hung Basin (Half Pedestal Ready)",
+    "description": "Compact glazed ceramic wall-hung washbasin engineered for everyday family and commercial restrooms.",
+    "image": "/images/hd-catalog/pb-wall-hung-basin.jpg",
+    "additionalImages": [],
+    "material": "Anti-Bacterial Glazed Vitreous Ceramic",
+    "features": [
+      "Anti-bacterial high-gloss glaze",
+      "Water-saving dual-flush systems",
+      "Full suite of residential & commercial shapes"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Sanitaryware"
+    },
+    "availableSizes": [
+      "Standard residential & project dimensions"
+    ],
+    "availableVariants": [
+      "Star White Gloss"
+    ],
+    "applications": [
+      "Homes, hotels, offices & commercial complexes"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/sanitaryware.php",
+    "sourceLabel": "Plumber Sanitaryware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-sanitary-urinal",
+    "slug": "pb-sanitary-urinal",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-sanitaryware",
+    "subcategoryName": "Sanitaryware",
+    "name": "Plumber Bathware Wall-Hung Urinal (Flat-Back)",
+    "description": "Anti-bacterial white ceramic flat-back wall urinal with concealed inlet spreader for commercial washrooms.",
+    "image": "/images/hd-catalog/pb-urinal-flat-back.jpg",
+    "additionalImages": [],
+    "material": "Anti-Bacterial Glazed Vitreous Ceramic",
+    "features": [
+      "Anti-bacterial high-gloss glaze",
+      "Water-saving dual-flush systems",
+      "Full suite of residential & commercial shapes"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Sanitaryware"
+    },
+    "availableSizes": [
+      "Standard residential & project dimensions"
+    ],
+    "availableVariants": [
+      "Star White Gloss"
+    ],
+    "applications": [
+      "Homes, hotels, offices & commercial complexes"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/sanitaryware.php",
+    "sourceLabel": "Plumber Sanitaryware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-sanitary-squatting-pan",
+    "slug": "pb-sanitary-squatting-pan",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-sanitaryware",
+    "subcategoryName": "Sanitaryware",
+    "name": "Plumber Bathware Squatting Pan (Orissa Pan)",
+    "description": "Heavy-duty anti-slip ribbed Orissa pan squatting toilet bowl in stain-proof white glaze.",
+    "image": "/images/hd-catalog/pb-squatting-pan.jpg",
+    "additionalImages": [],
+    "material": "Anti-Bacterial Glazed Vitreous Ceramic",
+    "features": [
+      "Anti-bacterial high-gloss glaze",
+      "Water-saving dual-flush systems",
+      "Full suite of residential & commercial shapes"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Sanitaryware"
+    },
+    "availableSizes": [
+      "Standard residential & project dimensions"
+    ],
+    "availableVariants": [
+      "Star White Gloss"
+    ],
+    "applications": [
+      "Homes, hotels, offices & commercial complexes"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/sanitaryware.php",
+    "sourceLabel": "Plumber Sanitaryware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-sanitary-seat-cover",
+    "slug": "pb-sanitary-seat-cover",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-sanitaryware",
+    "subcategoryName": "Sanitaryware",
+    "name": "Plumber Bathware Soft-Close WC Seat Cover",
+    "description": "Durable polymer hydraulic soft-close seat cover with quick-release hinges for hygienic cleaning.",
+    "image": "/images/hd-catalog/pb-seat-cover.jpg",
+    "additionalImages": [],
+    "material": "Anti-Bacterial Glazed Vitreous Ceramic",
+    "features": [
+      "Anti-bacterial high-gloss glaze",
+      "Water-saving dual-flush systems",
+      "Full suite of residential & commercial shapes"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Sanitaryware"
+    },
+    "availableSizes": [
+      "Standard residential & project dimensions"
+    ],
+    "availableVariants": [
+      "Star White Gloss"
+    ],
+    "applications": [
+      "Homes, hotels, offices & commercial complexes"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/sanitaryware.php",
+    "sourceLabel": "Plumber Sanitaryware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-sanitary-vanity-under-basin",
+    "slug": "pb-sanitary-vanity-under-basin",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-sanitaryware",
+    "subcategoryName": "Sanitaryware",
+    "name": "Plumber Bathware Vanity & Under-Counter Basin",
+    "description": "Deep rectangular under-counter / semi-recessed ceramic vanity basin for stone counter tops.",
+    "image": "/images/hd-catalog/pb-vanity-basin.jpg",
+    "additionalImages": [],
+    "material": "Anti-Bacterial Glazed Vitreous Ceramic",
+    "features": [
+      "Anti-bacterial high-gloss glaze",
+      "Water-saving dual-flush systems",
+      "Full suite of residential & commercial shapes"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Sanitaryware"
+    },
+    "availableSizes": [
+      "Standard residential & project dimensions"
+    ],
+    "availableVariants": [
+      "Star White Gloss"
+    ],
+    "applications": [
+      "Homes, hotels, offices & commercial complexes"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/sanitaryware.php",
+    "sourceLabel": "Plumber Sanitaryware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-shower-rain-square",
+    "slug": "pb-shower-rain-square",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-showers",
+    "subcategoryName": "Showers",
+    "name": "Plumber Bathware Rain Shower (Square, Chrome)",
+    "description": "Slim ultra-flat square stainless-steel overhead rain shower head for ceiling or wall shower arm mount.",
+    "image": "/images/hd-catalog/pb-rain-shower-square.jpg",
+    "additionalImages": [],
+    "material": "Stainless Steel / Chrome Brass & ABS",
+    "features": [
+      "Rub-clean lime-scale free nozzles",
+      "Uniform pressure distribution",
+      "Matching slide rails & arms"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Showers"
+    },
+    "availableSizes": [
+      "Standard 1/2\" BSP inlet"
+    ],
+    "availableVariants": [
+      "Chrome",
+      "Black / Brushed Gold (check stock)"
+    ],
+    "applications": [
+      "Walk-in shower enclosures & cubicles"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-shower-overhead-round",
+    "slug": "pb-shower-overhead-round",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-showers",
+    "subcategoryName": "Showers",
+    "name": "Plumber Bathware Air-Blended Overhead Shower (Round)",
+    "description": "Round chrome overhead rain shower with rub-clean silicone nozzles for smooth drenching spray.",
+    "image": "/images/hd-catalog/pb-overhead-rain-edg.jpg",
+    "additionalImages": [],
+    "material": "Stainless Steel / Chrome Brass & ABS",
+    "features": [
+      "Rub-clean lime-scale free nozzles",
+      "Uniform pressure distribution",
+      "Matching slide rails & arms"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Showers"
+    },
+    "availableSizes": [
+      "Standard 1/2\" BSP inlet"
+    ],
+    "availableVariants": [
+      "Chrome",
+      "Black / Brushed Gold (check stock)"
+    ],
+    "applications": [
+      "Walk-in shower enclosures & cubicles"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-shower-hand-multiflow",
+    "slug": "pb-shower-hand-multiflow",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-showers",
+    "subcategoryName": "Showers",
+    "name": "Plumber Bathware Multi-Flow Hand Shower (Chrome)",
+    "description": "Ergonomic handheld shower head with anti-clog silicone jets and crisp chrome trim.",
+    "image": "/images/hd-catalog/pb-hand-shower-edg.jpg",
+    "additionalImages": [],
+    "material": "Stainless Steel / Chrome Brass & ABS",
+    "features": [
+      "Rub-clean lime-scale free nozzles",
+      "Uniform pressure distribution",
+      "Matching slide rails & arms"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Showers"
+    },
+    "availableSizes": [
+      "Standard 1/2\" BSP inlet"
+    ],
+    "availableVariants": [
+      "Chrome",
+      "Black / Brushed Gold (check stock)"
+    ],
+    "applications": [
+      "Walk-in shower enclosures & cubicles"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-shower-health-faucet",
+    "slug": "pb-shower-health-faucet",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-showers",
+    "subcategoryName": "Showers",
+    "name": "Plumber Bathware Health Faucet (Jet Spray)",
+    "description": "High-pressure bathroom health faucet jet spray with flexible braided hose and wall holder.",
     "image": "/images/products/agl-health-faucet-range.webp",
     "additionalImages": [],
-    "material": "Vitreous Ceramic / CP Hardware",
+    "material": "Stainless Steel / Chrome Brass & ABS",
     "features": [
-      "Durable high-gloss ceramic glaze",
-      "Water-saving flush options",
-      "Backed by Plumber Bathware standards"
+      "Rub-clean lime-scale free nozzles",
+      "Uniform pressure distribution",
+      "Matching slide rails & arms"
     ],
     "specifications": {
       "Brand": "Plumber Bathware",
-      "Verification Note": "Confirm model availability"
+      "Category": "Showers"
     },
     "availableSizes": [
-      "Standard bathroom dimensions"
+      "Standard 1/2\" BSP inlet"
     ],
     "availableVariants": [
-      "White Ceramic",
-      "Chrome Accessories"
+      "Chrome",
+      "Black / Brushed Gold (check stock)"
     ],
     "applications": [
-      "Residential & commercial bathrooms"
+      "Walk-in shower enclosures & cubicles"
     ],
-    "imageSource": "representative",
-    "verificationStatus": "requires-confirmation",
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
     "source": "https://www.plumberbathware.com/",
     "sourceLabel": "Plumber Bathware",
     "isExisting": false
   },
   {
-    "id": "plumber-cpvc-range",
-    "slug": "plumber-cpvc-range",
+    "id": "pb-shower-body-jet-valve",
+    "slug": "pb-shower-body-jet-valve",
     "brandId": "plumber",
-    "brandName": "Plumber",
-    "subcategoryId": "plumber-pipes-and-fittings",
-    "subcategoryName": "Pipes & Fittings",
-    "name": "CPVC Hot & Cold Water Pipes",
-    "description": "A project-ready range of pressure pipes and fittings for home plumbing.",
-    "image": "/images/products/plumber-cpvc-range.webp",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-showers",
+    "subcategoryName": "Showers",
+    "name": "Plumber Bathware Concealed Body Valve & Divertor Kit",
+    "description": "Heavy forged-brass in-wall concealed body valve engineered for multi-outlet shower & body jet layouts.",
+    "image": "/images/hd-catalog/pb-concealed-body-set.jpg",
     "additionalImages": [],
-    "material": "CPVC Pressure Polymer",
+    "material": "Stainless Steel / Chrome Brass & ABS",
     "features": [
-      "Hot & cold water rated",
-      "Matching elbows, tees & couplers"
+      "Rub-clean lime-scale free nozzles",
+      "Uniform pressure distribution",
+      "Matching slide rails & arms"
     ],
     "specifications": {
-      "Range": "Plumber CPVC System"
+      "Brand": "Plumber Bathware",
+      "Category": "Showers"
     },
     "availableSizes": [
-      "1/2 in to 2 in (confirm stock)"
+      "Standard 1/2\" BSP inlet"
     ],
     "availableVariants": [
-      "Pipes & Fittings"
+      "Chrome",
+      "Black / Brushed Gold (check stock)"
     ],
     "applications": [
-      "Residential & commercial installations"
+      "Walk-in shower enclosures & cubicles"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
-    "source": "https://plumberpipes.com/",
-    "sourceLabel": "Plumber range",
-    "isExisting": true
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
   },
   {
-    "id": "plumber-upvc-range",
-    "slug": "plumber-upvc-range",
+    "id": "pb-shower-panel-system",
+    "slug": "pb-shower-panel-system",
     "brandId": "plumber",
-    "brandName": "Plumber",
-    "subcategoryId": "plumber-pipes-and-fittings",
-    "subcategoryName": "Pipes & Fittings",
-    "name": "uPVC Pressure Pipe Range",
-    "description": "uPVC pipes and fittings for water distribution and building services.",
-    "image": "/images/products/plumber-upvc-range.webp",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-showers",
+    "subcategoryName": "Showers",
+    "name": "Plumber Bathware Integrated Shower Panel System",
+    "description": "Complete vertical shower column integrating rain overhead spray, body massagers, mixer & hand shower.",
+    "image": "/images/catalog/toy-cat-shower-panel.jpg",
     "additionalImages": [],
-    "material": "Lead-free uPVC",
+    "material": "Stainless Steel / Chrome Brass & ABS",
     "features": [
-      "Cold-water distribution",
-      "High pressure resistance"
+      "Rub-clean lime-scale free nozzles",
+      "Uniform pressure distribution",
+      "Matching slide rails & arms"
     ],
     "specifications": {
-      "Range": "Plumber uPVC System"
+      "Brand": "Plumber Bathware",
+      "Category": "Showers"
     },
     "availableSizes": [
-      "1/2 in to 4 in (confirm stock)"
+      "Standard 1/2\" BSP inlet"
     ],
     "availableVariants": [
-      "Pipes & Fittings"
+      "Chrome",
+      "Black / Brushed Gold (check stock)"
     ],
     "applications": [
-      "Residential & commercial installations"
+      "Walk-in shower enclosures & cubicles"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-catalogue",
     "verificationStatus": "verified",
-    "source": "https://plumberpipes.com/",
-    "sourceLabel": "Plumber range",
-    "isExisting": true
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
   },
   {
-    "id": "plumber-swr-fittings-range",
-    "slug": "plumber-swr-fittings-range",
+    "id": "pb-acc-towel-bar",
+    "slug": "pb-acc-towel-bar",
     "brandId": "plumber",
-    "brandName": "Plumber",
-    "subcategoryId": "plumber-pipes-and-fittings",
-    "subcategoryName": "Pipes & Fittings",
-    "name": "Plumber Plumbing Elbows, Tees & Reducers Set",
-    "description": "Complete assortment of Plumber CPVC and uPVC elbows, tees, sockets, and brass-threaded adapters.",
-    "image": "/images/products/plumber-cpvc-range.webp",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-bathroom-accessories",
+    "subcategoryName": "Bathroom Accessories",
+    "name": "Plumber Bathware Towel Bar (Era / Edge, Chrome)",
+    "description": "Heavy-duty wall-mounted chrome towel rail bar from Plumber Bathware’s coordinated Edge & Era series.",
+    "image": "/images/hd-catalog/pb-towel-rail-era.jpg",
     "additionalImages": [],
-    "material": "CPVC / uPVC",
+    "material": "Solid Brass Chrome, Glass & Ceramic",
     "features": [
-      "Precision socket fit",
-      "Leak-free solvent bonding"
+      "Edge, Esquire & Era collections",
+      "Concealed corrosion-free fasteners",
+      "Rust-proof chrome plating"
     ],
     "specifications": {
-      "Range": "Plumber Fittings"
+      "Brand": "Plumber Bathware",
+      "Category": "Bathroom Accessories"
     },
     "availableSizes": [
-      "1/2 in to 2 in"
+      "Standard concealed wall mount"
     ],
     "availableVariants": [
-      "CPVC",
-      "uPVC"
+      "Edge Chrome",
+      "Esquire / Era Series"
     ],
     "applications": [
-      "Residential plumbing lines"
+      "Hotel-grade & home bathroom walls"
     ],
-    "imageSource": "existing-site",
-    "verificationStatus": "requires-confirmation",
-    "source": null,
-    "sourceLabel": null,
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-acc-robe-hook-holder",
+    "slug": "pb-acc-robe-hook-holder",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-bathroom-accessories",
+    "subcategoryName": "Bathroom Accessories",
+    "name": "Plumber Bathware Twin Robe Hook & Wall Holder (Edge)",
+    "description": "Compact dual-peg mirror chrome bathroom robe hook with concealed wall mounting plate.",
+    "image": "/images/hd-catalog/pb-robe-hook-edge.jpg",
+    "additionalImages": [],
+    "material": "Solid Brass Chrome, Glass & Ceramic",
+    "features": [
+      "Edge, Esquire & Era collections",
+      "Concealed corrosion-free fasteners",
+      "Rust-proof chrome plating"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Bathroom Accessories"
+    },
+    "availableSizes": [
+      "Standard concealed wall mount"
+    ],
+    "availableVariants": [
+      "Edge Chrome",
+      "Esquire / Era Series"
+    ],
+    "applications": [
+      "Hotel-grade & home bathroom walls"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-acc-soap-dispenser",
+    "slug": "pb-acc-soap-dispenser",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-bathroom-accessories",
+    "subcategoryName": "Bathroom Accessories",
+    "name": "Plumber Bathware Liquid Soap Dispenser (Wall-Mounted)",
+    "description": "Frosted glass bottle liquid soap dispenser mounted in a heavy chrome wall ring.",
+    "image": "/images/hd-catalog/pb-soap-dispenser-edge.jpg",
+    "additionalImages": [],
+    "material": "Solid Brass Chrome, Glass & Ceramic",
+    "features": [
+      "Edge, Esquire & Era collections",
+      "Concealed corrosion-free fasteners",
+      "Rust-proof chrome plating"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Bathroom Accessories"
+    },
+    "availableSizes": [
+      "Standard concealed wall mount"
+    ],
+    "availableVariants": [
+      "Edge Chrome",
+      "Esquire / Era Series"
+    ],
+    "applications": [
+      "Hotel-grade & home bathroom walls"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-acc-soap-dish",
+    "slug": "pb-acc-soap-dish",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-bathroom-accessories",
+    "subcategoryName": "Bathroom Accessories",
+    "name": "Plumber Bathware Ceramic & Chrome Soap Dish (Edge)",
+    "description": "Removable white ceramic soap tray nestled in a solid chrome-plated wall bracket.",
+    "image": "/images/hd-catalog/pb-soap-dish-edge.jpg",
+    "additionalImages": [],
+    "material": "Solid Brass Chrome, Glass & Ceramic",
+    "features": [
+      "Edge, Esquire & Era collections",
+      "Concealed corrosion-free fasteners",
+      "Rust-proof chrome plating"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Bathroom Accessories"
+    },
+    "availableSizes": [
+      "Standard concealed wall mount"
+    ],
+    "availableVariants": [
+      "Edge Chrome",
+      "Esquire / Era Series"
+    ],
+    "applications": [
+      "Hotel-grade & home bathroom walls"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-acc-tumbler-holder",
+    "slug": "pb-acc-tumbler-holder",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-bathroom-accessories",
+    "subcategoryName": "Bathroom Accessories",
+    "name": "Plumber Bathware Tumbler Holder (Esquire)",
+    "description": "Square-bracket Esquire collection wall-mounted bathroom tumbler cup holder for brushes and paste.",
+    "image": "/images/hd-catalog/pb-tumbler-esquire.jpg",
+    "additionalImages": [],
+    "material": "Solid Brass Chrome, Glass & Ceramic",
+    "features": [
+      "Edge, Esquire & Era collections",
+      "Concealed corrosion-free fasteners",
+      "Rust-proof chrome plating"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Bathroom Accessories"
+    },
+    "availableSizes": [
+      "Standard concealed wall mount"
+    ],
+    "availableVariants": [
+      "Edge Chrome",
+      "Esquire / Era Series"
+    ],
+    "applications": [
+      "Hotel-grade & home bathroom walls"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
+    "isExisting": false
+  },
+  {
+    "id": "pb-acc-flush-plate",
+    "slug": "pb-acc-flush-plate",
+    "brandId": "plumber",
+    "brandName": "Plumber Bathware",
+    "subcategoryId": "plumber-bathroom-accessories",
+    "subcategoryName": "Bathroom Accessories",
+    "name": "Plumber Bathware Concealed Flush Valve Plate (Dual Flush)",
+    "description": "Sleek chrome rectangular dual-flush actuator plate designed for Plumber concealed cistern frames.",
+    "image": "/images/hd-catalog/pb-flush-plate.jpg",
+    "additionalImages": [],
+    "material": "Solid Brass Chrome, Glass & Ceramic",
+    "features": [
+      "Edge, Esquire & Era collections",
+      "Concealed corrosion-free fasteners",
+      "Rust-proof chrome plating"
+    ],
+    "specifications": {
+      "Brand": "Plumber Bathware",
+      "Category": "Bathroom Accessories"
+    },
+    "availableSizes": [
+      "Standard concealed wall mount"
+    ],
+    "availableVariants": [
+      "Edge Chrome",
+      "Esquire / Era Series"
+    ],
+    "applications": [
+      "Hotel-grade & home bathroom walls"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.plumberbathware.com/",
+    "sourceLabel": "Plumber Bathware",
     "isExisting": false
   },
   {
@@ -7579,11 +10434,11 @@
     "id": "rn-faucet-crystal-basin",
     "slug": "rn-faucet-crystal-basin",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-faucets-and-taps",
     "subcategoryName": "Faucets & Taps",
-    "name": "R & N Crystal Single-Lever Basin Mixer",
-    "description": "Sleek single-lever chrome basin mixer from R & N’s Crystal collection with ceramic cartridge.",
+    "name": "R/N Crystal Single-Lever Basin Mixer",
+    "description": "Sleek single-lever chrome basin mixer from R/N’s Crystal collection with ceramic cartridge.",
     "image": "/images/catalog/rn-crystal-mixer-0991.png",
     "additionalImages": [],
     "material": "Brass / Chrome & Specialty Finishes",
@@ -7592,7 +10447,7 @@
       "Water-saving aerator"
     ],
     "specifications": {
-      "Brand": "RN Valves & Faucets"
+      "Brand": "R/N Valves & Faucets"
     },
     "availableSizes": [
       "15 mm (1/2\" BSP)"
@@ -7615,11 +10470,11 @@
     "id": "rn-faucet-aqua-pillar",
     "slug": "rn-faucet-aqua-pillar",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-faucets-and-taps",
     "subcategoryName": "Faucets & Taps",
-    "name": "R & N Aqua Pillar Cock Faucet",
-    "description": "Modern architectural deck-mounted pillar cock finished in signature R & N styling.",
+    "name": "R/N Aqua Pillar Cock Faucet",
+    "description": "Modern architectural deck-mounted pillar cock finished in signature R/N styling.",
     "image": "/images/catalog/rn-aqua-mixer-0651.png",
     "additionalImages": [],
     "material": "Brass / Chrome & Specialty Finishes",
@@ -7628,7 +10483,7 @@
       "Water-saving aerator"
     ],
     "specifications": {
-      "Brand": "RN Valves & Faucets"
+      "Brand": "R/N Valves & Faucets"
     },
     "availableSizes": [
       "15 mm (1/2\" BSP)"
@@ -7651,11 +10506,11 @@
     "id": "rn-faucet-royal-sink",
     "slug": "rn-faucet-royal-sink",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-faucets-and-taps",
     "subcategoryName": "Faucets & Taps",
-    "name": "R & N Royal Kitchen Sink Mixer",
-    "description": "High-arc swivel kitchen sink mixer from R & N’s Royal Series for smooth hot/cold blending.",
+    "name": "R/N Royal Kitchen Sink Mixer",
+    "description": "High-arc swivel kitchen sink mixer from R/N’s Royal Series for smooth hot/cold blending.",
     "image": "/images/catalog/rn-royal-0861.png",
     "additionalImages": [],
     "material": "Brass / Chrome & Specialty Finishes",
@@ -7664,7 +10519,7 @@
       "Water-saving aerator"
     ],
     "specifications": {
-      "Brand": "RN Valves & Faucets"
+      "Brand": "R/N Valves & Faucets"
     },
     "availableSizes": [
       "15 mm (1/2\" BSP)"
@@ -7687,10 +10542,10 @@
     "id": "rn-faucet-sensor-0771",
     "slug": "rn-faucet-sensor-0771",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-faucets-and-taps",
     "subcategoryName": "Faucets & Taps",
-    "name": "R & N Touchless Sensor Faucet",
+    "name": "R/N Touchless Sensor Faucet",
     "description": "Infrared automatic sensor basin tap designed for commercial restrooms and hygienic wash areas.",
     "image": "/images/catalog/rn-sensor-faucet-0771.png",
     "additionalImages": [],
@@ -7700,7 +10555,7 @@
       "Water-saving aerator"
     ],
     "specifications": {
-      "Brand": "RN Valves & Faucets"
+      "Brand": "R/N Valves & Faucets"
     },
     "availableSizes": [
       "15 mm (1/2\" BSP)"
@@ -7723,10 +10578,10 @@
     "id": "rn-valve-brass-1710",
     "slug": "rn-valve-brass-1710",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-valves",
     "subcategoryName": "Valves",
-    "name": "R & N Forged Brass Ball Valve (1710)",
+    "name": "R/N Forged Brass Ball Valve (1710)",
     "description": "Forged brass quarter-turn ball valve in brass finish for high-pressure plumbing and utility lines.",
     "image": "/images/catalog/rn-brass-valve-1710.png",
     "additionalImages": [],
@@ -7736,7 +10591,7 @@
       "Leak-tested body"
     ],
     "specifications": {
-      "Brand": "RN Valves"
+      "Brand": "R/N Valves & Faucets"
     },
     "availableSizes": [
       "15 mm to 50 mm (confirm stock)"
@@ -7758,10 +10613,10 @@
     "id": "rn-valve-y-strainer-2300",
     "slug": "rn-valve-y-strainer-2300",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-valves",
     "subcategoryName": "Valves",
-    "name": "R & N Forged Brass Y-Strainer (2300Y)",
+    "name": "R/N Forged Brass Y-Strainer (2300Y)",
     "description": "Forged brass Y-type pipeline strainer with SS 304 filter screen upstream of valves and pumps.",
     "image": "/images/catalog/rn-brass-valve-2300.png",
     "additionalImages": [],
@@ -7771,7 +10626,7 @@
       "Leak-tested body"
     ],
     "specifications": {
-      "Brand": "RN Valves"
+      "Brand": "R/N Valves & Faucets"
     },
     "availableSizes": [
       "15 mm to 50 mm (confirm stock)"
@@ -7793,10 +10648,10 @@
     "id": "rn-valve-brass-2700",
     "slug": "rn-valve-brass-2700",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-valves",
     "subcategoryName": "Valves",
-    "name": "R & N Forged Brass Foot Valve (2700)",
+    "name": "R/N Forged Brass Foot Valve (2700)",
     "description": "Forged brass pump suction foot valve fitted with SS 304 filter screen to keep lines primed.",
     "image": "/images/catalog/rn-brass-valve-2700.png",
     "additionalImages": [],
@@ -7806,7 +10661,7 @@
       "Leak-tested body"
     ],
     "specifications": {
-      "Brand": "RN Valves"
+      "Brand": "R/N Valves & Faucets"
     },
     "availableSizes": [
       "15 mm to 50 mm (confirm stock)"
@@ -7828,10 +10683,10 @@
     "id": "rn-valve-upvc-3750",
     "slug": "rn-valve-upvc-3750",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-valves",
     "subcategoryName": "Valves",
-    "name": "R & N uPVC Hexagonal Ball Valve (3750)",
+    "name": "R/N uPVC Hexagonal Ball Valve (3750)",
     "description": "Corrosion-proof uPVC hexagonal heavy-socket ball valve for cold-water distribution and irrigation.",
     "image": "/images/catalog/rn-upvc-valve.png",
     "additionalImages": [],
@@ -7841,7 +10696,7 @@
       "Leak-tested body"
     ],
     "specifications": {
-      "Brand": "RN Valves"
+      "Brand": "R/N Valves & Faucets"
     },
     "availableSizes": [
       "15 mm to 50 mm (confirm stock)"
@@ -7863,10 +10718,10 @@
     "id": "rn-shower-crystal-diverter",
     "slug": "rn-shower-crystal-diverter",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-showers-and-diverters",
     "subcategoryName": "Showers & Diverters",
-    "name": "R & N Single-Lever Concealed Diverter",
+    "name": "R/N Single-Lever Concealed Diverter",
     "description": "Hi-flow concealed shower diverter blending hot/cold water between spout and overhead shower.",
     "image": "/images/catalog/toy-cat-diverter.jpg",
     "additionalImages": [],
@@ -7876,7 +10731,7 @@
       "Anti-clog shower nozzles"
     ],
     "specifications": {
-      "Brand": "RN Valves & Faucets"
+      "Brand": "R/N Valves & Faucets"
     },
     "availableSizes": [
       "Standard concealed/exposed fittings"
@@ -7898,10 +10753,10 @@
     "id": "rn-shower-royal-set",
     "slug": "rn-shower-royal-set",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-showers-and-diverters",
     "subcategoryName": "Showers & Diverters",
-    "name": "R & N Exposed Rain Shower & Mixer Set",
+    "name": "R/N Exposed Rain Shower & Mixer Set",
     "description": "Complete exposed shower column with mixer valve, overhead rain head, and hand shower.",
     "image": "/images/catalog/rn-royal-0441.png",
     "additionalImages": [],
@@ -7911,7 +10766,7 @@
       "Anti-clog shower nozzles"
     ],
     "specifications": {
-      "Brand": "RN Valves & Faucets"
+      "Brand": "R/N Valves & Faucets"
     },
     "availableSizes": [
       "Standard concealed/exposed fittings"
@@ -7933,10 +10788,10 @@
     "id": "rn-shower-aqua-0541",
     "slug": "rn-shower-aqua-0541",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-showers-and-diverters",
     "subcategoryName": "Showers & Diverters",
-    "name": "R & N Aqua Overhead Shower & Diverter Set",
+    "name": "R/N Aqua Overhead Shower & Diverter Set",
     "description": "Contemporary shower set featuring overhead spray and smooth wall diverter control.",
     "image": "/images/catalog/rn-aqua-mixer-0541.png",
     "additionalImages": [],
@@ -7946,7 +10801,7 @@
       "Anti-clog shower nozzles"
     ],
     "specifications": {
-      "Brand": "RN Valves & Faucets"
+      "Brand": "R/N Valves & Faucets"
     },
     "availableSizes": [
       "Standard concealed/exposed fittings"
@@ -7968,10 +10823,10 @@
     "id": "rn-sanitary-cistern",
     "slug": "rn-sanitary-cistern",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-sanitary-items",
     "subcategoryName": "Sanitary Items",
-    "name": "R & N Dual-Flush Flushing Cistern",
+    "name": "R/N Dual-Flush Flushing Cistern",
     "description": "Durable polymer toilet flushing cistern engineered for silent fill and water-saving dual flush.",
     "image": "/images/products/ashirvad-flushing-solutions.webp",
     "additionalImages": [],
@@ -7981,7 +10836,7 @@
       "Water-saving hygiene utility"
     ],
     "specifications": {
-      "Brand": "RN Valves",
+      "Brand": "R/N Valves & Faucets",
       "Verification Note": "Confirm exact sanitary item stock with store"
     },
     "availableSizes": [
@@ -8004,10 +10859,10 @@
     "id": "rn-sanitary-health-faucet",
     "slug": "rn-sanitary-health-faucet",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-sanitary-items",
     "subcategoryName": "Sanitary Items",
-    "name": "R & N Hygiene Health Faucet Set",
+    "name": "R/N Hygiene Health Faucet Set",
     "description": "Ergonomic toilet health faucet with flexible hose and matching wall bracket.",
     "image": "/images/products/toyo-health-faucet.jpg",
     "additionalImages": [],
@@ -8017,7 +10872,7 @@
       "Water-saving hygiene utility"
     ],
     "specifications": {
-      "Brand": "RN Valves",
+      "Brand": "R/N Valves & Faucets",
       "Verification Note": "Confirm exact sanitary item stock with store"
     },
     "availableSizes": [
@@ -8040,10 +10895,10 @@
     "id": "rn-sanitary-seat-cover",
     "slug": "rn-sanitary-seat-cover",
     "brandId": "rn",
-    "brandName": "R & N",
+    "brandName": "R/N",
     "subcategoryId": "rn-sanitary-items",
     "subcategoryName": "Sanitary Items",
-    "name": "R & N Soft-Close Ceramic WC Seat Cover",
+    "name": "R/N Soft-Close Ceramic WC Seat Cover",
     "description": "Heavy-duty PP soft-close toilet seat cover compatible with standard EWC pans.",
     "image": "/images/products/agl-echo-one-piece-wc.webp",
     "additionalImages": [],
@@ -8053,7 +10908,7 @@
       "Water-saving hygiene utility"
     ],
     "specifications": {
-      "Brand": "RN Valves",
+      "Brand": "R/N Valves & Faucets",
       "Verification Note": "Confirm exact sanitary item stock with store"
     },
     "availableSizes": [

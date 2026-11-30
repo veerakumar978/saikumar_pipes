@@ -35,6 +35,9 @@ const SEARCH_EQUIVALENTS = {
   toyo: ['toy'],
   sonto: ['sonata'],
   anchorage: ['anchor'],
+  watertech: ['watertec'],
+  rn: ['r', 'rn'],
+  bathware: ['bathware', 'sanitary', 'sanitaryware'],
 };
 
 export function normalizeSearch(value) {

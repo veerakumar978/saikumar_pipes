@@ -6,22 +6,22 @@
     "logo": "/images/brands/ashirvad.png",
     "categoryTag": "Pipes, Fittings & Water Storage",
     "description": "Complete plumbing piping systems across PVC, UPVC, CPVC, borewell casing pipes, rainwater management, and multi-layer insulated water storage tanks.",
-    "productCount": 24,
+    "productCount": 39,
     "subcategories": [
       {
         "id": "ashirvad-pvc-pipes",
         "name": "PVC Pipes",
-        "count": 4
+        "count": 9
       },
       {
         "id": "ashirvad-upvc-pipes",
         "name": "UPVC Pipes",
-        "count": 4
+        "count": 9
       },
       {
         "id": "ashirvad-cpvc-pipes",
         "name": "CPVC Pipes",
-        "count": 4
+        "count": 9
       },
       {
         "id": "ashirvad-casing-pipes",
@@ -80,7 +80,7 @@
     "id": "zoloto",
     "name": "ZOLOTO",
     "slug": "zoloto",
-    "logo": null,
+    "logo": "/images/brands/zoloto.jpg",
     "categoryTag": "Industrial & Plumbing Ball Valves",
     "description": "Trusted engineering valves for water, utility, and plumbing pipelines including forged brass and bronze full-bore ball valves.",
     "productCount": 4,
@@ -287,14 +287,19 @@
     "name": "LEO",
     "slug": "leo",
     "logo": "/images/brands/leo.png",
-    "categoryTag": "Plastic Taps & Water Pumps",
-    "description": "Rust-free polymer/PTMT taps and fittings alongside borehole submersible and domestic booster water pumps.",
-    "productCount": 7,
+    "categoryTag": "Plastic Taps, PTMT Fittings & Water Pumps",
+    "description": "Rust-free ivory & white PTMT/polymer taps, float valves, pipe clamps, drain traps, and borehole submersible/booster water pumps.",
+    "productCount": 15,
     "subcategories": [
       {
         "id": "leo-plastic-taps",
         "name": "Plastic Taps",
-        "count": 4
+        "count": 7
+      },
+      {
+        "id": "leo-polymer-bathware-and-accessories",
+        "name": "Polymer Bathware & Accessories",
+        "count": 5
       },
       {
         "id": "leo-water-pumps",
@@ -308,14 +313,29 @@
     "name": "Watertec",
     "slug": "watertec",
     "logo": "/images/brands/watertec.svg",
-    "categoryTag": "Engineering Polymer Plastic Taps",
-    "description": "Hard-water-resistant engineering polymer bib cocks, long-body taps, 2-way taps, and deck-mounted pillar cocks.",
-    "productCount": 4,
+    "categoryTag": "Polymer Bathware, CP Brass, Sanitaryware & Pipes",
+    "description": "Virgin polymer bathware, chrome-plated brass fittings, sanitaryware & cisterns, and CPVC/uPVC/SWR plumbing pipe systems.",
+    "productCount": 32,
     "subcategories": [
       {
-        "id": "watertec-plastic-taps",
-        "name": "Plastic Taps",
-        "count": 4
+        "id": "watertec-polymer-bathware",
+        "name": "Polymer Bathware",
+        "count": 15
+      },
+      {
+        "id": "watertec-cp-brass-fittings",
+        "name": "CP Brass Fittings",
+        "count": 7
+      },
+      {
+        "id": "watertec-sanitaryware-and-cisterns",
+        "name": "Sanitaryware & Cisterns",
+        "count": 7
+      },
+      {
+        "id": "watertec-pipes-and-plumbing-fittings",
+        "name": "Pipes & Plumbing Fittings",
+        "count": 3
       }
     ]
   },
@@ -337,22 +357,32 @@
   },
   {
     "id": "plumber",
-    "name": "Plumber",
+    "name": "Plumber Bathware",
     "slug": "plumber",
-    "logo": null,
-    "categoryTag": "Sanitary Items & Piping Systems",
-    "description": "Ceramic sanitaryware, wash basins, bath accessories, and CPVC/uPVC residential piping systems.",
-    "productCount": 7,
+    "logo": "/images/brands/plumber.png",
+    "categoryTag": "Sanitaryware, Faucets, Showers & Bath Accessories",
+    "description": "Finest bathroom fittings and vitreous ceramic sanitaryware — faucets & mixers, wall-hung/one-piece closets, rain showers, and bath accessories.",
+    "productCount": 32,
     "subcategories": [
       {
-        "id": "plumber-sanitary-items",
-        "name": "Sanitary Items",
-        "count": 4
+        "id": "plumber-faucets-and-mixers",
+        "name": "Faucets & Mixers",
+        "count": 9
       },
       {
-        "id": "plumber-pipes-and-fittings",
-        "name": "Pipes & Fittings",
-        "count": 3
+        "id": "plumber-sanitaryware",
+        "name": "Sanitaryware",
+        "count": 11
+      },
+      {
+        "id": "plumber-showers",
+        "name": "Showers",
+        "count": 6
+      },
+      {
+        "id": "plumber-bathroom-accessories",
+        "name": "Bathroom Accessories",
+        "count": 6
       }
     ]
   },
@@ -391,7 +421,7 @@
     "id": "toy",
     "name": "Toy",
     "slug": "toy",
-    "logo": null,
+    "logo": "/images/brands/toy.jpg",
     "categoryTag": "Showers, Health Faucets & Bath Hardware",
     "description": "Complete bath solutions covering showers, health faucets, towel racks, floor drain jalis, CP flanges, brass spindles, waste couplings, and CP fittings.",
     "productCount": 32,
@@ -440,9 +470,9 @@
   },
   {
     "id": "rn",
-    "name": "R & N",
+    "name": "R/N",
     "slug": "rn",
-    "logo": null,
+    "logo": "/images/brands/rn.jpg",
     "categoryTag": "Faucets, Valves, Showers & Sanitary",
     "description": "Chrome-plated faucets, brass & uPVC valves, shower diverters, and sanitary hygiene accessories.",
     "productCount": 14,
@@ -514,7 +544,7 @@
     "id": "goldmedal",
     "name": "Goldmedal",
     "slug": "goldmedal",
-    "logo": null,
+    "logo": "/images/brands/goldmedal.png",
     "categoryTag": "Electrical Wires, Switches & Accessories",
     "description": "Flame-retardant house wiring cables, modular switches, cover plates, sockets, MCBs, lighting, and home electrical appliances.",
     "productCount": 19,

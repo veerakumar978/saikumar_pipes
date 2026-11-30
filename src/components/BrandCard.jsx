@@ -21,7 +21,7 @@ export default function BrandCard({ brand, onSelect }) {
               loading="lazy"
               decoding="async"
               onError={() => setLogoFailed(true)}
-              className="max-h-10 sm:max-h-12 max-w-[130px] w-auto object-contain select-none transition-transform duration-200 group-hover:scale-105"
+              className="max-h-11 sm:max-h-14 max-w-[136px] w-auto object-contain rounded-md select-none transition-transform duration-200 group-hover:scale-105"
             />
           ) : (
             <span className="font-display text-base sm:text-lg font-extrabold tracking-wide text-[#123B68] text-center leading-tight">
