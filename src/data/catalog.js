@@ -37,7 +37,15 @@ const SEARCH_EQUIVALENTS = {
   anchorage: ['anchor'],
   watertech: ['watertec'],
   rn: ['r', 'rn'],
+  lk: ['l', 'lk', 'supremo'],
+  supremo: ['l', 'lk', 'supremo'],
   bathware: ['bathware', 'sanitary', 'sanitaryware'],
+  cable: ['cable', 'cables', 'wire', 'wires'],
+  cables: ['cable', 'cables', 'wire', 'wires'],
+  nextgen: ['next', 'nextgen'],
+  safeplus: ['safe', 'safeplus'],
+  greencore: ['green', 'greencore'],
+  safetech: ['safe', 'safetech'],
 };
 
 export function normalizeSearch(value) {

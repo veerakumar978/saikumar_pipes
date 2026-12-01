@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 
-function ProductImage({ src, alt, brandName }) {
+function ProductImage({ src, alt, brandName, darkStage }) {
   const [failed, setFailed] = useState(false);
 
   if (failed) {
@@ -21,12 +21,16 @@ function ProductImage({ src, alt, brandName }) {
       loading="lazy"
       decoding="async"
       onError={() => setFailed(true)}
-      className="h-full w-full object-contain transition-transform duration-300 ease-out group-hover:scale-105"
+      className={`h-full w-full transition-transform duration-300 ease-out group-hover:scale-105 ${
+        darkStage ? 'object-cover' : 'object-contain'
+      }`}
     />
   );
 }
 
 export default function ProductCard({ product, onOpenProduct }) {
+  const darkStage = product.brandId === 'ultravolt';
+
   return (
     <article
       id={`product-${product.id}`}
@@ -37,12 +41,15 @@ export default function ProductCard({ product, onOpenProduct }) {
         type="button"
         onClick={() => onOpenProduct(product.id)}
         aria-label={`View details for ${product.name}`}
-        className="relative aspect-[4/3] w-full overflow-hidden bg-[#F7FBFF] border-b border-[#E5EDF5] p-3 sm:p-5 flex items-center justify-center cursor-pointer focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#2785CE]"
+        className={`relative aspect-[4/3] w-full overflow-hidden border-b border-[#E5EDF5] flex items-center justify-center cursor-pointer focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#2785CE] ${
+          darkStage ? 'bg-[#051811] p-0' : 'bg-[#F7FBFF] p-3 sm:p-5'
+        }`}
       >
         <ProductImage
           src={product.image}
           alt={product.name}
           brandName={product.brandName}
+          darkStage={darkStage}
         />
       </button>
 

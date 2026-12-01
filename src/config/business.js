@@ -60,7 +60,7 @@ export function scrollToSection(href) {
   const target = document.querySelector(href);
   if (!target) return;
 
-  const headerOffset = 84;
+  const headerOffset = 108;
   const rect = target.getBoundingClientRect();
   const desiredTop = Math.max(0, window.scrollY + rect.top - headerOffset);
   const maxScroll = Math.max(

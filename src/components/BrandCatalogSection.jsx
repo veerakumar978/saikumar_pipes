@@ -230,7 +230,13 @@ export default function BrandCatalogSection({
             {/* Dedicated Brand Header Card */}
             <div className="mt-5 rounded-2xl border border-[#DCE5EF] bg-white p-5 sm:p-7 shadow-[0_14px_34px_-22px_rgba(18,59,104,0.16)]">
               <div className="flex flex-col sm:flex-row sm:items-center gap-5">
-                <div className="flex h-20 w-36 shrink-0 items-center justify-center rounded-xl border border-[#E5EDF5] bg-[#F8FBFF] p-3">
+                <div
+                  className={`flex h-20 w-36 shrink-0 items-center justify-center rounded-xl border p-3 ${
+                    activeBrand.darkLogoStage
+                      ? 'border-[#154237] bg-[#0C2620]'
+                      : 'border-[#E5EDF5] bg-[#F8FBFF]'
+                  }`}
+                >
                   {activeBrand.logo && !brandLogoFailed ? (
                     <img
                       src={activeBrand.logo}
@@ -239,7 +245,13 @@ export default function BrandCatalogSection({
                       className="max-h-12 max-w-[118px] w-auto object-contain"
                     />
                   ) : (
-                    <span className="font-display text-lg font-extrabold text-[#123B68] text-center">
+                    <span
+                      className={
+                        activeBrand.plainNameOnly
+                          ? 'text-lg font-normal text-black text-center'
+                          : 'font-display text-lg font-extrabold text-[#123B68] text-center'
+                      }
+                    >
                       {activeBrand.name}
                     </span>
                   )}

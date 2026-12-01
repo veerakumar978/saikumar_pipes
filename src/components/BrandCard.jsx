@@ -13,7 +13,13 @@ export default function BrandCard({ brand, onSelect }) {
     >
       <div>
         {/* Brand Logo / Emblem Stage */}
-        <div className="flex h-16 sm:h-20 w-full items-center justify-center rounded-xl border border-[#E5EDF5] bg-[#F8FBFF] px-3 py-2">
+        <div
+          className={`flex h-16 sm:h-20 w-full items-center justify-center rounded-xl border px-3 py-2 ${
+            brand.darkLogoStage
+              ? 'border-[#154237] bg-[#0C2620]'
+              : 'border-[#E5EDF5] bg-[#F8FBFF]'
+          }`}
+        >
           {showLogo ? (
             <img
               src={brand.logo}
@@ -24,7 +30,13 @@ export default function BrandCard({ brand, onSelect }) {
               className="max-h-11 sm:max-h-14 max-w-[136px] w-auto object-contain rounded-md select-none transition-transform duration-200 group-hover:scale-105"
             />
           ) : (
-            <span className="font-display text-base sm:text-lg font-extrabold tracking-wide text-[#123B68] text-center leading-tight">
+            <span
+              className={
+                brand.plainNameOnly
+                  ? 'text-base sm:text-lg font-normal text-black text-center leading-tight'
+                  : 'font-display text-base sm:text-lg font-extrabold tracking-wide text-[#123B68] text-center leading-tight'
+              }
+            >
               {brand.name}
             </span>
           )}

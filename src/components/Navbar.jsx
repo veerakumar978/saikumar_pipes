@@ -85,7 +85,7 @@ export default function Navbar({ onResetToAllBrands }) {
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-[76px] sm:h-[82px] lg:h-[88px] items-center justify-between gap-4">
+        <div className="flex h-[88px] sm:h-[100px] lg:h-[112px] items-center justify-between gap-4">
           {/* Enlarged Brand Logo */}
           <a
             href="#home"
@@ -96,7 +96,7 @@ export default function Navbar({ onResetToAllBrands }) {
             <img
               src="/logo.png"
               alt="SAIKUMAR Valves & Cocks"
-              className="h-12 min-[360px]:h-[52px] sm:h-14 lg:h-[64px] w-auto max-w-[225px] min-[360px]:max-w-[250px] sm:max-w-[295px] lg:max-w-[335px] object-contain select-none"
+              className="h-[64px] min-[360px]:h-[72px] sm:h-[82px] lg:h-[94px] w-auto max-w-[265px] min-[360px]:max-w-[300px] sm:max-w-[365px] lg:max-w-[435px] object-contain select-none"
             />
           </a>
 

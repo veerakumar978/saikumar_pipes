@@ -176,7 +176,13 @@ export default function ProductDetailModal({
         <div className="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-12 items-start">
           {/* Large Product Image */}
           <div className="lg:col-span-6 space-y-2.5">
-            <div className="relative rounded-2xl sm:rounded-3xl border border-[#DCE5EF] bg-white p-6 sm:p-10 shadow-[0_18px_44px_-24px_rgba(18,59,104,0.16)] flex items-center justify-center min-h-[280px] sm:min-h-[400px]">
+            <div
+              className={`relative rounded-2xl sm:rounded-3xl border border-[#DCE5EF] shadow-[0_18px_44px_-24px_rgba(18,59,104,0.16)] flex items-center justify-center min-h-[280px] sm:min-h-[400px] overflow-hidden ${
+                product.brandId === 'ultravolt'
+                  ? 'bg-[#051811] p-2 sm:p-4'
+                  : 'bg-white p-6 sm:p-10'
+              }`}
+            >
               <DetailImage
                 src={product.image}
                 alt={product.name}

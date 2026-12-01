@@ -3745,10 +3745,10 @@
     "id": "lk-long-bend-cp",
     "slug": "lk-long-bend-cp",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-pipe-long-bends",
     "subcategoryName": "Pipe Long Bends",
-    "name": "L&K CP Brass Pipe Long Bend (90°)",
+    "name": "L/K CP Brass Pipe Long Bend (90°)",
     "description": "Chrome-plated solid brass 90-degree long bend for extended wall clearance on plumbing outlets.",
     "image": "/images/catalog/toy-cat-spout.jpg",
     "additionalImages": [],
@@ -3782,10 +3782,10 @@
     "id": "lk-long-bend-heavy",
     "slug": "lk-long-bend-heavy",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-pipe-long-bends",
     "subcategoryName": "Pipe Long Bends",
-    "name": "L&K Heavy-Duty Brass Long Bend with Flange",
+    "name": "L/K Heavy-Duty Brass Long Bend with Flange",
     "description": "Heavy-gauge brass long bend supplied with a matching chrome wall flange.",
     "image": "/images/catalog/toy-cat-spout.jpg",
     "additionalImages": [],
@@ -3819,10 +3819,10 @@
     "id": "lk-long-bend-male-female",
     "slug": "lk-long-bend-male-female",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-pipe-long-bends",
     "subcategoryName": "Pipe Long Bends",
-    "name": "L&K Threaded Male-Female Brass Long Bend",
+    "name": "L/K Threaded Male-Female Brass Long Bend",
     "description": "Precision BSP threaded brass long bend for shower arms, geyser lines, and utility connections.",
     "image": "/images/catalog/toy-cat-spout.jpg",
     "additionalImages": [],
@@ -3856,10 +3856,10 @@
     "id": "lk-short-bend-cp",
     "slug": "lk-short-bend-cp",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-pipe-short-bends",
     "subcategoryName": "Pipe Short Bends",
-    "name": "L&K CP Brass Pipe Short Bend (90°)",
+    "name": "L/K CP Brass Pipe Short Bend (90°)",
     "description": "Compact chrome-plated brass 90-degree short bend for close-wall plumbing runs.",
     "image": "/images/catalog/toy-cat-shower-arms.jpg",
     "additionalImages": [],
@@ -3893,10 +3893,10 @@
     "id": "lk-short-bend-heavy",
     "slug": "lk-short-bend-heavy",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-pipe-short-bends",
     "subcategoryName": "Pipe Short Bends",
-    "name": "L&K Heavy Pattern Brass Short Bend",
+    "name": "L/K Heavy Pattern Brass Short Bend",
     "description": "Thick-walled brass short bend resisting high water pressure and thread stripping.",
     "image": "/images/catalog/toy-cat-shower-arms.jpg",
     "additionalImages": [],
@@ -3930,10 +3930,10 @@
     "id": "lk-short-bend-extension",
     "slug": "lk-short-bend-extension",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-pipe-short-bends",
     "subcategoryName": "Pipe Short Bends",
-    "name": "L&K CP Short Bend Connector with Threads",
+    "name": "L/K CP Short Bend Connector with Threads",
     "description": "Compact brass elbow bend for angle cock, flush tank, and cistern supply routing.",
     "image": "/images/catalog/toy-cat-shower-arms.jpg",
     "additionalImages": [],
@@ -3967,10 +3967,10 @@
     "id": "lk-swan-neck-regular",
     "slug": "lk-swan-neck-regular",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-swan-neck-taps",
     "subcategoryName": "Swan Neck Taps",
-    "name": "L&K CP Brass Swan Neck Tap (Regular)",
+    "name": "L/K CP Brass Swan Neck Tap (Regular)",
     "description": "High-arch chrome-plated brass swan neck faucet with smooth swivel spout for kitchen and basin use.",
     "image": "/images/catalog/toy-51512.png",
     "additionalImages": [],
@@ -4004,10 +4004,10 @@
     "id": "lk-swan-neck-quarter",
     "slug": "lk-swan-neck-quarter",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-swan-neck-taps",
     "subcategoryName": "Swan Neck Taps",
-    "name": "L&K Quarter-Turn Swan Neck Sink Tap",
+    "name": "L/K Quarter-Turn Swan Neck Sink Tap",
     "description": "Ceramic-disc quarter-turn swan neck tap offering splash-free foam-flow aeration.",
     "image": "/images/catalog/toy-51512.png",
     "additionalImages": [],
@@ -4041,10 +4041,10 @@
     "id": "lk-swan-neck-lever",
     "slug": "lk-swan-neck-lever",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-swan-neck-taps",
     "subcategoryName": "Swan Neck Taps",
-    "name": "L&K Single-Lever Swan Neck Pillar Tap",
+    "name": "L/K Single-Lever Swan Neck Pillar Tap",
     "description": "Sleek lever-handle swan neck deck tap providing generous clearance over deep sinks.",
     "image": "/images/catalog/toy-51512.png",
     "additionalImages": [],
@@ -4078,10 +4078,10 @@
     "id": "lk-sink-cock-wall",
     "slug": "lk-sink-cock-wall",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-sink-cocks",
     "subcategoryName": "Sink Cocks",
-    "name": "L&K Wall-Mounted Swinging Sink Cock",
+    "name": "L/K Wall-Mounted Swinging Sink Cock",
     "description": "Chrome-plated brass wall-mounted sink cock with rotatable spout for kitchen washing areas.",
     "image": "/images/catalog/toy-51510.png",
     "additionalImages": [],
@@ -4115,10 +4115,10 @@
     "id": "lk-sink-cock-table",
     "slug": "lk-sink-cock-table",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-sink-cocks",
     "subcategoryName": "Sink Cocks",
-    "name": "L&K Deck-Mounted Brass Sink Cock",
+    "name": "L/K Deck-Mounted Brass Sink Cock",
     "description": "Counter-mounted brass sink cock with foam aerator and ceramic cartridge.",
     "image": "/images/catalog/toy-51510.png",
     "additionalImages": [],
@@ -4152,10 +4152,10 @@
     "id": "lk-sink-cock-long",
     "slug": "lk-sink-cock-long",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-sink-cocks",
     "subcategoryName": "Sink Cocks",
-    "name": "L&K Extended-Reach Kitchen Sink Cock",
+    "name": "L/K Extended-Reach Kitchen Sink Cock",
     "description": "Extended-spout brass sink cock ideal for wide single and double-bowl kitchen sinks.",
     "image": "/images/catalog/toy-51510.png",
     "additionalImages": [],
@@ -4189,10 +4189,10 @@
     "id": "lk-angle-valve-quarter",
     "slug": "lk-angle-valve-quarter",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-angle-valves",
     "subcategoryName": "Angle Valves",
-    "name": "L&K CP Brass Quarter-Turn Angle Valve",
+    "name": "L/K CP Brass Quarter-Turn Angle Valve",
     "description": "Compact brass angle stop cock with ceramic disc cartridge for washbasins, geysers, and flush tanks.",
     "image": "/images/catalog/toy-cat-angle-cock.jpg",
     "additionalImages": [],
@@ -4226,10 +4226,10 @@
     "id": "lk-angle-valve-two-way",
     "slug": "lk-angle-valve-two-way",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-angle-valves",
     "subcategoryName": "Angle Valves",
-    "name": "L&K 2-Way Brass Angle Valve",
+    "name": "L/K 2-Way Brass Angle Valve",
     "description": "Dual-outlet brass angle valve allowing simultaneous health faucet and cistern connection.",
     "image": "/images/catalog/toy-cat-angle-cock.jpg",
     "additionalImages": [],
@@ -4263,10 +4263,10 @@
     "id": "lk-angle-valve-triangular",
     "slug": "lk-angle-valve-triangular",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-angle-valves",
     "subcategoryName": "Angle Valves",
-    "name": "L&K Heavy Designer Handle Angle Cock",
+    "name": "L/K Heavy Designer Handle Angle Cock",
     "description": "Chrome-plated solid brass angle cock with ergonomic grip and wall flange.",
     "image": "/images/catalog/toy-cat-angle-cock.jpg",
     "additionalImages": [],
@@ -4300,10 +4300,10 @@
     "id": "lk-wm-tap-nozzle",
     "slug": "lk-wm-tap-nozzle",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-washing-machine-taps",
     "subcategoryName": "Washing Machine Taps",
-    "name": "L&K Brass Washing Machine Tap with Nozzle",
+    "name": "L/K Brass Washing Machine Tap with Nozzle",
     "description": "Quarter-turn chrome brass washing machine tap featuring a threaded/hose-lock inlet adapter.",
     "image": "/images/catalog/hw-wm-tap-1.jpg",
     "additionalImages": [],
@@ -4337,10 +4337,10 @@
     "id": "lk-wm-tap-two-way",
     "slug": "lk-wm-tap-two-way",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-washing-machine-taps",
     "subcategoryName": "Washing Machine Taps",
-    "name": "L&K 2-Way Brass Washing Machine Bib Cock",
+    "name": "L/K 2-Way Brass Washing Machine Bib Cock",
     "description": "Dual-outlet utility tap feeding both a washing machine hose and regular bucket outlet.",
     "image": "/images/catalog/hw-wm-tap-1.jpg",
     "additionalImages": [],
@@ -4374,10 +4374,10 @@
     "id": "lk-wm-tap-angle",
     "slug": "lk-wm-tap-angle",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-washing-machine-taps",
     "subcategoryName": "Washing Machine Taps",
-    "name": "L&K Compact Angle Washing Machine Valve",
+    "name": "L/K Compact Angle Washing Machine Valve",
     "description": "Space-saving wall-mounted angle valve engineered specifically for front/top-load washer hoses.",
     "image": "/images/catalog/hw-wm-tap-1.jpg",
     "additionalImages": [],
@@ -4411,10 +4411,10 @@
     "id": "lk-pillar-cock-std",
     "slug": "lk-pillar-cock-std",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-pillar-cocks",
     "subcategoryName": "Pillar Cocks",
-    "name": "L&K CP Brass Pillar Cock (Standard)",
+    "name": "L/K CP Brass Pillar Cock (Standard)",
     "description": "Classic deck-mounted brass pillar tap with mirror chrome finish for household washbasins.",
     "image": "/images/catalog/toy-cat-pillar-cock.jpg",
     "additionalImages": [],
@@ -4448,10 +4448,10 @@
     "id": "lk-pillar-cock-tall",
     "slug": "lk-pillar-cock-tall",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-pillar-cocks",
     "subcategoryName": "Pillar Cocks",
-    "name": "L&K Tall-Body Basin Pillar Cock",
+    "name": "L/K Tall-Body Basin Pillar Cock",
     "description": "Extended-height brass pillar cock designed specifically for countertop vessel washbasins.",
     "image": "/images/catalog/toy-cat-pillar-cock.jpg",
     "additionalImages": [],
@@ -4485,10 +4485,10 @@
     "id": "lk-pillar-cock-quarter",
     "slug": "lk-pillar-cock-quarter",
     "brandId": "lk",
-    "brandName": "L&K",
+    "brandName": "L/K",
     "subcategoryId": "lk-pillar-cocks",
     "subcategoryName": "Pillar Cocks",
-    "name": "L&K Quarter-Turn Ceramic Pillar Cock",
+    "name": "L/K Quarter-Turn Ceramic Pillar Cock",
     "description": "Drip-free quarter-turn brass pillar tap equipped with Neoperl-style foam aerator.",
     "image": "/images/catalog/toy-cat-pillar-cock.jpg",
     "additionalImages": [],
@@ -10928,24 +10928,25 @@
     "isExisting": false
   },
   {
-    "id": "lk-supremo-diverter-and-shower-valves-1",
-    "slug": "lk-supremo-diverter-and-shower-valves-1",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-diverter-and-shower-valves",
+    "id": "lk-diverter-and-shower-valves-1",
+    "slug": "lk-diverter-and-shower-valves-1",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-diverter-and-shower-valves",
     "subcategoryName": "Diverter & Shower Valves",
-    "name": "L&K Supremo Single-Lever Hi-Flow Diverter",
+    "name": "L/K Single-Lever Hi-Flow Diverter",
     "description": "Concealed brass single-lever shower diverter with upper plate and lever handle.",
     "image": "/images/catalog/toy-cat-diverter.jpg",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -10959,28 +10960,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-diverter-and-shower-valves-2",
-    "slug": "lk-supremo-diverter-and-shower-valves-2",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-diverter-and-shower-valves",
+    "id": "lk-diverter-and-shower-valves-2",
+    "slug": "lk-diverter-and-shower-valves-2",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-diverter-and-shower-valves",
     "subcategoryName": "Diverter & Shower Valves",
-    "name": "L&K Supremo 3-Inlet Shower Diverter Valve",
+    "name": "L/K 3-Inlet Shower Diverter Valve",
     "description": "Multi-function concealed diverter directing flow between overhead shower, spout, and hand shower.",
     "image": "/images/catalog/toy-cat-diverter.jpg",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -10994,28 +10996,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-diverter-and-shower-valves-3",
-    "slug": "lk-supremo-diverter-and-shower-valves-3",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-diverter-and-shower-valves",
+    "id": "lk-diverter-and-shower-valves-3",
+    "slug": "lk-diverter-and-shower-valves-3",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-diverter-and-shower-valves",
     "subcategoryName": "Diverter & Shower Valves",
-    "name": "L&K Supremo Concealed Stop Cock Valve",
-    "description": "Heavy brass in-wall stop cock valve with chrome flange and Supremo control handle.",
+    "name": "L/K Concealed Stop Cock Valve",
+    "description": "Heavy brass in-wall stop cock valve with chrome flange and control handle.",
     "image": "/images/catalog/toy-cat-diverter.jpg",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11029,28 +11032,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-sink-mixers-1",
-    "slug": "lk-supremo-sink-mixers-1",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-sink-mixers",
+    "id": "lk-sink-mixers-1",
+    "slug": "lk-sink-mixers-1",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-sink-mixers",
     "subcategoryName": "Sink Mixers",
-    "name": "L&K Supremo Swinging Spout Sink Mixer (SP-0397)",
+    "name": "L/K Swinging Spout Sink Mixer (SP-0397)",
     "description": "Deck/wall-mounted chrome brass kitchen sink mixer with 360° swivel spout.",
     "image": "/images/catalog/lnk-scorpio.png",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11064,28 +11068,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-sink-mixers-2",
-    "slug": "lk-supremo-sink-mixers-2",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-sink-mixers",
+    "id": "lk-sink-mixers-2",
+    "slug": "lk-sink-mixers-2",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-sink-mixers",
     "subcategoryName": "Sink Mixers",
-    "name": "L&K Supremo Twin-Handle Kitchen Sink Mixer",
+    "name": "L/K Twin-Handle Kitchen Sink Mixer",
     "description": "Dual-control brass sink mixer blending hot and cold water for household kitchen sinks.",
     "image": "/images/catalog/lnk-scorpio.png",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11099,28 +11104,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-sink-mixers-3",
-    "slug": "lk-supremo-sink-mixers-3",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-sink-mixers",
+    "id": "lk-sink-mixers-3",
+    "slug": "lk-sink-mixers-3",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-sink-mixers",
     "subcategoryName": "Sink Mixers",
-    "name": "L&K Supremo Wall-Mounted Sink Mixer (Swivel)",
-    "description": "Wall-mounted Supremo collection sink mixer crafted in solid cast brass.",
+    "name": "L/K Wall-Mounted Sink Mixer (Swivel)",
+    "description": "Wall-mounted sink mixer crafted in solid cast brass with chrome plating.",
     "image": "/images/catalog/lnk-scorpio.png",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11134,28 +11140,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-wall-mixers-1",
-    "slug": "lk-supremo-wall-mixers-1",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-wall-mixers",
+    "id": "lk-wall-mixers-1",
+    "slug": "lk-wall-mixers-1",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-wall-mixers",
     "subcategoryName": "Wall Mixers",
-    "name": "L&K Supremo Wall Mixer Non-Telephonic (SP-0357)",
+    "name": "L/K Wall Mixer Non-Telephonic (SP-0357)",
     "description": "Two-hole brass wall mixer for bath spout and overhead shower line.",
     "image": "/images/catalog/lnk-supremo.jpg",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11169,28 +11176,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-wall-mixers-2",
-    "slug": "lk-supremo-wall-mixers-2",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-wall-mixers",
+    "id": "lk-wall-mixers-2",
+    "slug": "lk-wall-mixers-2",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-wall-mixers",
     "subcategoryName": "Wall Mixers",
-    "name": "L&K Supremo 3-in-1 Telephonic Wall Mixer (SP-0347)",
+    "name": "L/K 3-in-1 Telephonic Wall Mixer (SP-0347)",
     "description": "Three-in-one wall mixer with overhead L-bend and telephonic hand shower cradle.",
     "image": "/images/catalog/lnk-supremo.jpg",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11204,28 +11212,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-wall-mixers-3",
-    "slug": "lk-supremo-wall-mixers-3",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-wall-mixers",
+    "id": "lk-wall-mixers-3",
+    "slug": "lk-wall-mixers-3",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-wall-mixers",
     "subcategoryName": "Wall Mixers",
-    "name": "L&K Supremo Wall Mixer with L-Bend Pipe (SP-0457)",
-    "description": "Complete Supremo wall mixer package with curved overhead shower bend pipe.",
+    "name": "L/K Wall Mixer with L-Bend Pipe (SP-0457)",
+    "description": "Complete wall mixer package with curved overhead shower bend pipe.",
     "image": "/images/catalog/lnk-supremo.jpg",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11239,28 +11248,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-flush-valves-1",
-    "slug": "lk-supremo-flush-valves-1",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-flush-valves",
+    "id": "lk-flush-valves-1",
+    "slug": "lk-flush-valves-1",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-flush-valves",
     "subcategoryName": "Flush Valves",
-    "name": "L&K Supremo Heavy Brass Manual Flush Valve",
+    "name": "L/K Heavy Brass Manual Flush Valve",
     "description": "High-discharge brass flush valve designed for commercial and residential water closets.",
     "image": "/images/catalog/hw-flush-valve-3.png",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11274,28 +11284,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-flush-valves-2",
-    "slug": "lk-supremo-flush-valves-2",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-flush-valves",
+    "id": "lk-flush-valves-2",
+    "slug": "lk-flush-valves-2",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-flush-valves",
     "subcategoryName": "Flush Valves",
-    "name": "L&K Supremo Dual-Action Concealed Flush Valve",
+    "name": "L/K Dual-Action Concealed Flush Valve",
     "description": "In-wall concealed flush valve with chrome push plate and pressure-regulated shut-off.",
     "image": "/images/catalog/hw-flush-valve-3.png",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11309,28 +11320,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-flush-valves-3",
-    "slug": "lk-supremo-flush-valves-3",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-flush-valves",
+    "id": "lk-flush-valves-3",
+    "slug": "lk-flush-valves-3",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-flush-valves",
     "subcategoryName": "Flush Valves",
-    "name": "L&K Supremo Urinal Push Flush Valve",
+    "name": "L/K Urinal Push Flush Valve",
     "description": "Self-closing chrome brass urinal flush valve with timed water release.",
     "image": "/images/catalog/hw-flush-valve-3.png",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11344,28 +11356,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-centre-hole-basin-mixers-1",
-    "slug": "lk-supremo-centre-hole-basin-mixers-1",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-centre-hole-basin-mixers",
+    "id": "lk-centre-hole-basin-mixers-1",
+    "slug": "lk-centre-hole-basin-mixers-1",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-centre-hole-basin-mixers",
     "subcategoryName": "Centre Hole Basin Mixers",
-    "name": "L&K Supremo Centre Hole Basin Mixer (SP-0427)",
+    "name": "L/K Centre Hole Basin Mixer (SP-0427)",
     "description": "Cast-spout chrome brass centre hole basin mixer with dual hot/cold handles for single-hole washbasins.",
     "image": "/images/catalog/lnk-virgo.png",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11379,28 +11392,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-centre-hole-basin-mixers-2",
-    "slug": "lk-supremo-centre-hole-basin-mixers-2",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-centre-hole-basin-mixers",
+    "id": "lk-centre-hole-basin-mixers-2",
+    "slug": "lk-centre-hole-basin-mixers-2",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-centre-hole-basin-mixers",
     "subcategoryName": "Centre Hole Basin Mixers",
-    "name": "L&K Supremo Casted Spout Basin Mixer",
+    "name": "L/K Casted Spout Basin Mixer",
     "description": "Compact dual-lever basin mixer engineered for uniform hot/cold mixing at washbasins.",
     "image": "/images/catalog/lnk-virgo.png",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11414,28 +11428,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-centre-hole-basin-mixers-3",
-    "slug": "lk-supremo-centre-hole-basin-mixers-3",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-centre-hole-basin-mixers",
+    "id": "lk-centre-hole-basin-mixers-3",
+    "slug": "lk-centre-hole-basin-mixers-3",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-centre-hole-basin-mixers",
     "subcategoryName": "Centre Hole Basin Mixers",
-    "name": "L&K Supremo High-Neck Basin Mixer",
+    "name": "L/K High-Neck Basin Mixer",
     "description": "Elevated spout centre hole basin mixer providing generous hand-washing clearance.",
     "image": "/images/catalog/lnk-virgo.png",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11449,28 +11464,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-flush-cocks-1",
-    "slug": "lk-supremo-flush-cocks-1",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-flush-cocks",
+    "id": "lk-flush-cocks-1",
+    "slug": "lk-flush-cocks-1",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-flush-cocks",
     "subcategoryName": "Flush Cocks",
-    "name": "L&K Supremo Concealed Heavy Flush Cock",
+    "name": "L/K Concealed Heavy Flush Cock",
     "description": "Heavy-duty brass concealed flush cock (25 mm / 32 mm) for direct-line toilet flushing.",
     "image": "/images/catalog/hw-flush-cock-1.jpg",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11484,28 +11500,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-flush-cocks-2",
-    "slug": "lk-supremo-flush-cocks-2",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-flush-cocks",
+    "id": "lk-flush-cocks-2",
+    "slug": "lk-flush-cocks-2",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-flush-cocks",
     "subcategoryName": "Flush Cocks",
-    "name": "L&K Supremo Exposed Brass Flush Cock",
+    "name": "L/K Exposed Brass Flush Cock",
     "description": "Wall-mounted heavy brass flush cock with decorative chrome cover plate.",
     "image": "/images/catalog/hw-flush-cock-1.jpg",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11519,28 +11536,29 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
     "isExisting": false
   },
   {
-    "id": "lk-supremo-flush-cocks-3",
-    "slug": "lk-supremo-flush-cocks-3",
-    "brandId": "lk-supremo",
-    "brandName": "L&K Supremo",
-    "subcategoryId": "lk-supremo-flush-cocks",
+    "id": "lk-flush-cocks-3",
+    "slug": "lk-flush-cocks-3",
+    "brandId": "lk",
+    "brandName": "L/K",
+    "subcategoryId": "lk-flush-cocks",
     "subcategoryName": "Flush Cocks",
-    "name": "L&K Supremo Quarter-Turn Metropole Flush Cock",
+    "name": "L/K Quarter-Turn Metropole Flush Cock",
     "description": "High-flow quarter-turn flush cock engineered for rapid bowl clearance without cistern tank.",
     "image": "/images/catalog/hw-flush-cock-1.jpg",
     "additionalImages": [],
     "material": "Cast Brass with Chrome Plating (CP)",
     "features": [
-      "Supremo coordinated styling",
+      "Coordinated L/K styling",
       "Solid cast brass body",
       "Mirror chrome electroplating"
     ],
     "specifications": {
-      "Collection": "L&K Supremo"
+      "Brand": "L/K",
+      "Collection": "Bath & Sanitary Mixers"
     },
     "availableSizes": [
       "15 mm (1/2\") / 25 mm (Flush)"
@@ -11554,7 +11572,589 @@
     "imageSource": "official-catalogue",
     "verificationStatus": "verified",
     "source": "https://www.lnkfaucets.com/",
-    "sourceLabel": "L&K Faucets",
+    "sourceLabel": "L/K Faucets",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-next-gen-black",
+    "slug": "ultravolt-next-gen-black",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-house-wires",
+    "subcategoryName": "House Wires",
+    "name": "Ultravolt Next Gen House Wire (Black Colour)",
+    "description": "Halogen-Free Flame Retardant (HFFR / E-Beam Pro) high-load house wiring coil in Black insulation with 99.97% pure electrolytic copper.",
+    "image": "/images/hd-catalog/uv-next-gen.webp",
+    "additionalImages": [],
+    "material": "99.97% Pure Bunched Copper & FR/HFFR PVC",
+    "features": [
+      "99.97% TruePure electrolytic copper",
+      "Short-circuit & heat resistant",
+      "Lead-free eco-safe insulation"
+    ],
+    "specifications": {
+      "Grade": "HFFR LF E-Beam Pro",
+      "Colour": "Black Colour",
+      "Packaging": "90 m Coil Box"
+    },
+    "availableSizes": [
+      "1.0 sq mm",
+      "1.5 sq mm",
+      "2.5 sq mm",
+      "4.0 sq mm",
+      "6.0 sq mm"
+    ],
+    "availableVariants": [
+      "90 m Box",
+      "Project Coil"
+    ],
+    "applications": [
+      "Residential & commercial concealed conduit house wiring"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/wires/",
+    "sourceLabel": "Ultravolt Wires",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-safeplus-red",
+    "slug": "ultravolt-safeplus-red",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-house-wires",
+    "subcategoryName": "House Wires",
+    "name": "Ultravolt Safeplus House Wire (Red Colour)",
+    "description": "Flame Retardant Low Smoke Halogen (FR-LSH LF) house wire in Red colour designed for minimal smoke emission and maximum indoor fire safety.",
+    "image": "/images/hd-catalog/uv-safeplus.webp",
+    "additionalImages": [],
+    "material": "99.97% Pure Bunched Copper & FR/HFFR PVC",
+    "features": [
+      "99.97% TruePure electrolytic copper",
+      "Short-circuit & heat resistant",
+      "Lead-free eco-safe insulation"
+    ],
+    "specifications": {
+      "Grade": "FR-LSH LF (Low Smoke)",
+      "Colour": "Red Colour",
+      "Packaging": "90 m Coil Box"
+    },
+    "availableSizes": [
+      "1.0 sq mm",
+      "1.5 sq mm",
+      "2.5 sq mm",
+      "4.0 sq mm",
+      "6.0 sq mm"
+    ],
+    "availableVariants": [
+      "90 m Box",
+      "Project Coil"
+    ],
+    "applications": [
+      "Residential & commercial concealed conduit house wiring"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/wires/",
+    "sourceLabel": "Ultravolt Wires",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-greencore-green",
+    "slug": "ultravolt-greencore-green",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-house-wires",
+    "subcategoryName": "House Wires",
+    "name": "Ultravolt Greencore House Wire (Green Colour)",
+    "description": "Heat-Resistant Flame-Retardant Lead-Free (HR FR LF) GreenCore house wire rated up to 95°C for safe domestic wiring and earth lines.",
+    "image": "/images/hd-catalog/uv-greencore.webp",
+    "additionalImages": [],
+    "material": "99.97% Pure Bunched Copper & FR/HFFR PVC",
+    "features": [
+      "99.97% TruePure electrolytic copper",
+      "Short-circuit & heat resistant",
+      "Lead-free eco-safe insulation"
+    ],
+    "specifications": {
+      "Grade": "HR FR LF (95°C Rated)",
+      "Colour": "Green Colour",
+      "Packaging": "90 m Coil Box"
+    },
+    "availableSizes": [
+      "1.0 sq mm",
+      "1.5 sq mm",
+      "2.5 sq mm",
+      "4.0 sq mm",
+      "6.0 sq mm"
+    ],
+    "availableVariants": [
+      "90 m Box",
+      "Project Coil"
+    ],
+    "applications": [
+      "Residential & commercial concealed conduit house wiring"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/wires/",
+    "sourceLabel": "Ultravolt Wires",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-safetech-cable",
+    "slug": "ultravolt-safetech-cable",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-light-duty-cable",
+    "subcategoryName": "Light Duty Cable",
+    "name": "Ultravolt Safetech Multi-Strand Wire (300 m Pack)",
+    "description": "High-heat FR-LSH LF Class-5 bunched copper wire in Safetech value project packs for commercial & residential installations.",
+    "image": "/images/hd-catalog/uv-safetech.webp",
+    "additionalImages": [],
+    "material": "Annealed Bare Copper & Virgin PVC Sheath",
+    "features": [
+      "High flexibility Class-5 copper strands",
+      "Oil, moisture & abrasion resistant sheath",
+      "Uniform core insulation thickness"
+    ],
+    "specifications": {
+      "Grade": "FR-LSH LF Class 5 (95°C)",
+      "Length": "300 Metres Project Pack"
+    },
+    "availableSizes": [
+      "1.0 sq mm",
+      "1.5 sq mm",
+      "2.5 sq mm",
+      "4.0 sq mm"
+    ],
+    "availableVariants": [
+      "90 m / 100 m / 300 m Coils"
+    ],
+    "applications": [
+      "Appliances, panels, motors & submersible borewell pumps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/cables/",
+    "sourceLabel": "Ultravolt Cables",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-single-core-flexible",
+    "slug": "ultravolt-single-core-flexible",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-light-duty-cable",
+    "subcategoryName": "Light Duty Cable",
+    "name": "Ultravolt Single Core Flexible Cable",
+    "description": "Super-flexible Class-5 single-core electrolytic copper cable for control panels, appliance internal wiring, and UPS interconnections.",
+    "image": "/images/hd-catalog/uv-single-core.webp",
+    "additionalImages": [],
+    "material": "Annealed Bare Copper & Virgin PVC Sheath",
+    "features": [
+      "High flexibility Class-5 copper strands",
+      "Oil, moisture & abrasion resistant sheath",
+      "Uniform core insulation thickness"
+    ],
+    "specifications": {
+      "Cores": "Single Core Flexible",
+      "Conductor": "Fine Bunched Copper"
+    },
+    "availableSizes": [
+      "0.75 sq mm to 16.0 sq mm"
+    ],
+    "availableVariants": [
+      "90 m / 100 m / 300 m Coils"
+    ],
+    "applications": [
+      "Appliances, panels, motors & submersible borewell pumps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/cables/",
+    "sourceLabel": "Ultravolt Cables",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-2-core-flexible",
+    "slug": "ultravolt-2-core-flexible",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-light-duty-cable",
+    "subcategoryName": "Light Duty Cable",
+    "name": "Ultravolt 2 Core Flexible Cable",
+    "description": "Round PVC-sheathed twin-core flexible copper cable ideal for portable lighting, domestic appliances, and single-phase loads.",
+    "image": "/images/hd-catalog/uv-2core-official.webp",
+    "additionalImages": [],
+    "material": "Annealed Bare Copper & Virgin PVC Sheath",
+    "features": [
+      "High flexibility Class-5 copper strands",
+      "Oil, moisture & abrasion resistant sheath",
+      "Uniform core insulation thickness"
+    ],
+    "specifications": {
+      "Cores": "2 Core (Red & Black)",
+      "Sheath": "Heavy-Duty FR PVC"
+    },
+    "availableSizes": [
+      "0.75 sq mm",
+      "1.0 sq mm",
+      "1.5 sq mm",
+      "2.5 sq mm",
+      "4.0 sq mm"
+    ],
+    "availableVariants": [
+      "90 m / 100 m / 300 m Coils"
+    ],
+    "applications": [
+      "Appliances, panels, motors & submersible borewell pumps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/cables/",
+    "sourceLabel": "Ultravolt Cables",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-3-core-flexible",
+    "slug": "ultravolt-3-core-flexible",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-light-duty-cable",
+    "subcategoryName": "Light Duty Cable",
+    "name": "Ultravolt 3 Core Flexible Cable",
+    "description": "Three-core flexible PVC-sheathed copper power cable with dedicated earth core for geysers, air conditioners, and power appliances.",
+    "image": "/images/hd-catalog/uv-3core.webp",
+    "additionalImages": [],
+    "material": "Annealed Bare Copper & Virgin PVC Sheath",
+    "features": [
+      "High flexibility Class-5 copper strands",
+      "Oil, moisture & abrasion resistant sheath",
+      "Uniform core insulation thickness"
+    ],
+    "specifications": {
+      "Cores": "3 Core (Red, Yellow, Black/Earth)",
+      "Sheath": "Abrasion-Resistant PVC"
+    },
+    "availableSizes": [
+      "1.0 sq mm",
+      "1.5 sq mm",
+      "2.5 sq mm",
+      "4.0 sq mm",
+      "6.0 sq mm"
+    ],
+    "availableVariants": [
+      "90 m / 100 m / 300 m Coils"
+    ],
+    "applications": [
+      "Appliances, panels, motors & submersible borewell pumps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/cables/",
+    "sourceLabel": "Ultravolt Cables",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-4-core-flexible",
+    "slug": "ultravolt-4-core-flexible",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-light-duty-cable",
+    "subcategoryName": "Light Duty Cable",
+    "name": "Ultravolt 4 Core Flexible Cable",
+    "description": "Four-core flexible copper multicore cable engineered for three-phase equipment, motors, and commercial distribution panels.",
+    "image": "/images/hd-catalog/uv-4core.webp",
+    "additionalImages": [],
+    "material": "Annealed Bare Copper & Virgin PVC Sheath",
+    "features": [
+      "High flexibility Class-5 copper strands",
+      "Oil, moisture & abrasion resistant sheath",
+      "Uniform core insulation thickness"
+    ],
+    "specifications": {
+      "Cores": "4 Core (R-Y-B-N Colour Coded)",
+      "Sheath": "Heavy-Duty FR PVC"
+    },
+    "availableSizes": [
+      "1.5 sq mm",
+      "2.5 sq mm",
+      "4.0 sq mm",
+      "6.0 sq mm"
+    ],
+    "availableVariants": [
+      "90 m / 100 m / 300 m Coils"
+    ],
+    "applications": [
+      "Appliances, panels, motors & submersible borewell pumps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/cables/",
+    "sourceLabel": "Ultravolt Cables",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-5-core-flexible",
+    "slug": "ultravolt-5-core-flexible",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-light-duty-cable",
+    "subcategoryName": "Light Duty Cable",
+    "name": "Ultravolt 5 Core Flexible Cable",
+    "description": "Five-core flexible copper multicore cable for heavy machinery, three-phase automation, and industrial control wiring.",
+    "image": "/images/hd-catalog/uv-5core.webp",
+    "additionalImages": [],
+    "material": "Annealed Bare Copper & Virgin PVC Sheath",
+    "features": [
+      "High flexibility Class-5 copper strands",
+      "Oil, moisture & abrasion resistant sheath",
+      "Uniform core insulation thickness"
+    ],
+    "specifications": {
+      "Cores": "5 Core Colour Coded",
+      "Application": "Three-Phase + Neutral + Earth"
+    },
+    "availableSizes": [
+      "1.5 sq mm",
+      "2.5 sq mm",
+      "4.0 sq mm"
+    ],
+    "availableVariants": [
+      "90 m / 100 m / 300 m Coils"
+    ],
+    "applications": [
+      "Appliances, panels, motors & submersible borewell pumps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/cables/",
+    "sourceLabel": "Ultravolt Cables",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-submersible-cable",
+    "slug": "ultravolt-submersible-cable",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-light-duty-cable",
+    "subcategoryName": "Light Duty Cable",
+    "name": "Ultravolt Flat Submersible Pump Cable",
+    "description": "Water-resistant 3-core flat PVC insulated submersible cable built to power deep borewell pumps continuously under water.",
+    "image": "/images/hd-catalog/uv-submersible.webp",
+    "additionalImages": [],
+    "material": "Annealed Bare Copper & Virgin PVC Sheath",
+    "features": [
+      "High flexibility Class-5 copper strands",
+      "Oil, moisture & abrasion resistant sheath",
+      "Uniform core insulation thickness"
+    ],
+    "specifications": {
+      "Cores": "3 Core Flat (R-Y-B)",
+      "Insulation": "Waterproof Dual-Layer PVC"
+    },
+    "availableSizes": [
+      "1.5 sq mm",
+      "2.5 sq mm",
+      "4.0 sq mm",
+      "6.0 sq mm"
+    ],
+    "availableVariants": [
+      "90 m / 100 m / 300 m Coils"
+    ],
+    "applications": [
+      "Appliances, panels, motors & submersible borewell pumps"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/cables/",
+    "sourceLabel": "Ultravolt Cables",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-cctv-cable",
+    "slug": "ultravolt-cctv-cable",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-communication-cable",
+    "subcategoryName": "Communication Cable",
+    "name": "Ultravolt CCTV Cable (3+1 / 4+1 Core)",
+    "description": "Composite CCTV surveillance cable combining shielded RG59 video coax with multi-core DC power & audio leads in a single jacket.",
+    "image": "/images/hd-catalog/uv-cctv.webp",
+    "additionalImages": [],
+    "material": "Electrolytic Bare Copper & Low-Loss PE/PVC",
+    "features": [
+      "Minimal signal attenuation",
+      "Interference-resistant twisted/shielded geometry",
+      "Easy strip-and-crimp jacket"
+    ],
+    "specifications": {
+      "Configuration": "3+1 Core & 4+1 Core",
+      "Conductor": "Solid Copper Coax + Stranded Power"
+    },
+    "availableSizes": [
+      "90 m / 180 m / 305 m Coils"
+    ],
+    "availableVariants": [
+      "90 m / 100 m / 305 m Packs"
+    ],
+    "applications": [
+      "CCTV security, networking, DTH TV, audio systems & intercoms"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/cables/",
+    "sourceLabel": "Ultravolt Cables",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-lan-cable",
+    "slug": "ultravolt-lan-cable",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-communication-cable",
+    "subcategoryName": "Communication Cable",
+    "name": "Ultravolt Computer LAN Cable (4-Pair UTP)",
+    "description": "High-speed 4-pair unshielded twisted pair (Cat6 / Cat5e) LAN networking cable with central spline for low crosstalk.",
+    "image": "/images/hd-catalog/uv-lan.webp",
+    "additionalImages": [],
+    "material": "Electrolytic Bare Copper & Low-Loss PE/PVC",
+    "features": [
+      "Minimal signal attenuation",
+      "Interference-resistant twisted/shielded geometry",
+      "Easy strip-and-crimp jacket"
+    ],
+    "specifications": {
+      "Pairs": "4 Twisted Pairs (Cat6 / Cat5e)",
+      "Conductor": "23/24 AWG Solid Bare Copper"
+    },
+    "availableSizes": [
+      "100 m / 305 m Box"
+    ],
+    "availableVariants": [
+      "90 m / 100 m / 305 m Packs"
+    ],
+    "applications": [
+      "CCTV security, networking, DTH TV, audio systems & intercoms"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/cables/",
+    "sourceLabel": "Ultravolt Cables",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-coaxial-cable",
+    "slug": "ultravolt-coaxial-cable",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-communication-cable",
+    "subcategoryName": "Communication Cable",
+    "name": "Ultravolt Coaxial Cable (RG-06 / RG-11)",
+    "description": "Double-shielded DTH, CATV & Broadband coaxial cable featuring foam PE dielectric, bonded foil, and aluminium alloy braid.",
+    "image": "/images/hd-catalog/uv-coaxial.webp",
+    "additionalImages": [],
+    "material": "Electrolytic Bare Copper & Low-Loss PE/PVC",
+    "features": [
+      "Minimal signal attenuation",
+      "Interference-resistant twisted/shielded geometry",
+      "Easy strip-and-crimp jacket"
+    ],
+    "specifications": {
+      "Grades": "RG-06 / RG-11",
+      "Impedance": "75 Ohm Low-Attenuation"
+    },
+    "availableSizes": [
+      "90 m / 100 m / 305 m Coils"
+    ],
+    "availableVariants": [
+      "90 m / 100 m / 305 m Packs"
+    ],
+    "applications": [
+      "CCTV security, networking, DTH TV, audio systems & intercoms"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/cables/",
+    "sourceLabel": "Ultravolt Cables",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-speaker-cable",
+    "slug": "ultravolt-speaker-cable",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-communication-cable",
+    "subcategoryName": "Communication Cable",
+    "name": "Ultravolt Twin-Core Speaker Cable",
+    "description": "Oxygen-free fine-stranded copper stereo speaker cable with clear polar-striped PVC jacket for distortion-free audio transmission.",
+    "image": "/images/hd-catalog/uv-speaker.webp",
+    "additionalImages": [],
+    "material": "Electrolytic Bare Copper & Low-Loss PE/PVC",
+    "features": [
+      "Minimal signal attenuation",
+      "Interference-resistant twisted/shielded geometry",
+      "Easy strip-and-crimp jacket"
+    ],
+    "specifications": {
+      "Construction": "Parallel Twin Transparent Red-Stripe",
+      "Conductor": "Fine Oxygen-Free Copper"
+    },
+    "availableSizes": [
+      "0.75 sq mm",
+      "1.0 sq mm",
+      "1.5 sq mm",
+      "2.5 sq mm (90 m Coil)"
+    ],
+    "availableVariants": [
+      "90 m / 100 m / 305 m Packs"
+    ],
+    "applications": [
+      "CCTV security, networking, DTH TV, audio systems & intercoms"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/cables/",
+    "sourceLabel": "Ultravolt Cables",
+    "isExisting": false
+  },
+  {
+    "id": "ultravolt-switch-box-cable",
+    "slug": "ultravolt-switch-box-cable",
+    "brandId": "ultravolt",
+    "brandName": "Ultravolt",
+    "subcategoryId": "ultravolt-communication-cable",
+    "subcategoryName": "Communication Cable",
+    "name": "Ultravolt Switch Box & Telephone Cable",
+    "description": "High-clarity multi-pair switchboard and intercom/telephone cable in 2 Pair (0.4 mm / 0.5 mm) and 4 Pair configurations.",
+    "image": "/images/hd-catalog/uv-switch-box.webp",
+    "additionalImages": [],
+    "material": "Electrolytic Bare Copper & Low-Loss PE/PVC",
+    "features": [
+      "Minimal signal attenuation",
+      "Interference-resistant twisted/shielded geometry",
+      "Easy strip-and-crimp jacket"
+    ],
+    "specifications": {
+      "Configurations": "2 Pair 0.4 mm / 2 Pair 0.5 mm / 4 Pair",
+      "Length": "90 m Coil"
+    },
+    "availableSizes": [
+      "2 Pair 0.4 mm (90 m)",
+      "2 Pair 0.5 mm (90 m)",
+      "4 Pair (90 m)"
+    ],
+    "availableVariants": [
+      "90 m / 100 m / 305 m Packs"
+    ],
+    "applications": [
+      "CCTV security, networking, DTH TV, audio systems & intercoms"
+    ],
+    "imageSource": "official-catalogue",
+    "verificationStatus": "verified",
+    "source": "https://www.ultravoltwirescables.com/cables/",
+    "sourceLabel": "Ultravolt Cables",
     "isExisting": false
   },
   {

@@ -166,12 +166,12 @@
   },
   {
     "id": "lk",
-    "name": "L&K",
+    "name": "L/K",
     "slug": "lk",
     "logo": "/images/brands/lk-supremo.png",
-    "categoryTag": "CP Brass Bath & Kitchen Fittings",
-    "description": "Durable chrome-plated brass plumbing fittings covering pipe bends, swan neck faucets, sink cocks, angle valves, washing machine taps, and pillar cocks.",
-    "productCount": 21,
+    "categoryTag": "CP Brass Mixers, Diverters, Faucets & Valves",
+    "description": "Complete chrome-plated brass bathroom & kitchen range combining pipe bends, swan neck taps, sink cocks, angle valves, washing machine taps, pillar cocks, diverters, mixers, and flush valves.",
+    "productCount": 39,
     "subcategories": [
       {
         "id": "lk-pipe-long-bends",
@@ -207,6 +207,36 @@
         "id": "lk-pillar-cocks",
         "name": "Pillar Cocks",
         "count": 3
+      },
+      {
+        "id": "lk-diverter-and-shower-valves",
+        "name": "Diverter & Shower Valves",
+        "count": 3
+      },
+      {
+        "id": "lk-sink-mixers",
+        "name": "Sink Mixers",
+        "count": 3
+      },
+      {
+        "id": "lk-wall-mixers",
+        "name": "Wall Mixers",
+        "count": 3
+      },
+      {
+        "id": "lk-flush-valves",
+        "name": "Flush Valves",
+        "count": 3
+      },
+      {
+        "id": "lk-centre-hole-basin-mixers",
+        "name": "Centre Hole Basin Mixers",
+        "count": 3
+      },
+      {
+        "id": "lk-flush-cocks",
+        "name": "Flush Cocks",
+        "count": 3
       }
     ]
   },
@@ -214,7 +244,8 @@
     "id": "jindal-vignec",
     "name": "Jindal Vignec",
     "slug": "jindal-vignec",
-    "logo": "/images/brands/jindal-vignec.svg",
+    "logo": null,
+    "plainNameOnly": true,
     "categoryTag": "CP Collection Bath Fittings",
     "description": "Chrome-plated bath and kitchen fittings including pipe long & short bends, swan neck taps, sink cocks, angle valves, washing machine taps, and pillar cocks.",
     "productCount": 21,
@@ -500,43 +531,29 @@
     ]
   },
   {
-    "id": "lk-supremo",
-    "name": "L&K Supremo",
-    "slug": "lk-supremo",
-    "logo": "/images/brands/lk-supremo.png",
-    "categoryTag": "Premium Mixers, Diverters & Flush Systems",
-    "description": "Coordinated chrome-plated brass fixtures including diverters, sink mixers, wall mixers, flush valves, centre hole basin mixers, and flush cocks.",
-    "productCount": 18,
+    "id": "ultravolt",
+    "name": "Ultravolt",
+    "slug": "ultravolt",
+    "logo": "/images/brands/ultravolt.svg",
+    "darkLogoStage": true,
+    "categoryTag": "House Wires, Light Duty & Communication Cables",
+    "description": "Aditya Birla Ultravolt electrical wires & cables: NextGen, SafePlus, and GreenCore house wires alongside Safetech, single/multicore flexible, submersible, CCTV, LAN, coaxial, speaker, and switchbox cables.",
+    "productCount": 15,
     "subcategories": [
       {
-        "id": "lk-supremo-diverter-and-shower-valves",
-        "name": "Diverter & Shower Valves",
+        "id": "ultravolt-house-wires",
+        "name": "House Wires",
         "count": 3
       },
       {
-        "id": "lk-supremo-sink-mixers",
-        "name": "Sink Mixers",
-        "count": 3
+        "id": "ultravolt-light-duty-cable",
+        "name": "Light Duty Cable",
+        "count": 7
       },
       {
-        "id": "lk-supremo-wall-mixers",
-        "name": "Wall Mixers",
-        "count": 3
-      },
-      {
-        "id": "lk-supremo-flush-valves",
-        "name": "Flush Valves",
-        "count": 3
-      },
-      {
-        "id": "lk-supremo-centre-hole-basin-mixers",
-        "name": "Centre Hole Basin Mixers",
-        "count": 3
-      },
-      {
-        "id": "lk-supremo-flush-cocks",
-        "name": "Flush Cocks",
-        "count": 3
+        "id": "ultravolt-communication-cable",
+        "name": "Communication Cable",
+        "count": 5
       }
     ]
   },
