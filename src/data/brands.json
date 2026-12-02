@@ -123,9 +123,9 @@
     "name": "Anchor",
     "slug": "anchor",
     "logo": "/images/brands/anchor.svg",
-    "categoryTag": "100% Brass Bathroom Fittings",
-    "description": "Chrome-plated solid brass bathroom and kitchen fittings including pipe bends, swan neck taps, sink cocks, angle valves, washing machine taps, and pillar cocks.",
-    "productCount": 21,
+    "categoryTag": "100% Brass Bathroom Fittings & Taps",
+    "description": "Chrome-plated solid brass fittings including long body & short body taps, pipe bends, swan neck taps, sink cocks, angle valves, washing machine taps, and pillar cocks.",
+    "productCount": 27,
     "subcategories": [
       {
         "id": "anchor-pipe-long-bends",
@@ -161,6 +161,16 @@
         "id": "anchor-pillar-cocks",
         "name": "Pillar Cocks",
         "count": 3
+      },
+      {
+        "id": "anchor-long-body-taps",
+        "name": "Long Body Taps",
+        "count": 3
+      },
+      {
+        "id": "anchor-short-body-taps",
+        "name": "Short Body Taps",
+        "count": 3
       }
     ]
   },
@@ -169,9 +179,9 @@
     "name": "L/K",
     "slug": "lk",
     "logo": "/images/brands/lk-supremo.png",
-    "categoryTag": "CP Brass Mixers, Diverters, Faucets & Valves",
-    "description": "Complete chrome-plated brass bathroom & kitchen range combining pipe bends, swan neck taps, sink cocks, angle valves, washing machine taps, pillar cocks, diverters, mixers, and flush valves.",
-    "productCount": 39,
+    "categoryTag": "CP Brass Taps, Mixers, Angle Valves & Cocks",
+    "description": "Complete chrome-plated brass range featuring long body & short body taps, wall mixers, angle valves, sink cocks, pillar cocks, pipe bends, diverters, and flush systems.",
+    "productCount": 53,
     "subcategories": [
       {
         "id": "lk-pipe-long-bends",
@@ -191,12 +201,12 @@
       {
         "id": "lk-sink-cocks",
         "name": "Sink Cocks",
-        "count": 3
+        "count": 5
       },
       {
         "id": "lk-angle-valves",
         "name": "Angle Valves",
-        "count": 3
+        "count": 5
       },
       {
         "id": "lk-washing-machine-taps",
@@ -206,6 +216,16 @@
       {
         "id": "lk-pillar-cocks",
         "name": "Pillar Cocks",
+        "count": 5
+      },
+      {
+        "id": "lk-long-body-taps",
+        "name": "Long Body Taps",
+        "count": 3
+      },
+      {
+        "id": "lk-short-body-taps",
+        "name": "Short Body Taps",
         "count": 3
       },
       {
@@ -221,7 +241,7 @@
       {
         "id": "lk-wall-mixers",
         "name": "Wall Mixers",
-        "count": 3
+        "count": 5
       },
       {
         "id": "lk-flush-valves",
@@ -242,13 +262,13 @@
   },
   {
     "id": "jindal-vignec",
-    "name": "Jindal Vignec",
-    "slug": "jindal-vignec",
+    "name": "JINDAL CP",
+    "slug": "jindal-cp",
     "logo": null,
     "plainNameOnly": true,
-    "categoryTag": "CP Collection Bath Fittings",
-    "description": "Chrome-plated bath and kitchen fittings including pipe long & short bends, swan neck taps, sink cocks, angle valves, washing machine taps, and pillar cocks.",
-    "productCount": 21,
+    "categoryTag": "CP Brass Bath & Kitchen Fittings",
+    "description": "Chrome-plated bath and kitchen fittings including wall mixers, angle valves, sink cocks, pillar cocks, pipe long & short bends, swan neck taps, and washing machine taps.",
+    "productCount": 31,
     "subcategories": [
       {
         "id": "jindal-vignec-pipe-long-bends",
@@ -268,12 +288,12 @@
       {
         "id": "jindal-vignec-sink-cocks",
         "name": "Sink Cocks",
-        "count": 3
+        "count": 5
       },
       {
         "id": "jindal-vignec-angle-valves",
         "name": "Angle Valves",
-        "count": 3
+        "count": 5
       },
       {
         "id": "jindal-vignec-washing-machine-taps",
@@ -283,7 +303,12 @@
       {
         "id": "jindal-vignec-pillar-cocks",
         "name": "Pillar Cocks",
-        "count": 3
+        "count": 5
+      },
+      {
+        "id": "jindal-vignec-wall-mixers",
+        "name": "Wall Mixers",
+        "count": 4
       }
     ]
   },
@@ -344,24 +369,19 @@
     "name": "Watertec",
     "slug": "watertec",
     "logo": "/images/brands/watertec.svg",
-    "categoryTag": "Polymer Bathware, CP Brass, Sanitaryware & Pipes",
-    "description": "Virgin polymer bathware, chrome-plated brass fittings, sanitaryware & cisterns, and CPVC/uPVC/SWR plumbing pipe systems.",
-    "productCount": 32,
+    "categoryTag": "100% Virgin Polymer Plastic Taps, Cisterns & Pipes",
+    "description": "Corrosion-proof virgin polymer plastic taps, PTMT bathware, polymer flushing cisterns, and CPVC/uPVC/SWR plumbing pipe systems.",
+    "productCount": 25,
     "subcategories": [
       {
-        "id": "watertec-polymer-bathware",
-        "name": "Polymer Bathware",
-        "count": 15
+        "id": "watertec-plastic-taps-and-polymer-bathware",
+        "name": "Plastic Taps & Polymer Bathware",
+        "count": 19
       },
       {
-        "id": "watertec-cp-brass-fittings",
-        "name": "CP Brass Fittings",
-        "count": 7
-      },
-      {
-        "id": "watertec-sanitaryware-and-cisterns",
-        "name": "Sanitaryware & Cisterns",
-        "count": 7
+        "id": "watertec-polymer-cisterns-and-seat-covers",
+        "name": "Polymer Cisterns & Seat Covers",
+        "count": 3
       },
       {
         "id": "watertec-pipes-and-plumbing-fittings",
@@ -375,14 +395,14 @@
     "name": "AGL",
     "slug": "agl",
     "logo": null,
-    "categoryTag": "Sanitaryware & Bathware",
-    "description": "Modern ceramic sanitaryware including one-piece closets, tabletop basins, wall-hung toilets, concealed cisterns, and kitchen sinks.",
-    "productCount": 7,
+    "categoryTag": "Bathroom Suites & Ceramic Commodes",
+    "description": "Modern vitreous ceramic bathroom suites, one-piece & wall-hung commodes, concealed cisterns, and designer wash basins.",
+    "productCount": 5,
     "subcategories": [
       {
-        "id": "agl-sanitary-items",
-        "name": "Sanitary Items",
-        "count": 7
+        "id": "agl-bathroom-suites-and-commodes",
+        "name": "Bathroom Suites & Commodes",
+        "count": 5
       }
     ]
   },
@@ -422,8 +442,8 @@
     "name": "Onida Ibibo",
     "slug": "onida-ibibo",
     "logo": "/images/brands/onida-ibibo.png",
-    "categoryTag": "CP Faucets & Wall Mixers",
-    "description": "Chrome-plated brass long body taps, short body taps, washing machine taps, and multi-utility bathroom wall mixers.",
+    "categoryTag": "Stainless & CP Steel Bath Taps & Mixers",
+    "description": "Solid chrome-plated & stainless steel-finish long body taps, short body taps, washing machine taps, and multi-utility wall mixers.",
     "productCount": 12,
     "subcategories": [
       {
@@ -453,49 +473,29 @@
     "name": "Toy",
     "slug": "toy",
     "logo": "/images/brands/toy.svg",
-    "categoryTag": "Showers, Health Faucets & Bath Hardware",
-    "description": "Complete bath solutions covering showers, health faucets, towel racks, floor drain jalis, CP flanges, brass spindles, waste couplings, and CP fittings.",
-    "productCount": 32,
+    "categoryTag": "Showers, Angle Valves, Spouts & Waste Couplings",
+    "description": "Complete Toy range covering all-design overhead & hand showers, shower panels, chrome angle valves, bath spouts, and washbasin & sink waste couplings.",
+    "productCount": 19,
     "subcategories": [
       {
         "id": "toy-showers",
         "name": "Showers",
-        "count": 4
+        "count": 9
       },
       {
-        "id": "toy-health-faucets",
-        "name": "Health Faucets",
-        "count": 4
-      },
-      {
-        "id": "toy-towel-racks",
-        "name": "Towel Racks",
-        "count": 4
-      },
-      {
-        "id": "toy-jali-drain-gratings",
-        "name": "Jali / Drain Gratings",
+        "id": "toy-angle-valves",
+        "name": "Angle Valves",
         "count": 3
       },
       {
-        "id": "toy-cp-flanges",
-        "name": "CP Flanges",
-        "count": 3
-      },
-      {
-        "id": "toy-spindles",
-        "name": "Spindles",
+        "id": "toy-spouts",
+        "name": "Spouts",
         "count": 3
       },
       {
         "id": "toy-waste-couplings",
         "name": "Waste Couplings",
         "count": 4
-      },
-      {
-        "id": "toy-cp-bath-and-kitchen-fittings",
-        "name": "CP Bath & Kitchen Fittings",
-        "count": 7
       }
     ]
   },
@@ -504,29 +504,14 @@
     "name": "R/N",
     "slug": "rn",
     "logo": "/images/brands/rn.jpg",
-    "categoryTag": "Faucets, Valves, Showers & Sanitary",
-    "description": "Chrome-plated faucets, brass & uPVC valves, shower diverters, and sanitary hygiene accessories.",
-    "productCount": 14,
+    "categoryTag": "Forged Brass Ball Valves",
+    "description": "Precision forged brass quarter-turn ball valves and mini brass ball valves engineered for leak-proof residential and commercial plumbing control.",
+    "productCount": 5,
     "subcategories": [
       {
-        "id": "rn-faucets-and-taps",
-        "name": "Faucets & Taps",
-        "count": 4
-      },
-      {
-        "id": "rn-valves",
-        "name": "Valves",
-        "count": 4
-      },
-      {
-        "id": "rn-showers-and-diverters",
-        "name": "Showers & Diverters",
-        "count": 3
-      },
-      {
-        "id": "rn-sanitary-items",
-        "name": "Sanitary Items",
-        "count": 3
+        "id": "rn-brass-ball-valves",
+        "name": "Brass Ball Valves",
+        "count": 5
       }
     ]
   },
