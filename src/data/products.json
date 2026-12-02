@@ -1251,8 +1251,8 @@
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-water-storage-tanks",
     "subcategoryName": "Water Storage Tanks",
-    "name": "Ashirvad WeatherGuard Water Tank (500 Litres)",
-    "description": "Compact 500 Litres multi-layer insulated household water storage tank for small homes and individual floor installations.",
+    "name": "Ashirvad WeatherGuard 4-Layer Water Tank (500 Litres)",
+    "description": "Compact 500 Litres multi-layer insulated WeatherGuard household water storage tank for small homes and individual floor installations.",
     "image": "/images/products/ashirvad-weather-guard-tank.png",
     "additionalImages": [],
     "material": "100% Virgin Food-Grade LLDPE",
@@ -1288,9 +1288,9 @@
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-water-storage-tanks",
     "subcategoryName": "Water Storage Tanks",
-    "name": "Ashirvad WeatherGuard Water Tank (1000 Litres)",
-    "description": "Standard 1000 Litres WeatherGuard insulated water storage tank ideal for medium-sized family residences.",
-    "image": "/images/category-water-tank.png",
+    "name": "Ashirvad PURE 3-Layer Water Tank (1000 Litres)",
+    "description": "Standard 1000 Litres Ashirvad PURE UV-stabilised yellow water storage tank ideal for medium-sized family residences.",
+    "image": "/images/hd-catalog/ashirvad-pure-yellow-tank.png",
     "additionalImages": [],
     "material": "100% Virgin Food-Grade LLDPE",
     "features": [
@@ -1312,7 +1312,7 @@
     "applications": [
       "Overhead rooftop potable water storage"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-website",
     "verificationStatus": "verified",
     "source": "https://www.ashirvad.com/solution/ashirvad-water-tanks/",
     "sourceLabel": "Ashirvad tanks",
@@ -1325,9 +1325,9 @@
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-water-storage-tanks",
     "subcategoryName": "Water Storage Tanks",
-    "name": "Ashirvad WeatherGuard Water Tank (1500 Litres)",
-    "description": "High-capacity 1500 Litres overhead water storage tank suited for large homes and multi-bathroom supply.",
-    "image": "/images/category-water-tank.png",
+    "name": "Ashirvad PURE Terrace Water Tank (1500 Litres)",
+    "description": "High-capacity 1500 Litres rooftop overhead water storage tank suited for large homes and solar hot-water plumbing supply.",
+    "image": "/images/hd-catalog/ashirvad-tank-rooftop-install.png",
     "additionalImages": [],
     "material": "100% Virgin Food-Grade LLDPE",
     "features": [
@@ -1349,7 +1349,7 @@
     "applications": [
       "Overhead rooftop potable water storage"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-website",
     "verificationStatus": "verified",
     "source": "https://www.ashirvad.com/solution/ashirvad-water-tanks/",
     "sourceLabel": "Ashirvad tanks",
@@ -1362,9 +1362,9 @@
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-water-storage-tanks",
     "subcategoryName": "Water Storage Tanks",
-    "name": "Ashirvad WeatherGuard Water Tank (2000 Litres)",
-    "description": "Heavy-duty 2000 Litres multi-layer water storage tank for multi-story residences and commercial buildings.",
-    "image": "/images/category-water-tank.png",
+    "name": "Ashirvad WeatherGuard & PURE Tank (2000 Litres)",
+    "description": "Heavy-duty 2000 Litres multi-layer water storage tank offered across Pure 3-layer and WeatherGuard 4-layer insulated series for multi-story buildings.",
+    "image": "/images/hd-catalog/ashirvad-tank-dual-series.webp",
     "additionalImages": [],
     "material": "100% Virgin Food-Grade LLDPE",
     "features": [
@@ -1386,7 +1386,7 @@
     "applications": [
       "Overhead rooftop potable water storage"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-website",
     "verificationStatus": "verified",
     "source": "https://www.ashirvad.com/solution/ashirvad-water-tanks/",
     "sourceLabel": "Ashirvad tanks",
@@ -1399,9 +1399,9 @@
     "brandName": "Ashirvad",
     "subcategoryId": "ashirvad-water-storage-tanks",
     "subcategoryName": "Water Storage Tanks",
-    "name": "Ashirvad WeatherGuard Water Tank (3000 Litres)",
-    "description": "Large 3000 Litres commercial and apartment-grade insulated water storage tank built for continuous bulk storage.",
-    "image": "/images/category-water-tank.png",
+    "name": "Ashirvad Heavy-Duty Storage Tank (3000 Litres)",
+    "description": "Large 3000 Litres commercial and apartment-grade UV-stabilised water storage tank built for continuous bulk outdoor storage.",
+    "image": "/images/hd-catalog/ashirvad-tank-outdoor-install.webp",
     "additionalImages": [],
     "material": "100% Virgin Food-Grade LLDPE",
     "features": [
@@ -1423,7 +1423,7 @@
     "applications": [
       "Overhead rooftop potable water storage"
     ],
-    "imageSource": "existing-site",
+    "imageSource": "official-website",
     "verificationStatus": "verified",
     "source": "https://www.ashirvad.com/solution/ashirvad-water-tanks/",
     "sourceLabel": "Ashirvad tanks",
